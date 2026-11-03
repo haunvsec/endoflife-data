@@ -1168,6 +1168,12 @@
       "lts": false
     },
     {
+      "cycle": "galaxy-m08",
+      "eol": false,
+      "lts": false,
+      "releaseLabel": "Galaxy M08"
+    },
+    {
       "cycle": "galaxy-m07",
       "eol": "2031-10-01",
       "lts": false,
@@ -1187,7 +1193,7 @@
     },
     {
       "cycle": "galaxy-m04",
-      "eol": false,
+      "eol": "2026-11-03",
       "lts": false,
       "releaseLabel": "Galaxy M04"
     },
@@ -1494,6 +1500,12 @@
       "releaseLabel": "Galaxy F70 Pro 5G"
     },
     {
+      "cycle": "galaxy-f70-5g",
+      "eol": false,
+      "lts": false,
+      "releaseLabel": "Galaxy F70 5G"
+    },
+    {
       "cycle": "galaxy-f62",
       "eol": "2024-02-22",
       "lts": false
@@ -1596,6 +1608,12 @@
       "cycle": "galaxy-f12",
       "eol": "2024-11-05",
       "lts": false
+    },
+    {
+      "cycle": "galaxy-f08",
+      "eol": false,
+      "lts": false,
+      "releaseLabel": "Galaxy F08"
     },
     {
       "cycle": "galaxy-f07",
@@ -2299,7 +2317,7 @@
     },
     {
       "cycle": "galaxy-a04e",
-      "eol": false,
+      "eol": "2026-11-03",
       "lts": false,
       "releaseLabel": "Galaxy A04e"
     },
@@ -2383,10 +2401,10 @@
       "lts": false
     }
   ],
-  "fetched_at": "2026-11-02T09:43:43Z",
+  "fetched_at": "2026-11-03T01:19:11Z",
   "slug": "samsung-mobile",
   "source": "release-data",
-  "source_commit": "f7b419670bb01f9dbe958bc162bc81ff1d7f2da1",
+  "source_commit": "199c765e2aba1337cd6d3e679807b7ade9609efa",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/samsung-mobile.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

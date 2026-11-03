@@ -405,6 +405,14 @@
       "supportedPythonVersions": "2.7, 3.3, 3.4, 3.5"
     },
     {
+      "cycle": "8.1",
+      "latest": "8.1",
+      "latestReleaseDate": "2026-11-02",
+      "lts": false,
+      "supportedDjangoVersions": "5.2, 6.0, 6.1",
+      "supportedPythonVersions": "3.11, 3.12, 3.13, 3.14, 3.15"
+    },
+    {
       "cycle": "2.2",
       "latest": "2.2.2",
       "latestReleaseDate": "2018-08-29",
@@ -509,10 +517,10 @@
       "supportedPythonVersions": "2.7, 3.3, 3.4"
     }
   ],
-  "fetched_at": "2026-11-02T09:43:43Z",
+  "fetched_at": "2026-11-03T01:19:11Z",
   "slug": "wagtail",
   "source": "release-data",
-  "source_commit": "f7b419670bb01f9dbe958bc162bc81ff1d7f2da1",
+  "source_commit": "199c765e2aba1337cd6d3e679807b7ade9609efa",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/wagtail.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

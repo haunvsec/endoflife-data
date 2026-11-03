@@ -11,16 +11,16 @@
     {
       "cycle": "8.4",
       "eol": "2032-04-30",
-      "latest": "8.4.8",
-      "latestReleaseDate": "2026-09-03",
+      "latest": "8.4.10",
+      "latestReleaseDate": "2026-10-26",
       "lts": false
     },
     {
       "cycle": "3",
       "eol": "2028-04-30",
       "extendedSupport": "2029-07-31",
-      "latest": "3.13",
-      "latestReleaseDate": "2026-08-27",
+      "latest": "3.14",
+      "latestReleaseDate": "2026-10-26",
       "lts": false
     },
     {
@@ -37,10 +37,10 @@
       "lts": false
     }
   ],
-  "fetched_at": "2026-11-02T09:43:43Z",
+  "fetched_at": "2026-11-03T01:19:11Z",
   "slug": "amazon-aurora-mysql",
   "source": "release-data",
-  "source_commit": "f7b419670bb01f9dbe958bc162bc81ff1d7f2da1",
+  "source_commit": "199c765e2aba1337cd6d3e679807b7ade9609efa",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/amazon-aurora-mysql.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

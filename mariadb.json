@@ -143,10 +143,10 @@
       "releaseDate": "2010-02-01"
     }
   ],
-  "fetched_at": "2026-11-02T09:43:43Z",
+  "fetched_at": "2026-11-03T01:19:11Z",
   "slug": "mariadb",
   "source": "release-data",
-  "source_commit": "f7b419670bb01f9dbe958bc162bc81ff1d7f2da1",
+  "source_commit": "199c765e2aba1337cd6d3e679807b7ade9609efa",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/mariadb.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

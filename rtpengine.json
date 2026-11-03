@@ -11,16 +11,16 @@
     {
       "cycle": "26.3",
       "eol": "2027-01-30",
-      "latest": "26.3.1.1",
-      "latestReleaseDate": "2026-10-19",
+      "latest": "26.3.1.2",
+      "latestReleaseDate": "2026-11-02",
       "lts": false,
       "releaseDate": "2026-10-31"
     },
     {
       "cycle": "26.2",
       "eol": "2026-10-31",
-      "latest": "26.2.1.5",
-      "latestReleaseDate": "2026-10-16",
+      "latest": "26.2.1.6",
+      "latestReleaseDate": "2026-11-02",
       "lts": false,
       "releaseDate": "2026-08-31"
     },
@@ -35,8 +35,8 @@
     {
       "cycle": "26.0",
       "eol": "2029-05-01",
-      "latest": "26.0.1.26",
-      "latestReleaseDate": "2026-10-16",
+      "latest": "26.0.1.27",
+      "latestReleaseDate": "2026-11-02",
       "lts": false,
       "releaseDate": "2026-05-01"
     },
@@ -59,8 +59,8 @@
     {
       "cycle": "13.5",
       "eol": "2028-09-28",
-      "latest": "13.5.1.30",
-      "latestReleaseDate": "2026-10-16",
+      "latest": "13.5.1.31",
+      "latestReleaseDate": "2026-11-02",
       "lts": false,
       "releaseDate": "2025-09-26"
     },
@@ -225,10 +225,10 @@
       "releaseDate": "2020-07-31"
     }
   ],
-  "fetched_at": "2026-11-02T09:43:43Z",
+  "fetched_at": "2026-11-03T01:19:11Z",
   "slug": "rtpengine",
   "source": "release-data",
-  "source_commit": "f7b419670bb01f9dbe958bc162bc81ff1d7f2da1",
+  "source_commit": "199c765e2aba1337cd6d3e679807b7ade9609efa",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/rtpengine.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

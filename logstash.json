@@ -10,24 +10,24 @@
   "cycles": [
     {
       "cycle": "9.5",
-      "latest": "9.5.5",
-      "latestReleaseDate": "2026-10-06",
+      "latest": "9.5.6",
+      "latestReleaseDate": "2026-11-02",
       "lts": false,
-      "releaseDate": "2026-10-06"
+      "releaseDate": "2026-11-02"
     },
     {
       "cycle": "9.4",
-      "latest": "9.4.8",
-      "latestReleaseDate": "2026-10-06",
+      "latest": "9.4.9",
+      "latestReleaseDate": "2026-11-02",
       "lts": false,
-      "releaseDate": "2026-10-06"
+      "releaseDate": "2026-11-02"
     },
     {
       "cycle": "8.19",
-      "latest": "8.19.23",
-      "latestReleaseDate": "2026-10-06",
+      "latest": "8.19.24",
+      "latestReleaseDate": "2026-11-02",
       "lts": false,
-      "releaseDate": "2026-10-06"
+      "releaseDate": "2026-11-02"
     },
     {
       "cycle": "9.3",
@@ -310,10 +310,10 @@
       "releaseDate": "2019-07-30"
     }
   ],
-  "fetched_at": "2026-11-02T09:43:43Z",
+  "fetched_at": "2026-11-03T01:19:11Z",
   "slug": "logstash",
   "source": "release-data",
-  "source_commit": "f7b419670bb01f9dbe958bc162bc81ff1d7f2da1",
+  "source_commit": "199c765e2aba1337cd6d3e679807b7ade9609efa",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/logstash.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

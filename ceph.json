@@ -19,8 +19,8 @@
       "codename": "Tentacle",
       "cycle": "20",
       "eol": "2027-06-01",
-      "latest": "20.2.4",
-      "latestReleaseDate": "2026-08-18",
+      "latest": "20.2.5",
+      "latestReleaseDate": "2026-10-27",
       "lts": false,
       "releaseDate": "2025-11-18"
     },
@@ -124,10 +124,10 @@
       "releaseDate": "2015-11-01"
     }
   ],
-  "fetched_at": "2026-11-02T09:43:43Z",
+  "fetched_at": "2026-11-03T01:19:11Z",
   "slug": "ceph",
   "source": "release-data",
-  "source_commit": "f7b419670bb01f9dbe958bc162bc81ff1d7f2da1",
+  "source_commit": "199c765e2aba1337cd6d3e679807b7ade9609efa",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/ceph.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }
