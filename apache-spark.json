@@ -9,6 +9,13 @@
   },
   "cycles": [
     {
+      "cycle": "3.5",
+      "latest": "3.5.10",
+      "latestReleaseDate": "2026-11-13",
+      "lts": false,
+      "releaseDate": "2026-11-13"
+    },
+    {
       "cycle": "4.3",
       "latest": "4.3.0",
       "latestReleaseDate": "2026-10-27",
@@ -35,13 +42,6 @@
       "latestReleaseDate": "2026-10-21",
       "lts": false,
       "releaseDate": "2026-10-21"
-    },
-    {
-      "cycle": "3.5",
-      "latest": "3.5.9",
-      "latestReleaseDate": "2026-07-12",
-      "lts": false,
-      "releaseDate": "2026-07-12"
     },
     {
       "cycle": "3.4",
@@ -163,10 +163,10 @@
       "releaseDate": "2014-07-25"
     }
   ],
-  "fetched_at": "2026-11-03T01:19:11Z",
+  "fetched_at": "2026-11-27T03:48:49Z",
   "slug": "apache-spark",
   "source": "release-data",
-  "source_commit": "199c765e2aba1337cd6d3e679807b7ade9609efa",
+  "source_commit": "501cc17807f1bd6c028f0ab861f1be6853c94f4f",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/apache-spark.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

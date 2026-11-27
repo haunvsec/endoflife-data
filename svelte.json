@@ -9,6 +9,20 @@
   },
   "cycles": [
     {
+      "cycle": "5.59",
+      "latest": "5.59.2",
+      "latestReleaseDate": "2026-11-25",
+      "lts": false,
+      "releaseDate": "2026-11-25"
+    },
+    {
+      "cycle": "5.58",
+      "latest": "5.58.1",
+      "latestReleaseDate": "2026-11-20",
+      "lts": false,
+      "releaseDate": "2026-11-20"
+    },
+    {
       "cycle": "5.57",
       "latest": "5.57.3",
       "latestReleaseDate": "2026-10-26",
@@ -1430,10 +1444,10 @@
       "releaseDate": "2016-12-02"
     }
   ],
-  "fetched_at": "2026-11-03T01:19:11Z",
+  "fetched_at": "2026-11-27T03:48:49Z",
   "slug": "svelte",
   "source": "release-data",
-  "source_commit": "199c765e2aba1337cd6d3e679807b7ade9609efa",
+  "source_commit": "501cc17807f1bd6c028f0ab861f1be6853c94f4f",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/svelte.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

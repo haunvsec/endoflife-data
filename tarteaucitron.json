@@ -268,10 +268,10 @@
       "releaseDate": "2018-08-28"
     }
   ],
-  "fetched_at": "2026-11-03T01:19:11Z",
+  "fetched_at": "2026-11-27T03:48:49Z",
   "slug": "tarteaucitron",
   "source": "release-data",
-  "source_commit": "199c765e2aba1337cd6d3e679807b7ade9609efa",
+  "source_commit": "501cc17807f1bd6c028f0ab861f1be6853c94f4f",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/tarteaucitron.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

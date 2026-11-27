@@ -9,66 +9,479 @@
   },
   "cycles": [
     {
-      "cycle": "2.56",
-      "lts": false
-    },
-    {
       "cycle": "2.55",
-      "lts": false
+      "latest": "2.55.1",
+      "latestReleaseDate": "2026-11-03",
+      "lts": false,
+      "releaseDate": "2026-11-03"
     },
     {
       "cycle": "2.54",
-      "lts": false
+      "latest": "2.54.1",
+      "latestReleaseDate": "2026-11-03",
+      "lts": false,
+      "releaseDate": "2026-11-03"
     },
     {
       "cycle": "2.53",
-      "lts": false
+      "latest": "2.53.1",
+      "latestReleaseDate": "2026-11-03",
+      "lts": false,
+      "releaseDate": "2026-11-03"
     },
     {
       "cycle": "2.52",
-      "lts": false
+      "latest": "2.52.1",
+      "latestReleaseDate": "2026-11-03",
+      "lts": false,
+      "releaseDate": "2026-11-03"
     },
     {
       "cycle": "2.51",
-      "lts": false
+      "latest": "2.51.3",
+      "latestReleaseDate": "2026-11-03",
+      "lts": false,
+      "releaseDate": "2026-11-03"
     },
     {
       "cycle": "2.50",
-      "lts": false
+      "latest": "2.50.2",
+      "latestReleaseDate": "2026-11-03",
+      "lts": false,
+      "releaseDate": "2026-11-03"
+    },
+    {
+      "cycle": "2.56",
+      "latest": "2.56.1",
+      "latestReleaseDate": "2026-10-26",
+      "lts": false,
+      "releaseDate": "2026-10-26"
     },
     {
       "cycle": "2.49",
-      "lts": false
+      "latest": "2.49.1",
+      "latestReleaseDate": "2025-06-13",
+      "lts": false,
+      "releaseDate": "2025-06-13"
     },
     {
       "cycle": "2.48",
-      "lts": false
+      "latest": "2.48.2",
+      "latestReleaseDate": "2025-06-13",
+      "lts": false,
+      "releaseDate": "2025-06-13"
     },
     {
       "cycle": "2.47",
-      "lts": false
+      "latest": "2.47.3",
+      "latestReleaseDate": "2025-06-13",
+      "lts": false,
+      "releaseDate": "2025-06-13"
     },
     {
       "cycle": "2.46",
-      "lts": false
+      "latest": "2.46.4",
+      "latestReleaseDate": "2025-06-13",
+      "lts": false,
+      "releaseDate": "2025-06-13"
     },
     {
       "cycle": "2.45",
-      "lts": false
+      "latest": "2.45.4",
+      "latestReleaseDate": "2025-06-13",
+      "lts": false,
+      "releaseDate": "2025-06-13"
     },
     {
       "cycle": "2.44",
-      "lts": false
+      "latest": "2.44.4",
+      "latestReleaseDate": "2025-06-13",
+      "lts": false,
+      "releaseDate": "2025-06-13"
     },
     {
       "cycle": "2.43",
-      "lts": false
+      "latest": "2.43.7",
+      "latestReleaseDate": "2025-06-13",
+      "lts": false,
+      "releaseDate": "2025-06-13"
+    },
+    {
+      "cycle": "2.42",
+      "latest": "2.42.4",
+      "latestReleaseDate": "2024-12-19",
+      "lts": false,
+      "releaseDate": "2024-12-19"
+    },
+    {
+      "cycle": "2.41",
+      "latest": "2.41.3",
+      "latestReleaseDate": "2024-12-19",
+      "lts": false,
+      "releaseDate": "2024-12-19"
+    },
+    {
+      "cycle": "2.40",
+      "latest": "2.40.4",
+      "latestReleaseDate": "2024-12-19",
+      "lts": false,
+      "releaseDate": "2024-12-19"
+    },
+    {
+      "cycle": "2.39",
+      "latest": "2.39.5",
+      "latestReleaseDate": "2024-05-30",
+      "lts": false,
+      "releaseDate": "2024-05-30"
+    },
+    {
+      "cycle": "2.38",
+      "latest": "2.38.5",
+      "latestReleaseDate": "2023-04-17",
+      "lts": false,
+      "releaseDate": "2023-04-17"
+    },
+    {
+      "cycle": "2.37",
+      "latest": "2.37.7",
+      "latestReleaseDate": "2023-04-17",
+      "lts": false,
+      "releaseDate": "2023-04-17"
+    },
+    {
+      "cycle": "2.36",
+      "latest": "2.36.6",
+      "latestReleaseDate": "2023-04-17",
+      "lts": false,
+      "releaseDate": "2023-04-17"
+    },
+    {
+      "cycle": "2.35",
+      "latest": "2.35.8",
+      "latestReleaseDate": "2023-04-17",
+      "lts": false,
+      "releaseDate": "2023-04-17"
+    },
+    {
+      "cycle": "2.34",
+      "latest": "2.34.8",
+      "latestReleaseDate": "2023-04-17",
+      "lts": false,
+      "releaseDate": "2023-04-17"
+    },
+    {
+      "cycle": "2.33",
+      "latest": "2.33.8",
+      "latestReleaseDate": "2023-04-17",
+      "lts": false,
+      "releaseDate": "2023-04-17"
+    },
+    {
+      "cycle": "2.32",
+      "latest": "2.32.7",
+      "latestReleaseDate": "2023-04-17",
+      "lts": false,
+      "releaseDate": "2023-04-17"
+    },
+    {
+      "cycle": "2.31",
+      "latest": "2.31.8",
+      "latestReleaseDate": "2023-04-17",
+      "lts": false,
+      "releaseDate": "2023-04-17"
+    },
+    {
+      "cycle": "2.30",
+      "latest": "2.30.9",
+      "latestReleaseDate": "2023-04-17",
+      "lts": false,
+      "releaseDate": "2023-04-17"
+    },
+    {
+      "cycle": "2.29",
+      "latest": "2.29.3",
+      "latestReleaseDate": "2021-03-08",
+      "lts": false,
+      "releaseDate": "2021-03-08"
+    },
+    {
+      "cycle": "2.28",
+      "latest": "2.28.1",
+      "latestReleaseDate": "2021-03-08",
+      "lts": false,
+      "releaseDate": "2021-03-08"
+    },
+    {
+      "cycle": "2.27",
+      "latest": "2.27.1",
+      "latestReleaseDate": "2021-03-08",
+      "lts": false,
+      "releaseDate": "2021-03-08"
+    },
+    {
+      "cycle": "2.26",
+      "latest": "2.26.3",
+      "latestReleaseDate": "2021-03-08",
+      "lts": false,
+      "releaseDate": "2021-03-08"
+    },
+    {
+      "cycle": "2.25",
+      "latest": "2.25.5",
+      "latestReleaseDate": "2021-03-08",
+      "lts": false,
+      "releaseDate": "2021-03-08"
+    },
+    {
+      "cycle": "2.24",
+      "latest": "2.24.4",
+      "latestReleaseDate": "2021-03-08",
+      "lts": false,
+      "releaseDate": "2021-03-08"
+    },
+    {
+      "cycle": "2.23",
+      "latest": "2.23.4",
+      "latestReleaseDate": "2021-03-08",
+      "lts": false,
+      "releaseDate": "2021-03-08"
+    },
+    {
+      "cycle": "2.22",
+      "latest": "2.22.5",
+      "latestReleaseDate": "2021-03-08",
+      "lts": false,
+      "releaseDate": "2021-03-08"
+    },
+    {
+      "cycle": "2.21",
+      "latest": "2.21.4",
+      "latestReleaseDate": "2021-03-08",
+      "lts": false,
+      "releaseDate": "2021-03-08"
+    },
+    {
+      "cycle": "2.20",
+      "latest": "2.20.5",
+      "latestReleaseDate": "2021-03-08",
+      "lts": false,
+      "releaseDate": "2021-03-08"
+    },
+    {
+      "cycle": "2.19",
+      "latest": "2.19.6",
+      "latestReleaseDate": "2021-03-08",
+      "lts": false,
+      "releaseDate": "2021-03-08"
+    },
+    {
+      "cycle": "2.18",
+      "latest": "2.18.5",
+      "latestReleaseDate": "2021-03-08",
+      "lts": false,
+      "releaseDate": "2021-03-08"
+    },
+    {
+      "cycle": "2.17",
+      "latest": "2.17.6",
+      "latestReleaseDate": "2021-03-08",
+      "lts": false,
+      "releaseDate": "2021-03-08"
+    },
+    {
+      "cycle": "2.16",
+      "latest": "2.16.6",
+      "latestReleaseDate": "2019-12-06",
+      "lts": false,
+      "releaseDate": "2019-12-06"
+    },
+    {
+      "cycle": "2.15",
+      "latest": "2.15.4",
+      "latestReleaseDate": "2019-12-06",
+      "lts": false,
+      "releaseDate": "2019-12-06"
+    },
+    {
+      "cycle": "2.14",
+      "latest": "2.14.6",
+      "latestReleaseDate": "2019-12-06",
+      "lts": false,
+      "releaseDate": "2019-12-06"
+    },
+    {
+      "cycle": "2.13",
+      "latest": "2.13.7",
+      "latestReleaseDate": "2018-05-22",
+      "lts": false,
+      "releaseDate": "2018-05-22"
+    },
+    {
+      "cycle": "2.12",
+      "latest": "2.12.5",
+      "latestReleaseDate": "2017-09-22",
+      "lts": false,
+      "releaseDate": "2017-09-22"
+    },
+    {
+      "cycle": "2.11",
+      "latest": "2.11.4",
+      "latestReleaseDate": "2017-09-22",
+      "lts": false,
+      "releaseDate": "2017-09-22"
+    },
+    {
+      "cycle": "2.10",
+      "latest": "2.10.5",
+      "latestReleaseDate": "2017-09-22",
+      "lts": false,
+      "releaseDate": "2017-09-22"
+    },
+    {
+      "cycle": "2.9",
+      "latest": "2.9.5",
+      "latestReleaseDate": "2017-07-30",
+      "lts": false,
+      "releaseDate": "2017-07-30"
+    },
+    {
+      "cycle": "2.8",
+      "latest": "2.8.6",
+      "latestReleaseDate": "2017-07-30",
+      "lts": false,
+      "releaseDate": "2017-07-30"
+    },
+    {
+      "cycle": "2.7",
+      "latest": "2.7.6",
+      "latestReleaseDate": "2017-07-30",
+      "lts": false,
+      "releaseDate": "2017-07-30"
+    },
+    {
+      "cycle": "2.6",
+      "latest": "2.6.7",
+      "latestReleaseDate": "2017-05-05",
+      "lts": false,
+      "releaseDate": "2017-05-05"
+    },
+    {
+      "cycle": "2.5",
+      "latest": "2.5.6",
+      "latestReleaseDate": "2017-05-05",
+      "lts": false,
+      "releaseDate": "2017-05-05"
+    },
+    {
+      "cycle": "2.4",
+      "latest": "2.4.12",
+      "latestReleaseDate": "2017-05-05",
+      "lts": false,
+      "releaseDate": "2017-05-05"
+    },
+    {
+      "cycle": "2.3",
+      "latest": "2.3.10",
+      "latestReleaseDate": "2015-09-28",
+      "lts": false,
+      "releaseDate": "2015-09-28"
+    },
+    {
+      "cycle": "2.2",
+      "latest": "2.2.3",
+      "latestReleaseDate": "2015-09-04",
+      "lts": false,
+      "releaseDate": "2015-09-04"
+    },
+    {
+      "cycle": "2.1",
+      "latest": "2.1.4",
+      "latestReleaseDate": "2014-12-17",
+      "lts": false,
+      "releaseDate": "2014-12-17"
+    },
+    {
+      "cycle": "2.0",
+      "latest": "2.0.5",
+      "latestReleaseDate": "2014-12-17",
+      "lts": false,
+      "releaseDate": "2014-12-17"
+    },
+    {
+      "cycle": "1.9",
+      "latest": "1.9.5",
+      "latestReleaseDate": "2014-12-17",
+      "lts": false,
+      "releaseDate": "2014-12-17"
+    },
+    {
+      "cycle": "1.8",
+      "latest": "1.8.5.6",
+      "latestReleaseDate": "2014-12-17",
+      "lts": false,
+      "releaseDate": "2014-12-17"
+    },
+    {
+      "cycle": "1.7",
+      "latest": "1.7.12.4",
+      "latestReleaseDate": "2012-10-17",
+      "lts": false,
+      "releaseDate": "2012-10-17"
+    },
+    {
+      "cycle": "1.6",
+      "latest": "1.6.6.3",
+      "latestReleaseDate": "2010-12-15",
+      "lts": false,
+      "releaseDate": "2010-12-15"
+    },
+    {
+      "cycle": "1.5",
+      "latest": "1.5.6.6",
+      "latestReleaseDate": "2008-12-16",
+      "lts": false,
+      "releaseDate": "2008-12-16"
+    },
+    {
+      "cycle": "1.4",
+      "latest": "1.4.4.5",
+      "latestReleaseDate": "2008-07-16",
+      "lts": false,
+      "releaseDate": "2008-07-16"
+    },
+    {
+      "cycle": "1.3",
+      "latest": "1.3.3",
+      "latestReleaseDate": "2006-05-15",
+      "lts": false,
+      "releaseDate": "2006-05-15"
+    },
+    {
+      "cycle": "1.2",
+      "latest": "1.2.6",
+      "latestReleaseDate": "2006-04-07",
+      "lts": false,
+      "releaseDate": "2006-04-07"
+    },
+    {
+      "cycle": "1.1",
+      "latest": "1.1.6",
+      "latestReleaseDate": "2006-01-29",
+      "lts": false,
+      "releaseDate": "2006-01-29"
+    },
+    {
+      "cycle": "1.0",
+      "latest": "1.0.13",
+      "latestReleaseDate": "2006-01-27",
+      "lts": false,
+      "releaseDate": "2006-01-27"
     }
   ],
-  "fetched_at": "2026-11-03T01:19:11Z",
+  "fetched_at": "2026-11-27T03:48:49Z",
   "slug": "git",
   "source": "release-data",
-  "source_commit": "199c765e2aba1337cd6d3e679807b7ade9609efa",
+  "source_commit": "501cc17807f1bd6c028f0ab861f1be6853c94f4f",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/git.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

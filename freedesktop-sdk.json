@@ -9,18 +9,18 @@
   },
   "cycles": [
     {
+      "cycle": "25.08",
+      "latest": "25.08.20",
+      "latestReleaseDate": "2026-11-16",
+      "lts": false,
+      "releaseDate": "2026-11-16"
+    },
+    {
       "cycle": "26.08",
       "latest": "26.08.4",
       "latestReleaseDate": "2026-10-26",
       "lts": false,
       "releaseDate": "2026-10-26"
-    },
-    {
-      "cycle": "25.08",
-      "latest": "25.08.19",
-      "latestReleaseDate": "2026-10-21",
-      "lts": false,
-      "releaseDate": "2026-10-21"
     },
     {
       "cycle": "24.08",
@@ -72,10 +72,10 @@
       "releaseDate": "2019-12-29"
     }
   ],
-  "fetched_at": "2026-11-03T01:19:11Z",
+  "fetched_at": "2026-11-27T03:48:49Z",
   "slug": "freedesktop-sdk",
   "source": "release-data",
-  "source_commit": "199c765e2aba1337cd6d3e679807b7ade9609efa",
+  "source_commit": "501cc17807f1bd6c028f0ab861f1be6853c94f4f",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/freedesktop-sdk.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

@@ -12,8 +12,8 @@
       "cycle": "6.1",
       "eoas": "2027-04-30",
       "eol": "2027-12-31",
-      "latest": "6.1.2",
-      "latestReleaseDate": "2026-10-06",
+      "latest": "6.1.3",
+      "latestReleaseDate": "2026-11-03",
       "lts": false,
       "supportedPythonVersions": "3.12 - 3.15 (added in 6.1.3)"
     },
@@ -21,8 +21,8 @@
       "cycle": "6.0",
       "eoas": "2026-08-04",
       "eol": "2027-04-30",
-      "latest": "6.0.9",
-      "latestReleaseDate": "2026-10-06",
+      "latest": "6.0.10",
+      "latestReleaseDate": "2026-11-03",
       "lts": false,
       "supportedPythonVersions": "3.12 - 3.14"
     },
@@ -30,8 +30,8 @@
       "cycle": "5.2",
       "eoas": "2025-12-03",
       "eol": "2028-04-30",
-      "latest": "5.2.18",
-      "latestReleaseDate": "2026-10-06",
+      "latest": "5.2.19",
+      "latestReleaseDate": "2026-11-03",
       "lts": false,
       "supportedPythonVersions": "3.10 - 3.14 (added in 5.2.8)"
     },
@@ -199,10 +199,10 @@
       "lts": false
     }
   ],
-  "fetched_at": "2026-11-03T01:19:11Z",
+  "fetched_at": "2026-11-27T03:48:49Z",
   "slug": "django",
   "source": "release-data",
-  "source_commit": "199c765e2aba1337cd6d3e679807b7ade9609efa",
+  "source_commit": "501cc17807f1bd6c028f0ab861f1be6853c94f4f",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/django.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

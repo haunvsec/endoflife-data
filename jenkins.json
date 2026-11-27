@@ -9,15 +9,43 @@
   },
   "cycles": [
     {
-      "cycle": "2.588",
-      "latest": "2.588",
-      "latestReleaseDate": "2026-10-26",
+      "cycle": "2.580",
+      "latest": "2.580.3",
+      "latestReleaseDate": "2026-11-25",
       "lts": false,
-      "releaseDate": "2026-10-26"
+      "releaseDate": "2026-11-25"
     },
     {
-      "cycle": "2.580",
-      "latest": "2.580.2",
+      "cycle": "2.592",
+      "latest": "2.592",
+      "latestReleaseDate": "2026-11-24",
+      "lts": false,
+      "releaseDate": "2026-11-24"
+    },
+    {
+      "cycle": "2.591",
+      "latest": "2.591",
+      "latestReleaseDate": "2026-11-17",
+      "lts": false,
+      "releaseDate": "2026-11-17"
+    },
+    {
+      "cycle": "2.590",
+      "latest": "2.590",
+      "latestReleaseDate": "2026-11-10",
+      "lts": false,
+      "releaseDate": "2026-11-10"
+    },
+    {
+      "cycle": "2.589",
+      "latest": "2.589",
+      "latestReleaseDate": "2026-11-03",
+      "lts": false,
+      "releaseDate": "2026-11-03"
+    },
+    {
+      "cycle": "2.588",
+      "latest": "2.588",
       "latestReleaseDate": "2026-10-26",
       "lts": false,
       "releaseDate": "2026-10-26"
@@ -5805,10 +5833,10 @@
       "releaseDate": "2011-06-17"
     }
   ],
-  "fetched_at": "2026-11-03T01:19:11Z",
+  "fetched_at": "2026-11-27T03:48:49Z",
   "slug": "jenkins",
   "source": "release-data",
-  "source_commit": "199c765e2aba1337cd6d3e679807b7ade9609efa",
+  "source_commit": "501cc17807f1bd6c028f0ab861f1be6853c94f4f",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/jenkins.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

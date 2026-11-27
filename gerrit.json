@@ -9,25 +9,32 @@
   },
   "cycles": [
     {
-      "cycle": "3.14",
-      "latest": "3.14.4",
-      "latestReleaseDate": "2026-09-23",
+      "cycle": "3.15",
+      "latest": "3.15.0",
+      "latestReleaseDate": "2026-11-14",
       "lts": false,
-      "releaseDate": "2026-09-23"
+      "releaseDate": "2026-11-14"
+    },
+    {
+      "cycle": "3.14",
+      "latest": "3.14.6",
+      "latestReleaseDate": "2026-11-12",
+      "lts": false,
+      "releaseDate": "2026-11-12"
     },
     {
       "cycle": "3.13",
-      "latest": "3.13.10",
-      "latestReleaseDate": "2026-09-23",
+      "latest": "3.13.11",
+      "latestReleaseDate": "2026-11-12",
       "lts": false,
-      "releaseDate": "2026-09-23"
+      "releaseDate": "2026-11-12"
     },
     {
       "cycle": "3.12",
-      "latest": "3.12.11",
-      "latestReleaseDate": "2026-09-23",
+      "latest": "3.12.12",
+      "latestReleaseDate": "2026-11-12",
       "lts": false,
-      "releaseDate": "2026-09-23"
+      "releaseDate": "2026-11-12"
     },
     {
       "cycle": "3.11",
@@ -233,10 +240,10 @@
       "releaseDate": "2009-11-05"
     }
   ],
-  "fetched_at": "2026-11-03T01:19:11Z",
+  "fetched_at": "2026-11-27T03:48:49Z",
   "slug": "gerrit",
   "source": "release-data",
-  "source_commit": "199c765e2aba1337cd6d3e679807b7ade9609efa",
+  "source_commit": "501cc17807f1bd6c028f0ab861f1be6853c94f4f",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/gerrit.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

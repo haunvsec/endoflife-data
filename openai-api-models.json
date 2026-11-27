@@ -151,7 +151,7 @@
       "eol": "2026-12-11",
       "link": "https://developers.openai.com/api/docs/models/o3-pro",
       "lts": false,
-      "recommendedReplacement": "gpt-5.6-sol ( reasoning.mode: pro )",
+      "recommendedReplacement": "gpt-6.1-sol ( reasoning.mode: pro ) in the Responses API",
       "releaseLabel": "o3-pro"
     },
     {
@@ -187,7 +187,7 @@
       "eol": "2026-12-11",
       "link": "https://developers.openai.com/api/docs/models/o3",
       "lts": false,
-      "recommendedReplacement": "gpt-5.6-sol",
+      "recommendedReplacement": "gpt-6.1-sol",
       "releaseLabel": "o3"
     },
     {
@@ -264,7 +264,7 @@
       "link": "https://developers.openai.com/api/docs/models/gpt-realtime-mini",
       "lts": false,
       "recommendedReplacement": "gpt-realtime-2.1-mini",
-      "releaseLabel": "GPT-Realtime Mini"
+      "releaseLabel": "GPT-Realtime mini"
     },
     {
       "aliases": [
@@ -273,7 +273,7 @@
       "cycle": "gpt-realtime-2.1-mini",
       "link": "https://developers.openai.com/api/docs/models/gpt-realtime-2.1-mini",
       "lts": false,
-      "releaseLabel": "GPT-Realtime-2.1 Mini"
+      "releaseLabel": "GPT-Realtime-2.1 mini"
     },
     {
       "aliases": [
@@ -343,13 +343,41 @@
     },
     {
       "aliases": [
+        "gpt-live-1.1",
+        "gpt-live-1.1"
+      ],
+      "cycle": "gpt-live-1.1",
+      "link": "https://developers.openai.com/api/docs/models/gpt-live-1.1",
+      "lts": false,
+      "releaseLabel": "GPT-Live-1.1"
+    },
+    {
+      "aliases": [
         "gpt-live-1",
         "gpt-live-1"
       ],
       "cycle": "gpt-live-1",
       "link": "https://developers.openai.com/api/docs/models/gpt-live-1",
       "lts": false,
-      "releaseLabel": "GPT-Live 1"
+      "releaseLabel": "GPT-Live-1"
+    },
+    {
+      "aliases": [
+        "gpt-image-2.6-sunburst"
+      ],
+      "cycle": "gpt-image-2.6-sunburst",
+      "link": "https://developers.openai.com/api/docs/models/gpt-image-2.6-sunburst",
+      "lts": false,
+      "releaseLabel": "GPT-Image-2.6 Sunburst"
+    },
+    {
+      "aliases": [
+        "gpt-image-2.6-flare"
+      ],
+      "cycle": "gpt-image-2.6-flare",
+      "link": "https://developers.openai.com/api/docs/models/gpt-image-2.6-flare",
+      "lts": false,
+      "releaseLabel": "GPT-Image-2.6 Flare"
     },
     {
       "aliases": [
@@ -376,8 +404,11 @@
         "gpt-image-2-2026-04-21"
       ],
       "cycle": "gpt-image-2",
+      "eoas": "2026-11-10",
+      "eol": "2027-02-10",
       "link": "https://developers.openai.com/api/docs/models/gpt-image-2",
       "lts": false,
+      "recommendedReplacement": "gpt-image-2.6-sunburst or gpt-image-2.6-flare",
       "releaseLabel": "GPT-Image-2"
     },
     {
@@ -389,8 +420,8 @@
       "eol": "2026-12-01",
       "link": "https://developers.openai.com/api/docs/models/gpt-image-1.5",
       "lts": false,
-      "recommendedReplacement": "gpt-image-2.5-sunburst or gpt-image-2.5-flare",
-      "releaseLabel": "GPT-Image-1.5"
+      "recommendedReplacement": "gpt-image-2.6-sunburst or gpt-image-2.6-flare",
+      "releaseLabel": "GPT Image 1.5"
     },
     {
       "aliases": [
@@ -401,8 +432,8 @@
       "eol": "2026-12-01",
       "link": "https://developers.openai.com/api/docs/models/gpt-image-1-mini",
       "lts": false,
-      "recommendedReplacement": "gpt-image-2.5-sunburst or gpt-image-2.5-flare",
-      "releaseLabel": "GPT-Image-1 Mini"
+      "recommendedReplacement": "gpt-image-2.6-sunburst or gpt-image-2.6-flare",
+      "releaseLabel": "GPT Image 1 mini"
     },
     {
       "aliases": [
@@ -414,7 +445,7 @@
       "link": "https://developers.openai.com/api/docs/models/gpt-image-1",
       "lts": false,
       "recommendedReplacement": "gpt-image-2.5-sunburst or gpt-image-2.5-flare",
-      "releaseLabel": "GPT-Image-1"
+      "releaseLabel": "GPT Image 1"
     },
     {
       "aliases": [
@@ -427,7 +458,7 @@
       "link": "https://developers.openai.com/api/docs/models/gpt-audio-mini",
       "lts": false,
       "recommendedReplacement": "gpt-audio-1.5",
-      "releaseLabel": "GPT-Audio Mini"
+      "releaseLabel": "GPT-Audio mini"
     },
     {
       "aliases": [
@@ -449,6 +480,20 @@
       "lts": false,
       "recommendedReplacement": "gpt-audio-1.5",
       "releaseLabel": "GPT-Audio"
+    },
+    {
+      "aliases": [],
+      "cycle": "gpt-6.2-sol",
+      "link": "https://developers.openai.com/api/docs/models/gpt-6.2-sol",
+      "lts": false,
+      "releaseLabel": "GPT-6.2 Sol"
+    },
+    {
+      "aliases": [],
+      "cycle": "gpt-6.2-astra",
+      "link": "https://developers.openai.com/api/docs/models/gpt-6.2-astra",
+      "lts": false,
+      "releaseLabel": "GPT-6.2 Astra"
     },
     {
       "aliases": [
@@ -485,6 +530,15 @@
       "link": "https://developers.openai.com/api/docs/models/gpt-6-luna",
       "lts": false,
       "releaseLabel": "GPT-6 Luna"
+    },
+    {
+      "aliases": [
+        "gpt-6-cyber"
+      ],
+      "cycle": "gpt-6-cyber",
+      "link": "https://developers.openai.com/api/docs/models/gpt-6-cyber",
+      "lts": false,
+      "releaseLabel": "GPT-6 Cyber"
     },
     {
       "aliases": [
@@ -577,7 +631,7 @@
       "cycle": "gpt-5.4-mini",
       "link": "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
       "lts": false,
-      "releaseLabel": "GPT-5.4 Mini"
+      "releaseLabel": "GPT-5.4 mini"
     },
     {
       "aliases": [
@@ -664,7 +718,7 @@
       "link": "https://developers.openai.com/api/docs/models/gpt-5.1-codex-mini",
       "lts": false,
       "recommendedReplacement": "gpt-5.6-terra",
-      "releaseLabel": "GPT-5.1-Codex Mini"
+      "releaseLabel": "GPT-5.1-Codex-Mini"
     },
     {
       "aliases": [
@@ -723,8 +777,8 @@
       "eol": "2026-12-11",
       "link": "https://developers.openai.com/api/docs/models/gpt-5-pro",
       "lts": false,
-      "recommendedReplacement": "gpt-5.6-sol ( reasoning.mode: pro )",
-      "releaseLabel": "GPT-5 Pro"
+      "recommendedReplacement": "gpt-6.1-sol ( reasoning.mode: pro ) in the Responses API",
+      "releaseLabel": "GPT-5 pro"
     },
     {
       "aliases": [
@@ -735,7 +789,7 @@
       "eol": "2026-12-11",
       "link": "https://developers.openai.com/api/docs/models/gpt-5-nano",
       "lts": false,
-      "recommendedReplacement": "gpt-5.6-luna",
+      "recommendedReplacement": "gpt-6-luna",
       "releaseLabel": "GPT-5 nano"
     },
     {
@@ -747,8 +801,8 @@
       "eol": "2026-12-11",
       "link": "https://developers.openai.com/api/docs/models/gpt-5-mini",
       "lts": false,
-      "recommendedReplacement": "gpt-5.6-terra",
-      "releaseLabel": "GPT-5 Mini"
+      "recommendedReplacement": "gpt-6.1-terra",
+      "releaseLabel": "GPT-5 mini"
     },
     {
       "aliases": [
@@ -783,7 +837,7 @@
       "eol": "2026-12-11",
       "link": "https://developers.openai.com/api/docs/models/gpt-5",
       "lts": false,
-      "recommendedReplacement": "gpt-5.6-sol",
+      "recommendedReplacement": "gpt-6.1-sol",
       "releaseLabel": "GPT-5"
     },
     {
@@ -821,7 +875,7 @@
       "link": "https://developers.openai.com/api/docs/models/gpt-4o-mini-tts",
       "lts": false,
       "recommendedReplacement": "gpt-realtime-2.1-mini",
-      "releaseLabel": "GPT-4o Mini TTS"
+      "releaseLabel": "GPT-4o mini TTS"
     },
     {
       "aliases": [
@@ -829,11 +883,11 @@
         "gpt-4o-mini-transcribe-2025-12-15"
       ],
       "cycle": "gpt-4o-mini-transcribe",
-      "eoas": "2026-08-26",
-      "eol": "2027-02-26",
+      "eoas": "2026-07-20",
+      "eol": "2027-01-20",
       "link": "https://developers.openai.com/api/docs/models/gpt-4o-mini-transcribe",
       "lts": false,
-      "recommendedReplacement": "gpt-live-transcribe or gpt-transcribe",
+      "recommendedReplacement": "gpt-4o-mini-transcribe-2025-12-15",
       "releaseLabel": "GPT-4o Mini Transcribe"
     },
     {
@@ -846,7 +900,7 @@
       "link": "https://developers.openai.com/api/docs/models/gpt-4o-mini",
       "lts": false,
       "recommendedReplacement": "gpt-6-luna",
-      "releaseLabel": "GPT-4o Mini"
+      "releaseLabel": "GPT-4o mini"
     },
     {
       "aliases": [
@@ -884,7 +938,7 @@
       "link": "https://developers.openai.com/api/docs/models/gpt-4.1-mini",
       "lts": false,
       "recommendedReplacement": "gpt-6-luna",
-      "releaseLabel": "GPT-4.1 Mini"
+      "releaseLabel": "GPT-4.1 mini"
     },
     {
       "aliases": [
@@ -970,7 +1024,7 @@
       "eol": "2026-12-01",
       "link": "https://developers.openai.com/api/docs/models/chatgpt-image-latest",
       "lts": false,
-      "recommendedReplacement": "gpt-image-2.5-sunburst or gpt-image-2.5-flare",
+      "recommendedReplacement": "gpt-image-2.6-sunburst or gpt-image-2.6-flare",
       "releaseLabel": "chatgpt-image-latest"
     },
     {
@@ -1007,10 +1061,10 @@
       "releaseLabel": "babbage-002"
     }
   ],
-  "fetched_at": "2026-11-03T01:19:11Z",
+  "fetched_at": "2026-11-27T03:48:49Z",
   "slug": "openai-api-models",
   "source": "release-data",
-  "source_commit": "199c765e2aba1337cd6d3e679807b7ade9609efa",
+  "source_commit": "501cc17807f1bd6c028f0ab861f1be6853c94f4f",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/openai-api-models.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

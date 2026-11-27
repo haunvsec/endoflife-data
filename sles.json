@@ -9,6 +9,13 @@
   },
   "cycles": [
     {
+      "cycle": "16.1",
+      "eol": "2028-11-30",
+      "extendedSupport": "2031-11-30",
+      "lts": false,
+      "releaseDate": "2026-11-10"
+    },
+    {
       "cycle": "16.0",
       "eol": "2027-11-30",
       "extendedSupport": "2030-11-30",
@@ -182,10 +189,10 @@
       "releaseDate": "2006-07-17"
     }
   ],
-  "fetched_at": "2026-11-03T01:19:11Z",
+  "fetched_at": "2026-11-27T03:48:49Z",
   "slug": "sles",
   "source": "release-data",
-  "source_commit": "199c765e2aba1337cd6d3e679807b7ade9609efa",
+  "source_commit": "501cc17807f1bd6c028f0ab861f1be6853c94f4f",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/sles.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

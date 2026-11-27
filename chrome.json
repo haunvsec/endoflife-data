@@ -9,6 +9,11 @@
   },
   "cycles": [
     {
+      "cycle": "158",
+      "lts": false,
+      "releaseDate": "2026-11-17"
+    },
+    {
       "cycle": "157",
       "lts": false,
       "releaseDate": "2026-11-03"
@@ -462,17 +467,12 @@
       "cycle": "66",
       "lts": false,
       "releaseDate": "2018-04-17"
-    },
-    {
-      "cycle": "65",
-      "lts": false,
-      "releaseDate": "2018-03-06"
     }
   ],
-  "fetched_at": "2026-11-03T01:19:11Z",
+  "fetched_at": "2026-11-27T03:48:49Z",
   "slug": "chrome",
   "source": "release-data",
-  "source_commit": "199c765e2aba1337cd6d3e679807b7ade9609efa",
+  "source_commit": "501cc17807f1bd6c028f0ab861f1be6853c94f4f",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/chrome.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

@@ -10,17 +10,17 @@
   "cycles": [
     {
       "cycle": "1.13",
-      "latest": "1.13.5",
-      "latestReleaseDate": "2026-10-29",
+      "latest": "1.13.10",
+      "latestReleaseDate": "2026-11-23",
       "lts": false,
-      "releaseDate": "2026-10-29"
+      "releaseDate": "2026-11-23"
     },
     {
       "cycle": "1.12",
-      "latest": "1.12.11",
-      "latestReleaseDate": "2026-10-29",
+      "latest": "1.12.12",
+      "latestReleaseDate": "2026-11-05",
       "lts": false,
-      "releaseDate": "2026-10-29"
+      "releaseDate": "2026-11-05"
     },
     {
       "cycle": "1.11",
@@ -65,10 +65,10 @@
       "releaseDate": "2024-07-09"
     }
   ],
-  "fetched_at": "2026-11-03T01:19:11Z",
+  "fetched_at": "2026-11-27T03:48:49Z",
   "slug": "opentofu",
   "source": "release-data",
-  "source_commit": "199c765e2aba1337cd6d3e679807b7ade9609efa",
+  "source_commit": "501cc17807f1bd6c028f0ab861f1be6853c94f4f",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/opentofu.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

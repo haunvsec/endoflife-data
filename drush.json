@@ -15,8 +15,8 @@
     },
     {
       "cycle": "13",
-      "latest": "13.8.0",
-      "latestReleaseDate": "2026-09-08",
+      "latest": "13.8.1",
+      "latestReleaseDate": "2026-11-10",
       "lts": false,
       "supportedPhpVersions": "8.3+"
     },
@@ -84,10 +84,10 @@
       "supportedPhpVersions": "5.2.0+"
     }
   ],
-  "fetched_at": "2026-11-03T01:19:11Z",
+  "fetched_at": "2026-11-27T03:48:49Z",
   "slug": "drush",
   "source": "release-data",
-  "source_commit": "199c765e2aba1337cd6d3e679807b7ade9609efa",
+  "source_commit": "501cc17807f1bd6c028f0ab861f1be6853c94f4f",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/drush.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

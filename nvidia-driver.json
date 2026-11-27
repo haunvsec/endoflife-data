@@ -9,6 +9,13 @@
   },
   "cycles": [
     {
+      "cycle": "r620-linux",
+      "latest": "620.70.10",
+      "latestReleaseDate": "2026-11-23",
+      "link": "https://docs.nvidia.com/datacenter/tesla/tesla-release-notes-620-70-10/index.html",
+      "lts": false
+    },
+    {
       "cycle": "r615-linux",
       "latest": "615.71.10",
       "latestReleaseDate": "2026-10-19",
@@ -30,17 +37,10 @@
       "lts": false
     },
     {
-      "cycle": "r595-windows",
-      "latest": "597.30",
-      "latestReleaseDate": "2026-10-22",
-      "link": "https://docs.nvidia.com/datacenter/tesla/tesla-release-notes-595-112-07/index.html",
-      "lts": false
-    },
-    {
       "cycle": "r595-linux",
-      "latest": "595.112.07",
-      "latestReleaseDate": "2026-10-22",
-      "link": "https://docs.nvidia.com/datacenter/tesla/tesla-release-notes-595-112-07/index.html",
+      "latest": "595.112.13",
+      "latestReleaseDate": "2026-11-23",
+      "link": "https://docs.nvidia.com/datacenter/tesla/tesla-release-notes-595-112-13/index.html",
       "lts": false
     },
     {
@@ -58,17 +58,10 @@
       "lts": false
     },
     {
-      "cycle": "r580-windows",
-      "latest": "582.99",
-      "latestReleaseDate": "2026-10-21",
-      "link": "https://docs.nvidia.com/datacenter/tesla/tesla-release-notes-580-196-07/index.html",
-      "lts": false
-    },
-    {
       "cycle": "r580-linux",
-      "latest": "580.196.07",
-      "latestReleaseDate": "2026-10-21",
-      "link": "https://docs.nvidia.com/datacenter/tesla/tesla-release-notes-580-196-07/index.html",
+      "latest": "580.196.11",
+      "latestReleaseDate": "2026-11-23",
+      "link": "https://docs.nvidia.com/datacenter/tesla/tesla-release-notes-580-196-11/index.html",
       "lts": false
     },
     {
@@ -254,10 +247,10 @@
       "lts": false
     }
   ],
-  "fetched_at": "2026-11-03T01:19:11Z",
+  "fetched_at": "2026-11-27T03:48:49Z",
   "slug": "nvidia-driver",
   "source": "release-data",
-  "source_commit": "199c765e2aba1337cd6d3e679807b7ade9609efa",
+  "source_commit": "501cc17807f1bd6c028f0ab861f1be6853c94f4f",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/nvidia-driver.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

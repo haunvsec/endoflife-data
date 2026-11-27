@@ -12,8 +12,8 @@
       "cycle": "18",
       "eoas": "2027-03-25",
       "eol": "2027-06-25",
-      "latest": "18.3.0",
-      "latestReleaseDate": "2026-10-29",
+      "latest": "18.3.2",
+      "latestReleaseDate": "2026-11-17",
       "lts": false,
       "releaseDate": "2026-06-25"
     },
@@ -21,8 +21,8 @@
       "cycle": "17",
       "eoas": "2027-11-27",
       "eol": "2028-11-27",
-      "latest": "17.8.0",
-      "latestReleaseDate": "2026-10-29",
+      "latest": "17.8.2",
+      "latestReleaseDate": "2026-11-17",
       "lts": false,
       "releaseDate": "2025-11-27"
     },
@@ -57,8 +57,8 @@
       "cycle": "13",
       "eoas": "2025-12-14",
       "eol": "2026-12-14",
-      "latest": "13.16.4",
-      "latestReleaseDate": "2026-10-27",
+      "latest": "13.16.5",
+      "latestReleaseDate": "2026-11-17",
       "lts": false,
       "releaseDate": "2023-12-14"
     },
@@ -117,10 +117,10 @@
       "releaseDate": "2013-11-21"
     }
   ],
-  "fetched_at": "2026-11-03T01:19:11Z",
+  "fetched_at": "2026-11-27T03:48:49Z",
   "slug": "umbraco",
   "source": "release-data",
-  "source_commit": "199c765e2aba1337cd6d3e679807b7ade9609efa",
+  "source_commit": "501cc17807f1bd6c028f0ab861f1be6853c94f4f",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/umbraco.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

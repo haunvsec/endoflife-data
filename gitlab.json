@@ -9,53 +9,60 @@
   },
   "cycles": [
     {
-      "cycle": "19.5",
-      "latest": "19.5.3",
-      "latestReleaseDate": "2026-10-28",
+      "cycle": "19.6",
+      "latest": "19.6.2",
+      "latestReleaseDate": "2026-11-24",
       "lts": false,
-      "releaseDate": "2026-10-28"
+      "releaseDate": "2026-11-24"
+    },
+    {
+      "cycle": "19.5",
+      "latest": "19.5.9",
+      "latestReleaseDate": "2026-11-24",
+      "lts": false,
+      "releaseDate": "2026-11-24"
     },
     {
       "cycle": "19.4",
-      "latest": "19.4.5",
-      "latestReleaseDate": "2026-10-28",
+      "latest": "19.4.11",
+      "latestReleaseDate": "2026-11-24",
       "lts": false,
-      "releaseDate": "2026-10-28"
-    },
-    {
-      "cycle": "19.2",
-      "latest": "19.2.10",
-      "latestReleaseDate": "2026-10-28",
-      "lts": false,
-      "releaseDate": "2026-10-28"
-    },
-    {
-      "cycle": "19.1",
-      "latest": "19.1.10",
-      "latestReleaseDate": "2026-10-28",
-      "lts": false,
-      "releaseDate": "2026-10-28"
-    },
-    {
-      "cycle": "19.0",
-      "latest": "19.0.11",
-      "latestReleaseDate": "2026-10-28",
-      "lts": false,
-      "releaseDate": "2026-10-28"
+      "releaseDate": "2026-11-24"
     },
     {
       "cycle": "19.3",
-      "latest": "19.3.7",
-      "latestReleaseDate": "2026-10-27",
+      "latest": "19.3.10",
+      "latestReleaseDate": "2026-11-24",
       "lts": false,
-      "releaseDate": "2026-10-27"
+      "releaseDate": "2026-11-24"
+    },
+    {
+      "cycle": "19.2",
+      "latest": "19.2.11",
+      "latestReleaseDate": "2026-11-24",
+      "lts": false,
+      "releaseDate": "2026-11-24"
+    },
+    {
+      "cycle": "19.1",
+      "latest": "19.1.11",
+      "latestReleaseDate": "2026-11-24",
+      "lts": false,
+      "releaseDate": "2026-11-24"
+    },
+    {
+      "cycle": "19.0",
+      "latest": "19.0.12",
+      "latestReleaseDate": "2026-11-24",
+      "lts": false,
+      "releaseDate": "2026-11-24"
     },
     {
       "cycle": "18.11",
-      "latest": "18.11.14",
-      "latestReleaseDate": "2026-10-27",
+      "latest": "18.11.15",
+      "latestReleaseDate": "2026-11-24",
       "lts": false,
-      "releaseDate": "2026-10-27"
+      "releaseDate": "2026-11-24"
     },
     {
       "cycle": "18.8",
@@ -1122,10 +1129,10 @@
       "releaseDate": "2013-08-26"
     }
   ],
-  "fetched_at": "2026-11-03T01:19:11Z",
+  "fetched_at": "2026-11-27T03:48:49Z",
   "slug": "gitlab",
   "source": "release-data",
-  "source_commit": "199c765e2aba1337cd6d3e679807b7ade9609efa",
+  "source_commit": "501cc17807f1bd6c028f0ab861f1be6853c94f4f",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/gitlab.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

@@ -11,8 +11,8 @@
     {
       "chromeVersion": "M156",
       "cycle": "45",
-      "latest": "45.2.1",
-      "latestReleaseDate": "2026-10-31",
+      "latest": "45.5.0",
+      "latestReleaseDate": "2026-11-24",
       "lts": false,
       "nodeVersion": "24",
       "releaseDate": "2026-10-20"
@@ -20,8 +20,8 @@
     {
       "chromeVersion": "M152",
       "cycle": "44",
-      "latest": "44.10.1",
-      "latestReleaseDate": "2026-10-31",
+      "latest": "44.11.6",
+      "latestReleaseDate": "2026-11-24",
       "lts": false,
       "nodeVersion": "24",
       "releaseDate": "2026-08-24"
@@ -29,8 +29,8 @@
     {
       "chromeVersion": "M150",
       "cycle": "43",
-      "latest": "43.8.6",
-      "latestReleaseDate": "2026-10-31",
+      "latest": "43.8.13",
+      "latestReleaseDate": "2026-11-24",
       "lts": false,
       "nodeVersion": "24",
       "releaseDate": "2026-06-29"
@@ -458,10 +458,10 @@
       "nodeVersion": "26"
     }
   ],
-  "fetched_at": "2026-11-03T01:19:11Z",
+  "fetched_at": "2026-11-27T03:48:49Z",
   "slug": "electron",
   "source": "release-data",
-  "source_commit": "199c765e2aba1337cd6d3e679807b7ade9609efa",
+  "source_commit": "501cc17807f1bd6c028f0ab861f1be6853c94f4f",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/electron.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

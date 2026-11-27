@@ -9,18 +9,25 @@
   },
   "cycles": [
     {
+      "cycle": "2.15",
+      "latest": "2.15.5",
+      "latestReleaseDate": "2026-11-12",
+      "lts": false,
+      "releaseDate": "2026-11-12"
+    },
+    {
+      "cycle": "2.16",
+      "latest": "2.16.0",
+      "latestReleaseDate": "2026-11-10",
+      "lts": false,
+      "releaseDate": "2026-11-10"
+    },
+    {
       "cycle": "2.14",
       "latest": "2.14.6",
       "latestReleaseDate": "2026-10-23",
       "lts": false,
       "releaseDate": "2026-10-23"
-    },
-    {
-      "cycle": "2.15",
-      "latest": "2.15.4",
-      "latestReleaseDate": "2026-10-09",
-      "lts": false,
-      "releaseDate": "2026-10-09"
     },
     {
       "cycle": "2.13",
@@ -191,10 +198,10 @@
       "releaseDate": "2017-06-09"
     }
   ],
-  "fetched_at": "2026-11-03T01:19:11Z",
+  "fetched_at": "2026-11-27T03:48:49Z",
   "slug": "harbor",
   "source": "release-data",
-  "source_commit": "199c765e2aba1337cd6d3e679807b7ade9609efa",
+  "source_commit": "501cc17807f1bd6c028f0ab861f1be6853c94f4f",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/harbor.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

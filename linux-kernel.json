@@ -9,60 +9,60 @@
   },
   "cycles": [
     {
+      "cycle": "7.3",
+      "latest": "7.3.6",
+      "latestReleaseDate": "2026-11-23",
+      "lts": false,
+      "releaseDate": "2026-11-23"
+    },
+    {
+      "cycle": "6.18",
+      "latest": "6.18.65",
+      "latestReleaseDate": "2026-11-23",
+      "lts": false,
+      "releaseDate": "2026-11-23"
+    },
+    {
+      "cycle": "6.12",
+      "latest": "6.12.119",
+      "latestReleaseDate": "2026-11-23",
+      "lts": false,
+      "releaseDate": "2026-11-23"
+    },
+    {
+      "cycle": "6.6",
+      "latest": "6.6.163",
+      "latestReleaseDate": "2026-11-23",
+      "lts": false,
+      "releaseDate": "2026-11-23"
+    },
+    {
+      "cycle": "6.1",
+      "latest": "6.1.193",
+      "latestReleaseDate": "2026-11-23",
+      "lts": false,
+      "releaseDate": "2026-11-23"
+    },
+    {
+      "cycle": "5.15",
+      "latest": "5.15.226",
+      "latestReleaseDate": "2026-11-23",
+      "lts": false,
+      "releaseDate": "2026-11-23"
+    },
+    {
+      "cycle": "5.10",
+      "latest": "5.10.275",
+      "latestReleaseDate": "2026-11-23",
+      "lts": false,
+      "releaseDate": "2026-11-23"
+    },
+    {
       "cycle": "7.2",
       "latest": "7.2.15",
       "latestReleaseDate": "2026-11-01",
       "lts": false,
       "releaseDate": "2026-11-01"
-    },
-    {
-      "cycle": "7.3",
-      "latest": "7.3.1",
-      "latestReleaseDate": "2026-10-30",
-      "lts": false,
-      "releaseDate": "2026-10-30"
-    },
-    {
-      "cycle": "6.18",
-      "latest": "6.18.60",
-      "latestReleaseDate": "2026-10-30",
-      "lts": false,
-      "releaseDate": "2026-10-30"
-    },
-    {
-      "cycle": "6.12",
-      "latest": "6.12.115",
-      "latestReleaseDate": "2026-10-30",
-      "lts": false,
-      "releaseDate": "2026-10-30"
-    },
-    {
-      "cycle": "6.6",
-      "latest": "6.6.161",
-      "latestReleaseDate": "2026-10-30",
-      "lts": false,
-      "releaseDate": "2026-10-30"
-    },
-    {
-      "cycle": "6.1",
-      "latest": "6.1.191",
-      "latestReleaseDate": "2026-10-30",
-      "lts": false,
-      "releaseDate": "2026-10-30"
-    },
-    {
-      "cycle": "5.15",
-      "latest": "5.15.224",
-      "latestReleaseDate": "2026-10-30",
-      "lts": false,
-      "releaseDate": "2026-10-30"
-    },
-    {
-      "cycle": "5.10",
-      "latest": "5.10.273",
-      "latestReleaseDate": "2026-10-30",
-      "lts": false,
-      "releaseDate": "2026-10-30"
     },
     {
       "cycle": "7.1",
@@ -611,10 +611,10 @@
       "releaseDate": "2011-08-03"
     }
   ],
-  "fetched_at": "2026-11-03T01:19:11Z",
+  "fetched_at": "2026-11-27T03:48:49Z",
   "slug": "linux-kernel",
   "source": "release-data",
-  "source_commit": "199c765e2aba1337cd6d3e679807b7ade9609efa",
+  "source_commit": "501cc17807f1bd6c028f0ab861f1be6853c94f4f",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/linux-kernel.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

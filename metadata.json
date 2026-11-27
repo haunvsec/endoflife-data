@@ -1,27 +1,27 @@
 {
   "advisory_dir": "/Volumes/DATA/security_advisory/advisory-data",
   "cache_dir": "/Volumes/DATA/security_advisory/cache/endoflife-release-data",
-  "cycles_total": 18920,
-  "duration_seconds": 31.57,
+  "cycles_total": 19094,
+  "duration_seconds": 29.79,
   "errors": [],
   "errors_count": 0,
-  "last_crawl_time": "2026-11-03T01:19:11Z",
+  "last_crawl_time": "2026-11-27T03:48:49Z",
   "mapping_review_file": "/Volumes/DATA/security_advisory/endoflife-data/mapping-review.json",
   "mapping_sources": {
     "advisory-data": 2,
     "eol_product_mapping": 243,
     "product_rule": 3,
     "slug_prefix": 70,
-    "unmapped": 112
+    "unmapped": 113
   },
   "output_dir": "/Volumes/DATA/security_advisory/endoflife-data",
-  "products_crawled": 430,
+  "products_crawled": 431,
   "products_mapped": 318,
-  "products_mapped_percent": 73.95,
-  "products_needing_mapping_review": 112,
-  "products_needing_mapping_review_percent": 26.05,
+  "products_mapped_percent": 73.78,
+  "products_needing_mapping_review": 113,
+  "products_needing_mapping_review_percent": 26.22,
   "source": "endoflife-date/release-data",
-  "source_commit": "199c765e2aba1337cd6d3e679807b7ade9609efa",
+  "source_commit": "501cc17807f1bd6c028f0ab861f1be6853c94f4f",
   "source_url": "https://github.com/endoflife-date/release-data.git",
   "warnings": [
     {
@@ -55,62 +55,6 @@
     {
       "product": "electron",
       "warning": "electron[45]: no lifecycle date fields"
-    },
-    {
-      "product": "git",
-      "warning": "git[0]: no lifecycle date fields"
-    },
-    {
-      "product": "git",
-      "warning": "git[1]: no lifecycle date fields"
-    },
-    {
-      "product": "git",
-      "warning": "git[2]: no lifecycle date fields"
-    },
-    {
-      "product": "git",
-      "warning": "git[3]: no lifecycle date fields"
-    },
-    {
-      "product": "git",
-      "warning": "git[4]: no lifecycle date fields"
-    },
-    {
-      "product": "git",
-      "warning": "git[5]: no lifecycle date fields"
-    },
-    {
-      "product": "git",
-      "warning": "git[6]: no lifecycle date fields"
-    },
-    {
-      "product": "git",
-      "warning": "git[7]: no lifecycle date fields"
-    },
-    {
-      "product": "git",
-      "warning": "git[8]: no lifecycle date fields"
-    },
-    {
-      "product": "git",
-      "warning": "git[9]: no lifecycle date fields"
-    },
-    {
-      "product": "git",
-      "warning": "git[10]: no lifecycle date fields"
-    },
-    {
-      "product": "git",
-      "warning": "git[11]: no lifecycle date fields"
-    },
-    {
-      "product": "git",
-      "warning": "git[12]: no lifecycle date fields"
-    },
-    {
-      "product": "git",
-      "warning": "git[13]: no lifecycle date fields"
     },
     {
       "product": "github-actions-runner-images",
@@ -175,14 +119,6 @@
     {
       "product": "github-actions-runner-images",
       "warning": "github-actions-runner-images[15]: no lifecycle date fields"
-    },
-    {
-      "product": "github-actions-runner-images",
-      "warning": "github-actions-runner-images[16]: no lifecycle date fields"
-    },
-    {
-      "product": "github-actions-runner-images",
-      "warning": "github-actions-runner-images[17]: no lifecycle date fields"
     },
     {
       "product": "kiali",
@@ -262,19 +198,15 @@
     },
     {
       "product": "openai-api-models",
-      "warning": "openai-api-models[40]: no lifecycle date fields"
+      "warning": "openai-api-models[36]: no lifecycle date fields"
     },
     {
       "product": "openai-api-models",
-      "warning": "openai-api-models[42]: no lifecycle date fields"
+      "warning": "openai-api-models[37]: no lifecycle date fields"
     },
     {
       "product": "openai-api-models",
       "warning": "openai-api-models[43]: no lifecycle date fields"
-    },
-    {
-      "product": "openai-api-models",
-      "warning": "openai-api-models[44]: no lifecycle date fields"
     },
     {
       "product": "openai-api-models",
@@ -314,6 +246,10 @@
     },
     {
       "product": "openai-api-models",
+      "warning": "openai-api-models[54]: no lifecycle date fields"
+    },
+    {
+      "product": "openai-api-models",
       "warning": "openai-api-models[55]: no lifecycle date fields"
     },
     {
@@ -322,7 +258,19 @@
     },
     {
       "product": "openai-api-models",
+      "warning": "openai-api-models[57]: no lifecycle date fields"
+    },
+    {
+      "product": "openai-api-models",
+      "warning": "openai-api-models[58]: no lifecycle date fields"
+    },
+    {
+      "product": "openai-api-models",
       "warning": "openai-api-models[59]: no lifecycle date fields"
+    },
+    {
+      "product": "openai-api-models",
+      "warning": "openai-api-models[61]: no lifecycle date fields"
     },
     {
       "product": "openai-api-models",
@@ -330,7 +278,15 @@
     },
     {
       "product": "openai-api-models",
-      "warning": "openai-api-models[90]: no lifecycle date fields"
+      "warning": "openai-api-models[65]: no lifecycle date fields"
+    },
+    {
+      "product": "openai-api-models",
+      "warning": "openai-api-models[68]: no lifecycle date fields"
+    },
+    {
+      "product": "openai-api-models",
+      "warning": "openai-api-models[96]: no lifecycle date fields"
     },
     {
       "product": "proxmox-datacenter-manager",
@@ -365,5 +321,5 @@
       "warning": "proxmox-mail-gateway[5]: no lifecycle date fields"
     }
   ],
-  "warnings_count": 85
+  "warnings_count": 74
 }

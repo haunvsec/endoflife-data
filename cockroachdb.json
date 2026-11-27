@@ -25,8 +25,8 @@
       "cycle": "26.2",
       "eoas": "2027-09-23",
       "eol": "2028-09-23",
-      "latest": "26.2.10",
-      "latestReleaseDate": "2026-10-27",
+      "latest": "26.2.12",
+      "latestReleaseDate": "2026-11-03",
       "lts": "2026-09-23",
       "releaseDate": "2026-04-27"
     },
@@ -42,8 +42,8 @@
       "cycle": "25.4",
       "eoas": "2027-05-03",
       "eol": "2028-05-03",
-      "latest": "25.4.19",
-      "latestReleaseDate": "2026-10-27",
+      "latest": "25.4.21",
+      "latestReleaseDate": "2026-11-03",
       "lts": "2026-05-03",
       "releaseDate": "2025-11-03"
     },
@@ -59,8 +59,8 @@
       "cycle": "25.2",
       "eoas": "2026-12-17",
       "eol": "2027-12-17",
-      "latest": "25.2.26",
-      "latestReleaseDate": "2026-10-27",
+      "latest": "25.2.29",
+      "latestReleaseDate": "2026-11-10",
       "lts": "2025-12-17",
       "releaseDate": "2025-05-09"
     },
@@ -225,10 +225,10 @@
       "releaseDate": "2017-05-10"
     }
   ],
-  "fetched_at": "2026-11-03T01:19:11Z",
+  "fetched_at": "2026-11-27T03:48:49Z",
   "slug": "cockroachdb",
   "source": "release-data",
-  "source_commit": "199c765e2aba1337cd6d3e679807b7ade9609efa",
+  "source_commit": "501cc17807f1bd6c028f0ab861f1be6853c94f4f",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/cockroachdb.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }
