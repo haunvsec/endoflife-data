@@ -1,6 +1,6 @@
 {
   "canonical": {
-    "cpe": "cpe:/a:redhat:rhel_eus_long_life:8.4::appstream",
+    "cpe": "cpe:/o:redhat:rhel_els:7",
     "display_name": "Apache ActiveMQ",
     "mapping_source": "advisory-data",
     "product": "apache_activemq",
@@ -198,10 +198,10 @@
       "releaseDate": "2007-02-01"
     }
   ],
-  "fetched_at": "2026-11-27T03:48:49Z",
+  "fetched_at": "2026-12-07T04:14:51Z",
   "slug": "apache-activemq",
   "source": "release-data",
-  "source_commit": "501cc17807f1bd6c028f0ab861f1be6853c94f4f",
+  "source_commit": "291590289db963c27f3465d2640b5927bd085fca",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/apache-activemq.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

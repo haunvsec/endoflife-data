@@ -9,6 +9,20 @@
   },
   "cycles": [
     {
+      "cycle": "26.14",
+      "latest": "26.14.0",
+      "latestReleaseDate": "2026-11-30",
+      "lts": false,
+      "releaseDate": "2026-11-30"
+    },
+    {
+      "cycle": "24.23",
+      "latest": "24.23.0",
+      "latestReleaseDate": "2026-11-30",
+      "lts": false,
+      "releaseDate": "2026-11-30"
+    },
+    {
       "cycle": "26.13",
       "latest": "26.13.1",
       "latestReleaseDate": "2026-11-11",
@@ -2746,10 +2760,10 @@
       "releaseDate": "2015-01-24"
     }
   ],
-  "fetched_at": "2026-11-27T03:48:49Z",
+  "fetched_at": "2026-12-07T04:14:51Z",
   "slug": "nodejs",
   "source": "release-data",
-  "source_commit": "501cc17807f1bd6c028f0ab861f1be6853c94f4f",
+  "source_commit": "291590289db963c27f3465d2640b5927bd085fca",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/nodejs.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

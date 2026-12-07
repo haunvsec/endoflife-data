@@ -10,24 +10,24 @@
   "cycles": [
     {
       "cycle": "3.6",
-      "latest": "3.6.3",
-      "latestReleaseDate": "2026-11-24",
+      "latest": "3.6.4",
+      "latestReleaseDate": "2026-12-02",
       "lts": false,
-      "releaseDate": "2026-11-24"
+      "releaseDate": "2026-12-02"
     },
     {
       "cycle": "3.5",
-      "latest": "3.5.9",
-      "latestReleaseDate": "2026-11-24",
+      "latest": "3.5.10",
+      "latestReleaseDate": "2026-12-01",
       "lts": false,
-      "releaseDate": "2026-11-24"
+      "releaseDate": "2026-12-01"
     },
     {
       "cycle": "3.4",
-      "latest": "3.4.15",
-      "latestReleaseDate": "2026-11-24",
+      "latest": "3.4.16",
+      "latestReleaseDate": "2026-12-01",
       "lts": false,
-      "releaseDate": "2026-11-24"
+      "releaseDate": "2026-12-01"
     },
     {
       "cycle": "3.3",
@@ -39,9 +39,9 @@
     {
       "cycle": "3.2",
       "latest": "3.2.12",
-      "latestReleaseDate": "2026-05-12",
+      "latestReleaseDate": "2026-05-13",
       "lts": false,
-      "releaseDate": "2026-05-12"
+      "releaseDate": "2026-05-13"
     },
     {
       "cycle": "3.1",
@@ -102,9 +102,9 @@
     {
       "cycle": "2.8",
       "latest": "2.8.21",
-      "latestReleaseDate": "2024-08-21",
+      "latestReleaseDate": "2024-08-22",
       "lts": false,
-      "releaseDate": "2024-08-21"
+      "releaseDate": "2024-08-22"
     },
     {
       "cycle": "2.7",
@@ -207,9 +207,9 @@
     {
       "cycle": "1.2",
       "latest": "1.2.5",
-      "latestReleaseDate": "2019-10-28",
+      "latestReleaseDate": "2019-10-29",
       "lts": false,
-      "releaseDate": "2019-10-28"
+      "releaseDate": "2019-10-29"
     },
     {
       "cycle": "1.1",
@@ -226,10 +226,10 @@
       "releaseDate": "2019-06-14"
     }
   ],
-  "fetched_at": "2026-11-27T03:48:49Z",
+  "fetched_at": "2026-12-07T04:14:51Z",
   "slug": "argo-cd",
   "source": "release-data",
-  "source_commit": "501cc17807f1bd6c028f0ab861f1be6853c94f4f",
+  "source_commit": "291590289db963c27f3465d2640b5927bd085fca",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/argo-cd.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

@@ -9,18 +9,18 @@
   },
   "cycles": [
     {
-      "cycle": "4.0",
-      "latest": "4.0.4",
-      "latestReleaseDate": "2026-11-24",
+      "cycle": "3.0",
+      "latest": "3.0.43",
+      "latestReleaseDate": "2026-12-04",
       "lts": false,
-      "releaseDate": "2026-11-24"
+      "releaseDate": "2026-12-04"
     },
     {
-      "cycle": "3.0",
-      "latest": "3.0.42",
-      "latestReleaseDate": "2026-11-24",
+      "cycle": "4.0",
+      "latest": "4.0.5",
+      "latestReleaseDate": "2026-12-01",
       "lts": false,
-      "releaseDate": "2026-11-24"
+      "releaseDate": "2026-12-01"
     },
     {
       "cycle": "2.7",
@@ -72,10 +72,10 @@
       "releaseDate": "2019-04-08"
     }
   ],
-  "fetched_at": "2026-11-27T03:48:49Z",
+  "fetched_at": "2026-12-07T04:14:51Z",
   "slug": "bigbluebutton",
   "source": "release-data",
-  "source_commit": "501cc17807f1bd6c028f0ab861f1be6853c94f4f",
+  "source_commit": "291590289db963c27f3465d2640b5927bd085fca",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/bigbluebutton.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

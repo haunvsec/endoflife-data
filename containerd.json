@@ -11,16 +11,16 @@
     {
       "cycle": "2.4",
       "eol": "2027-05-16",
-      "latest": "2.4.2",
-      "latestReleaseDate": "2026-10-13",
+      "latest": "2.4.3",
+      "latestReleaseDate": "2026-12-03",
       "lts": false,
       "releaseDate": "2026-09-16"
     },
     {
       "cycle": "2.3",
       "eol": "2028-04-30",
-      "latest": "2.3.7",
-      "latestReleaseDate": "2026-10-13",
+      "latest": "2.3.8",
+      "latestReleaseDate": "2026-12-03",
       "lts": false,
       "releaseDate": "2026-04-30"
     },
@@ -112,10 +112,10 @@
       "releaseDate": "2017-12-05"
     }
   ],
-  "fetched_at": "2026-11-27T03:48:49Z",
+  "fetched_at": "2026-12-07T04:14:51Z",
   "slug": "containerd",
   "source": "release-data",
-  "source_commit": "501cc17807f1bd6c028f0ab861f1be6853c94f4f",
+  "source_commit": "291590289db963c27f3465d2640b5927bd085fca",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/containerd.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

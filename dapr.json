@@ -10,24 +10,24 @@
   "cycles": [
     {
       "cycle": "1.19",
-      "latest": "1.19.2",
-      "latestReleaseDate": "2026-11-19",
+      "latest": "1.19.3",
+      "latestReleaseDate": "2026-12-02",
       "lts": false,
-      "releaseDate": "2026-11-19"
+      "releaseDate": "2026-12-02"
     },
     {
       "cycle": "1.18",
-      "latest": "1.18.10",
-      "latestReleaseDate": "2026-10-31",
+      "latest": "1.18.12",
+      "latestReleaseDate": "2026-12-02",
       "lts": false,
-      "releaseDate": "2026-10-31"
+      "releaseDate": "2026-12-02"
     },
     {
       "cycle": "1.17",
-      "latest": "1.17.19",
-      "latestReleaseDate": "2026-10-31",
+      "latest": "1.17.21",
+      "latestReleaseDate": "2026-12-02",
       "lts": false,
-      "releaseDate": "2026-10-31"
+      "releaseDate": "2026-12-02"
     },
     {
       "cycle": "1.16",
@@ -149,10 +149,10 @@
       "releaseDate": "2021-03-04"
     }
   ],
-  "fetched_at": "2026-11-27T03:48:49Z",
+  "fetched_at": "2026-12-07T04:14:51Z",
   "slug": "dapr",
   "source": "release-data",
-  "source_commit": "501cc17807f1bd6c028f0ab861f1be6853c94f4f",
+  "source_commit": "291590289db963c27f3465d2640b5927bd085fca",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/dapr.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

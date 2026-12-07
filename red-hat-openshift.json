@@ -9,6 +9,20 @@
   },
   "cycles": [
     {
+      "cycle": "5.0",
+      "latest": "5.0.3",
+      "latestReleaseDate": "2026-11-30",
+      "lts": false,
+      "releaseDate": "2026-11-30"
+    },
+    {
+      "cycle": "4.21",
+      "latest": "4.21.44",
+      "latestReleaseDate": "2026-11-30",
+      "lts": false,
+      "releaseDate": "2026-11-30"
+    },
+    {
       "cycle": "4.17",
       "latest": "4.17.60",
       "latestReleaseDate": "2026-11-11",
@@ -28,20 +42,6 @@
       "latestReleaseDate": "2026-11-11",
       "lts": false,
       "releaseDate": "2026-11-11"
-    },
-    {
-      "cycle": "5.0",
-      "latest": "5.0.1",
-      "latestReleaseDate": "2026-11-09",
-      "lts": false,
-      "releaseDate": "2026-11-09"
-    },
-    {
-      "cycle": "4.21",
-      "latest": "4.21.42",
-      "latestReleaseDate": "2026-11-09",
-      "lts": false,
-      "releaseDate": "2026-11-09"
     },
     {
       "cycle": "4.20",
@@ -170,10 +170,10 @@
       "releaseDate": "2020-04-22"
     }
   ],
-  "fetched_at": "2026-11-27T03:48:49Z",
+  "fetched_at": "2026-12-07T04:14:51Z",
   "slug": "red-hat-openshift",
   "source": "release-data",
-  "source_commit": "501cc17807f1bd6c028f0ab861f1be6853c94f4f",
+  "source_commit": "291590289db963c27f3465d2640b5927bd085fca",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/red-hat-openshift.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

@@ -10,45 +10,52 @@
   "cycles": [
     {
       "cycle": "9.0",
-      "latest": "9.0.0",
-      "latestReleaseDate": "2026-11-10",
+      "latest": "9.0.1",
+      "latestReleaseDate": "2026-12-04",
       "lts": false,
-      "releaseDate": "2026-11-10"
-    },
-    {
-      "cycle": "8.7",
-      "latest": "8.7.2",
-      "latestReleaseDate": "2026-11-10",
-      "lts": false,
-      "releaseDate": "2026-11-10"
+      "releaseDate": "2026-12-04"
     },
     {
       "cycle": "8.9",
-      "latest": "8.9.1",
-      "latestReleaseDate": "2026-11-06",
+      "latest": "8.9.2",
+      "latestReleaseDate": "2026-12-04",
       "lts": false,
-      "releaseDate": "2026-11-06"
+      "releaseDate": "2026-12-04"
     },
     {
       "cycle": "8.8",
-      "latest": "8.8.2",
-      "latestReleaseDate": "2026-11-06",
+      "latest": "8.8.3",
+      "latestReleaseDate": "2026-12-04",
       "lts": false,
-      "releaseDate": "2026-11-06"
+      "releaseDate": "2026-12-04"
+    },
+    {
+      "cycle": "8.7",
+      "latest": "8.7.3",
+      "latestReleaseDate": "2026-12-04",
+      "lts": false,
+      "releaseDate": "2026-12-04"
     },
     {
       "cycle": "8.6",
-      "latest": "8.6.4",
-      "latestReleaseDate": "2026-11-06",
+      "latest": "8.6.5",
+      "latestReleaseDate": "2026-12-04",
       "lts": false,
-      "releaseDate": "2026-11-06"
+      "releaseDate": "2026-12-04"
     },
     {
       "cycle": "8.5",
-      "latest": "8.5.5",
-      "latestReleaseDate": "2026-11-06",
+      "latest": "8.5.6",
+      "latestReleaseDate": "2026-12-04",
       "lts": false,
-      "releaseDate": "2026-11-06"
+      "releaseDate": "2026-12-04"
+    },
+    {
+      "cycle": "9.1",
+      "latest": "9.1.0",
+      "latestReleaseDate": "2026-12-03",
+      "lts": false,
+      "releaseDate": "2026-12-03"
     },
     {
       "cycle": "7.10",
@@ -576,10 +583,10 @@
       "releaseDate": "2019-08-08"
     }
   ],
-  "fetched_at": "2026-11-27T03:48:49Z",
+  "fetched_at": "2026-12-07T04:14:51Z",
   "slug": "rocket-chat",
   "source": "release-data",
-  "source_commit": "501cc17807f1bd6c028f0ab861f1be6853c94f4f",
+  "source_commit": "291590289db963c27f3465d2640b5927bd085fca",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/rocket-chat.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

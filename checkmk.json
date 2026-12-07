@@ -10,86 +10,86 @@
   "cycles": [
     {
       "cycle": "2.5",
-      "latest": "2.5.0",
-      "latestReleaseDate": "2026-04-28",
+      "latest": "2.5.0p22",
+      "latestReleaseDate": "2026-11-30",
       "lts": false,
-      "releaseDate": "2026-04-28"
+      "releaseDate": "2026-11-30"
     },
     {
       "cycle": "2.4",
-      "latest": "2.4.0",
-      "latestReleaseDate": "2025-05-06",
+      "latest": "2.4.0p42",
+      "latestReleaseDate": "2026-11-24",
       "lts": false,
-      "releaseDate": "2025-05-06"
+      "releaseDate": "2026-11-24"
     },
     {
       "cycle": "2.3",
-      "latest": "2.3.0",
-      "latestReleaseDate": "2024-04-29",
+      "latest": "2.3.0p52",
+      "latestReleaseDate": "2026-10-26",
       "lts": false,
-      "releaseDate": "2024-04-29"
+      "releaseDate": "2026-10-26"
     },
     {
       "cycle": "2.2",
-      "latest": "2.2.0",
-      "latestReleaseDate": "2023-05-23",
+      "latest": "2.2.0p47",
+      "latestReleaseDate": "2025-10-27",
       "lts": false,
-      "releaseDate": "2023-05-23"
+      "releaseDate": "2025-10-27"
     },
     {
       "cycle": "2.1",
-      "latest": "2.1.0",
-      "latestReleaseDate": "2022-05-22",
+      "latest": "2.1.0p49",
+      "latestReleaseDate": "2024-11-20",
       "lts": false,
-      "releaseDate": "2022-05-22"
+      "releaseDate": "2024-11-20"
     },
     {
       "cycle": "2.0",
-      "latest": "2.0.0",
-      "latestReleaseDate": "2021-03-08",
+      "latest": "2.0.0p39",
+      "latestReleaseDate": "2023-09-25",
       "lts": false,
-      "releaseDate": "2021-03-08"
+      "releaseDate": "2023-09-25"
     },
     {
       "cycle": "1.6",
-      "latest": "1.6.0",
-      "latestReleaseDate": "2019-09-23",
+      "latest": "1.6.0p30",
+      "latestReleaseDate": "2022-09-01",
       "lts": false,
-      "releaseDate": "2019-09-23"
+      "releaseDate": "2022-09-01"
     },
     {
       "cycle": "1.5",
-      "latest": "1.5.0",
-      "latestReleaseDate": "2018-08-01",
+      "latest": "1.5.0p25",
+      "latestReleaseDate": "2020-08-18",
       "lts": false,
-      "releaseDate": "2018-08-01"
+      "releaseDate": "2020-08-18"
     },
     {
       "cycle": "1.4",
-      "latest": "1.4.0",
-      "latestReleaseDate": "2017-05-30",
+      "latest": "1.4.0p38",
+      "latestReleaseDate": "2019-01-29",
       "lts": false,
-      "releaseDate": "2017-05-30"
+      "releaseDate": "2019-01-29"
     },
     {
       "cycle": "1.2",
-      "latest": "1.2.8",
-      "latestReleaseDate": "2016-05-04",
+      "latest": "1.2.8p27",
+      "latestReleaseDate": "2018-02-16",
       "lts": false,
-      "releaseDate": "2016-05-04"
+      "releaseDate": "2018-02-16"
     },
     {
       "cycle": "1.1",
-      "latest": "1.1.12",
-      "latestReleaseDate": "2011-10-26",
+      "latest": "1.1.12p7",
+      "latestReleaseDate": "2012-02-23",
       "lts": false,
-      "releaseDate": "2011-10-26"
+      "releaseDate": "2012-02-23"
     }
   ],
-  "fetched_at": "2026-11-27T03:48:49Z",
+  "fetched_at": "2026-12-07T04:14:51Z",
   "slug": "checkmk",
   "source": "release-data",
-  "source_commit": "501cc17807f1bd6c028f0ab861f1be6853c94f4f",
+  "source_commit": "291590289db963c27f3465d2640b5927bd085fca",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/checkmk.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

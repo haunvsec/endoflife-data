@@ -18,7 +18,6 @@
     {
       "cycle": "3.7",
       "eoas": "2026-11-23",
-      "eol": "2026-11-23",
       "latest": "3.7.20",
       "latestReleaseDate": "2026-11-23",
       "lts": false,
@@ -36,7 +35,6 @@
     {
       "cycle": "3.5",
       "eoas": "2025-11-07",
-      "eol": "2025-11-07",
       "latest": "3.5.6",
       "latestReleaseDate": "2025-11-07",
       "lts": false,
@@ -45,7 +43,6 @@
     {
       "cycle": "3.4",
       "eoas": "2025-07-23",
-      "eol": "2025-07-23",
       "latest": "3.4.5",
       "latestReleaseDate": "2025-07-23",
       "lts": false,
@@ -54,7 +51,6 @@
     {
       "cycle": "3.3",
       "eoas": "2025-05-05",
-      "eol": "2025-05-05",
       "latest": "3.3.7",
       "latestReleaseDate": "2025-05-05",
       "lts": false,
@@ -63,7 +59,6 @@
     {
       "cycle": "3.2",
       "eoas": "2025-01-06",
-      "eol": "2025-01-06",
       "latest": "3.2.5",
       "latestReleaseDate": "2025-01-07",
       "lts": false,
@@ -72,7 +67,6 @@
     {
       "cycle": "3.1",
       "eoas": "2024-10-28",
-      "eol": "2024-10-28",
       "latest": "3.1.7",
       "latestReleaseDate": "2024-10-28",
       "lts": false,
@@ -81,7 +75,6 @@
     {
       "cycle": "3.0",
       "eoas": "2024-07-15",
-      "eol": "2024-07-15",
       "latest": "3.0.4",
       "latestReleaseDate": "2024-07-02",
       "lts": false,
@@ -97,10 +90,10 @@
       "releaseDate": "2024-02-12"
     }
   ],
-  "fetched_at": "2026-11-27T03:48:49Z",
+  "fetched_at": "2026-12-07T04:14:51Z",
   "slug": "traefik",
   "source": "release-data",
-  "source_commit": "501cc17807f1bd6c028f0ab861f1be6853c94f4f",
+  "source_commit": "291590289db963c27f3465d2640b5927bd085fca",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/traefik.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

@@ -19,8 +19,8 @@
     },
     {
       "cycle": "2.2",
-      "eoas": "2026-11-30",
-      "eol": "2027-03-31",
+      "eoas": "2027-12-31",
+      "eol": "2028-12-31",
       "latest": "2.2.13",
       "latestReleaseDate": "2026-11-18",
       "lts": false,
@@ -36,10 +36,10 @@
       "releaseDate": "2024-11-12"
     }
   ],
-  "fetched_at": "2026-11-27T03:48:49Z",
+  "fetched_at": "2026-12-07T04:14:51Z",
   "slug": "sylius",
   "source": "release-data",
-  "source_commit": "501cc17807f1bd6c028f0ab861f1be6853c94f4f",
+  "source_commit": "291590289db963c27f3465d2640b5927bd085fca",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/sylius.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

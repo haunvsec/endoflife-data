@@ -10,52 +10,52 @@
   "cycles": [
     {
       "cycle": "7.3",
-      "latest": "7.3.6",
-      "latestReleaseDate": "2026-11-23",
+      "latest": "7.3.8",
+      "latestReleaseDate": "2026-12-06",
       "lts": false,
-      "releaseDate": "2026-11-23"
+      "releaseDate": "2026-12-06"
     },
     {
       "cycle": "6.18",
-      "latest": "6.18.65",
-      "latestReleaseDate": "2026-11-23",
+      "latest": "6.18.67",
+      "latestReleaseDate": "2026-12-06",
       "lts": false,
-      "releaseDate": "2026-11-23"
+      "releaseDate": "2026-12-06"
     },
     {
       "cycle": "6.12",
-      "latest": "6.12.119",
-      "latestReleaseDate": "2026-11-23",
+      "latest": "6.12.121",
+      "latestReleaseDate": "2026-12-06",
       "lts": false,
-      "releaseDate": "2026-11-23"
+      "releaseDate": "2026-12-06"
     },
     {
       "cycle": "6.6",
-      "latest": "6.6.163",
-      "latestReleaseDate": "2026-11-23",
+      "latest": "6.6.164",
+      "latestReleaseDate": "2026-12-06",
       "lts": false,
-      "releaseDate": "2026-11-23"
+      "releaseDate": "2026-12-06"
     },
     {
       "cycle": "6.1",
-      "latest": "6.1.193",
-      "latestReleaseDate": "2026-11-23",
+      "latest": "6.1.194",
+      "latestReleaseDate": "2026-12-06",
       "lts": false,
-      "releaseDate": "2026-11-23"
+      "releaseDate": "2026-12-06"
     },
     {
       "cycle": "5.15",
-      "latest": "5.15.226",
-      "latestReleaseDate": "2026-11-23",
+      "latest": "5.15.227",
+      "latestReleaseDate": "2026-12-01",
       "lts": false,
-      "releaseDate": "2026-11-23"
+      "releaseDate": "2026-12-01"
     },
     {
       "cycle": "5.10",
-      "latest": "5.10.275",
-      "latestReleaseDate": "2026-11-23",
+      "latest": "5.10.276",
+      "latestReleaseDate": "2026-12-01",
       "lts": false,
-      "releaseDate": "2026-11-23"
+      "releaseDate": "2026-12-01"
     },
     {
       "cycle": "7.2",
@@ -611,10 +611,10 @@
       "releaseDate": "2011-08-03"
     }
   ],
-  "fetched_at": "2026-11-27T03:48:49Z",
+  "fetched_at": "2026-12-07T04:14:51Z",
   "slug": "linux-kernel",
   "source": "release-data",
-  "source_commit": "501cc17807f1bd6c028f0ab861f1be6853c94f4f",
+  "source_commit": "291590289db963c27f3465d2640b5927bd085fca",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/linux-kernel.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }
