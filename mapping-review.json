@@ -64,7 +64,7 @@
     "canonical_vendor": "",
     "cycles_total": 21,
     "display_name": "Api Platform",
-    "latest_release_date": "2026-12-04",
+    "latest_release_date": "2026-12-08",
     "mapping_source": "unmapped",
     "record_file": "/Volumes/DATA/security_advisory/endoflife-data/api-platform.json",
     "slug": "api-platform"
@@ -72,9 +72,9 @@
   {
     "canonical_product": "beats",
     "canonical_vendor": "",
-    "cycles_total": 64,
+    "cycles_total": 65,
     "display_name": "Beats",
-    "latest_release_date": "2026-11-23",
+    "latest_release_date": "2026-12-07",
     "mapping_source": "unmapped",
     "record_file": "/Volumes/DATA/security_advisory/endoflife-data/beats.json",
     "slug": "beats"
@@ -162,9 +162,9 @@
   {
     "canonical_product": "cnspec",
     "canonical_vendor": "",
-    "cycles_total": 222,
+    "cycles_total": 225,
     "display_name": "Cnspec",
-    "latest_release_date": "2026-12-02",
+    "latest_release_date": "2026-12-10",
     "mapping_source": "unmapped",
     "record_file": "/Volumes/DATA/security_advisory/endoflife-data/cnspec.json",
     "slug": "cnspec"
@@ -284,7 +284,7 @@
     "canonical_vendor": "",
     "cycles_total": 37,
     "display_name": "Flux",
-    "latest_release_date": "2026-11-20",
+    "latest_release_date": "2026-12-10",
     "mapping_source": "unmapped",
     "record_file": "/Volumes/DATA/security_advisory/endoflife-data/flux.json",
     "slug": "flux"
@@ -372,9 +372,9 @@
   {
     "canonical_product": "goaccess",
     "canonical_vendor": "",
-    "cycles_total": 13,
+    "cycles_total": 14,
     "display_name": "Goaccess",
-    "latest_release_date": "2026-09-15",
+    "latest_release_date": "2026-12-07",
     "mapping_source": "unmapped",
     "record_file": "/Volumes/DATA/security_advisory/endoflife-data/goaccess.json",
     "slug": "goaccess"
@@ -424,7 +424,7 @@
     "canonical_vendor": "",
     "cycles_total": 7,
     "display_name": "Ionic",
-    "latest_release_date": "2026-12-02",
+    "latest_release_date": "2026-12-09",
     "mapping_source": "unmapped",
     "record_file": "/Volumes/DATA/security_advisory/endoflife-data/ionic.json",
     "slug": "ionic"
@@ -524,7 +524,7 @@
     "canonical_vendor": "",
     "cycles_total": 39,
     "display_name": "Knative",
-    "latest_release_date": "2026-12-01",
+    "latest_release_date": "2026-12-08",
     "mapping_source": "unmapped",
     "record_file": "/Volumes/DATA/security_advisory/endoflife-data/knative.json",
     "slug": "knative"
@@ -554,7 +554,7 @@
     "canonical_vendor": "",
     "cycles_total": 31,
     "display_name": "Livewire",
-    "latest_release_date": "2026-12-01",
+    "latest_release_date": "2026-12-07",
     "mapping_source": "unmapped",
     "record_file": "/Volumes/DATA/security_advisory/endoflife-data/livewire.json",
     "slug": "livewire"
@@ -592,9 +592,9 @@
   {
     "canonical_product": "meilisearch",
     "canonical_vendor": "",
-    "cycles_total": 60,
+    "cycles_total": 61,
     "display_name": "Meilisearch",
-    "latest_release_date": "2026-11-30",
+    "latest_release_date": "2026-12-10",
     "mapping_source": "unmapped",
     "record_file": "/Volumes/DATA/security_advisory/endoflife-data/meilisearch.json",
     "slug": "meilisearch"
@@ -734,7 +734,7 @@
     "canonical_vendor": "",
     "cycles_total": 4,
     "display_name": "Otobo",
-    "latest_release_date": "2026-10-26",
+    "latest_release_date": "2026-12-10",
     "mapping_source": "unmapped",
     "record_file": "/Volumes/DATA/security_advisory/endoflife-data/otobo.json",
     "slug": "otobo"
@@ -762,9 +762,9 @@
   {
     "canonical_product": "pgadmin",
     "canonical_vendor": "",
-    "cycles_total": 121,
+    "cycles_total": 122,
     "display_name": "Pgadmin",
-    "latest_release_date": "2026-11-04",
+    "latest_release_date": "2026-12-10",
     "mapping_source": "unmapped",
     "record_file": "/Volumes/DATA/security_advisory/endoflife-data/pgadmin.json",
     "slug": "pgadmin"
@@ -774,7 +774,7 @@
     "canonical_vendor": "",
     "cycles_total": 9,
     "display_name": "Phoenix Framework",
-    "latest_release_date": "2026-11-20",
+    "latest_release_date": "2026-12-10",
     "mapping_source": "unmapped",
     "record_file": "/Volumes/DATA/security_advisory/endoflife-data/phoenix-framework.json",
     "slug": "phoenix-framework"
@@ -854,7 +854,7 @@
     "canonical_vendor": "",
     "cycles_total": 73,
     "display_name": "Quarkus Framework",
-    "latest_release_date": "2026-12-02",
+    "latest_release_date": "2026-12-09",
     "mapping_source": "unmapped",
     "record_file": "/Volumes/DATA/security_advisory/endoflife-data/quarkus-framework.json",
     "slug": "quarkus-framework"
@@ -872,9 +872,9 @@
   {
     "canonical_product": "react_native",
     "canonical_vendor": "",
-    "cycles_total": 90,
+    "cycles_total": 91,
     "display_name": "React Native",
-    "latest_release_date": "2026-10-27",
+    "latest_release_date": "2026-12-09",
     "mapping_source": "unmapped",
     "record_file": "/Volumes/DATA/security_advisory/endoflife-data/react-native.json",
     "slug": "react-native"
@@ -882,9 +882,9 @@
   {
     "canonical_product": "renovate",
     "canonical_vendor": "",
-    "cycles_total": 3965,
+    "cycles_total": 3977,
     "display_name": "Renovate",
-    "latest_release_date": "2026-12-06",
+    "latest_release_date": "2026-12-10",
     "mapping_source": "unmapped",
     "record_file": "/Volumes/DATA/security_advisory/endoflife-data/renovate.json",
     "slug": "renovate"
@@ -962,9 +962,9 @@
   {
     "canonical_product": "sns_firmware",
     "canonical_vendor": "",
-    "cycles_total": 15,
+    "cycles_total": 16,
     "display_name": "Sns Firmware",
-    "latest_release_date": "2025-09-24",
+    "latest_release_date": "2026-08-13",
     "mapping_source": "unmapped",
     "record_file": "/Volumes/DATA/security_advisory/endoflife-data/sns-firmware.json",
     "slug": "sns-firmware"
@@ -1002,9 +1002,9 @@
   {
     "canonical_product": "strapi",
     "canonical_vendor": "",
-    "cycles_total": 107,
+    "cycles_total": 108,
     "display_name": "Strapi",
-    "latest_release_date": "2026-12-02",
+    "latest_release_date": "2026-12-09",
     "mapping_source": "unmapped",
     "record_file": "/Volumes/DATA/security_advisory/endoflife-data/strapi.json",
     "slug": "strapi"
@@ -1024,7 +1024,7 @@
     "canonical_vendor": "",
     "cycles_total": 3,
     "display_name": "Sylius",
-    "latest_release_date": "2026-11-18",
+    "latest_release_date": "2026-12-08",
     "mapping_source": "unmapped",
     "record_file": "/Volumes/DATA/security_advisory/endoflife-data/sylius.json",
     "slug": "sylius"
@@ -1084,7 +1084,7 @@
     "canonical_vendor": "",
     "cycles_total": 2,
     "display_name": "Vinyl Cache",
-    "latest_release_date": "2026-09-16",
+    "latest_release_date": "2026-12-10",
     "mapping_source": "unmapped",
     "record_file": "/Volumes/DATA/security_advisory/endoflife-data/vinyl-cache.json",
     "slug": "vinyl-cache"

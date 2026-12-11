@@ -9,6 +9,34 @@
   },
   "cycles": [
     {
+      "cycle": "12.29",
+      "latest": "12.29.0",
+      "latestReleaseDate": "2026-12-10",
+      "lts": false,
+      "releaseDate": "2026-12-10"
+    },
+    {
+      "cycle": "11.29",
+      "latest": "11.29.1",
+      "latestReleaseDate": "2026-12-10",
+      "lts": false,
+      "releaseDate": "2026-12-10"
+    },
+    {
+      "cycle": "10.34",
+      "latest": "10.34.10",
+      "latestReleaseDate": "2026-12-10",
+      "lts": false,
+      "releaseDate": "2026-12-10"
+    },
+    {
+      "cycle": "12.28",
+      "latest": "12.28.0",
+      "latestReleaseDate": "2026-12-07",
+      "lts": false,
+      "releaseDate": "2026-12-07"
+    },
+    {
       "cycle": "12.27",
       "latest": "12.27.0",
       "latestReleaseDate": "2026-12-04",
@@ -39,13 +67,6 @@
     {
       "cycle": "12.23",
       "latest": "12.23.0",
-      "latestReleaseDate": "2026-11-22",
-      "lts": false,
-      "releaseDate": "2026-11-22"
-    },
-    {
-      "cycle": "11.29",
-      "latest": "11.29.0",
       "latestReleaseDate": "2026-11-22",
       "lts": false,
       "releaseDate": "2026-11-22"
@@ -105,13 +126,6 @@
       "latestReleaseDate": "2026-10-27",
       "lts": false,
       "releaseDate": "2026-10-27"
-    },
-    {
-      "cycle": "10.34",
-      "latest": "10.34.9",
-      "latestReleaseDate": "2026-10-25",
-      "lts": false,
-      "releaseDate": "2026-10-25"
     },
     {
       "cycle": "12.15",
@@ -2165,10 +2179,10 @@
       "releaseDate": "2017-06-29"
     }
   ],
-  "fetched_at": "2026-12-07T04:14:51Z",
+  "fetched_at": "2026-12-11T04:26:05Z",
   "slug": "pnpm",
   "source": "release-data",
-  "source_commit": "291590289db963c27f3465d2640b5927bd085fca",
+  "source_commit": "a9ab60ac10b4b0ac30d50e911d7009111d262c1b",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/pnpm.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

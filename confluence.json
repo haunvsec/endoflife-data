@@ -17,7 +17,7 @@
     },
     {
       "cycle": "10.2",
-      "eol": "2027-12-02",
+      "eol": "2028-03-31",
       "latest": "10.2.23",
       "latestReleaseDate": "2026-12-01",
       "lts": false
@@ -59,7 +59,7 @@
     },
     {
       "cycle": "9.2",
-      "eol": "2026-12-10",
+      "eol": "2027-03-31",
       "latest": "9.2.31",
       "latestReleaseDate": "2026-12-01",
       "lts": false
@@ -86,10 +86,10 @@
       "lts": false
     }
   ],
-  "fetched_at": "2026-12-07T04:14:51Z",
+  "fetched_at": "2026-12-11T04:26:05Z",
   "slug": "confluence",
   "source": "release-data",
-  "source_commit": "291590289db963c27f3465d2640b5927bd085fca",
+  "source_commit": "a9ab60ac10b4b0ac30d50e911d7009111d262c1b",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/confluence.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

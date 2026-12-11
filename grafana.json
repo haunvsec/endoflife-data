@@ -11,40 +11,40 @@
     {
       "cycle": "13.3",
       "eol": "2027-07-20",
-      "latest": "13.3.2",
-      "latestReleaseDate": "2026-11-24",
+      "latest": "13.3.3",
+      "latestReleaseDate": "2026-12-08",
       "lts": false,
       "releaseDate": "2026-10-20"
     },
     {
       "cycle": "13.2",
       "eol": "2027-05-18",
-      "latest": "13.2.7",
-      "latestReleaseDate": "2026-11-24",
+      "latest": "13.2.8",
+      "latestReleaseDate": "2026-12-08",
       "lts": false,
       "releaseDate": "2026-08-18"
     },
     {
       "cycle": "13.1",
       "eol": "2027-03-20",
-      "latest": "13.1.11",
-      "latestReleaseDate": "2026-11-24",
+      "latest": "13.1.12",
+      "latestReleaseDate": "2026-12-08",
       "lts": false,
       "releaseDate": "2026-06-23"
     },
     {
       "cycle": "13.0",
       "eol": "2027-01-09",
-      "latest": "13.0.14",
-      "latestReleaseDate": "2026-11-24",
+      "latest": "13.0.15",
+      "latestReleaseDate": "2026-12-08",
       "lts": false,
       "releaseDate": "2026-04-14"
     },
     {
       "cycle": "12.4",
       "eol": "2027-05-24",
-      "latest": "12.4.16",
-      "latestReleaseDate": "2026-11-24",
+      "latest": "12.4.17",
+      "latestReleaseDate": "2026-12-08",
       "lts": false,
       "releaseDate": "2026-02-24"
     },
@@ -105,10 +105,10 @@
       "releaseDate": "2024-12-05"
     }
   ],
-  "fetched_at": "2026-12-07T04:14:51Z",
+  "fetched_at": "2026-12-11T04:26:05Z",
   "slug": "grafana",
   "source": "release-data",
-  "source_commit": "291590289db963c27f3465d2640b5927bd085fca",
+  "source_commit": "a9ab60ac10b4b0ac30d50e911d7009111d262c1b",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/grafana.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

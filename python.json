@@ -11,16 +11,16 @@
     {
       "cycle": "3.15",
       "eol": "2031-10-31",
-      "latest": "3.15.2",
-      "latestReleaseDate": "2026-10-25",
+      "latest": "3.15.3",
+      "latestReleaseDate": "2026-12-08",
       "lts": false,
       "releaseDate": "2026-10-09"
     },
     {
       "cycle": "3.14",
       "eol": "2030-10-31",
-      "latest": "3.14.10",
-      "latestReleaseDate": "2026-10-25",
+      "latest": "3.14.11",
+      "latestReleaseDate": "2026-12-08",
       "lts": false,
       "releaseDate": "2025-10-07"
     },
@@ -153,10 +153,10 @@
       "releaseDate": "2008-10-01"
     }
   ],
-  "fetched_at": "2026-12-07T04:14:51Z",
+  "fetched_at": "2026-12-11T04:26:05Z",
   "slug": "python",
   "source": "release-data",
-  "source_commit": "291590289db963c27f3465d2640b5927bd085fca",
+  "source_commit": "a9ab60ac10b4b0ac30d50e911d7009111d262c1b",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/python.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

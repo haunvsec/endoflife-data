@@ -34,6 +34,12 @@
       "lts": false
     },
     {
+      "cycle": "w27",
+      "eol": false,
+      "lts": false,
+      "releaseLabel": "W27"
+    },
+    {
       "cycle": "w26",
       "eol": false,
       "lts": false,
@@ -1193,7 +1199,7 @@
     },
     {
       "cycle": "galaxy-m04",
-      "eol": false,
+      "eol": "2026-12-08",
       "lts": false,
       "releaseLabel": "Galaxy M04"
     },
@@ -2317,7 +2323,7 @@
     },
     {
       "cycle": "galaxy-a04e",
-      "eol": false,
+      "eol": "2026-12-08",
       "lts": false,
       "releaseLabel": "Galaxy A04e"
     },
@@ -2401,10 +2407,10 @@
       "lts": false
     }
   ],
-  "fetched_at": "2026-12-07T04:14:51Z",
+  "fetched_at": "2026-12-11T04:26:05Z",
   "slug": "samsung-mobile",
   "source": "release-data",
-  "source_commit": "291590289db963c27f3465d2640b5927bd085fca",
+  "source_commit": "a9ab60ac10b4b0ac30d50e911d7009111d262c1b",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/samsung-mobile.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

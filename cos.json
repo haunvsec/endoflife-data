@@ -11,29 +11,29 @@
     {
       "cycle": "cos-133",
       "eol": "2028-11-01",
-      "latest": "cos-133-19999-44-277",
-      "latestReleaseDate": "2026-11-25",
+      "latest": "cos-133-19999-372-19",
+      "latestReleaseDate": "2026-12-07",
       "lts": false
     },
     {
       "cycle": "cos-129",
       "eol": "2028-07-01",
-      "latest": "cos-129-19506-625-71",
-      "latestReleaseDate": "2026-11-25",
+      "latest": "cos-129-19506-739-12",
+      "latestReleaseDate": "2026-12-07",
       "lts": false
     },
     {
       "cycle": "cos-125",
       "eol": "2028-02-01",
-      "latest": "cos-125-19216-801-82",
-      "latestReleaseDate": "2026-11-25",
+      "latest": "cos-125-19216-903-17",
+      "latestReleaseDate": "2026-12-07",
       "lts": false
     },
     {
       "cycle": "cos-121",
       "eol": "2027-03-01",
-      "latest": "cos-121-18867-652-94",
-      "latestReleaseDate": "2026-11-25",
+      "latest": "cos-121-18867-757-13",
+      "latestReleaseDate": "2026-12-07",
       "lts": false
     },
     {
@@ -114,10 +114,10 @@
       "lts": false
     }
   ],
-  "fetched_at": "2026-12-07T04:14:51Z",
+  "fetched_at": "2026-12-11T04:26:05Z",
   "slug": "cos",
   "source": "release-data",
-  "source_commit": "291590289db963c27f3465d2640b5927bd085fca",
+  "source_commit": "a9ab60ac10b4b0ac30d50e911d7009111d262c1b",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/cos.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

@@ -9,18 +9,18 @@
   },
   "cycles": [
     {
+      "cycle": "1.13",
+      "latest": "1.13.5",
+      "latestReleaseDate": "2026-12-10",
+      "lts": false,
+      "releaseDate": "2026-12-10"
+    },
+    {
       "cycle": "1.10",
       "latest": "1.10.14",
       "latestReleaseDate": "2026-11-20",
       "lts": false,
       "releaseDate": "2026-11-20"
-    },
-    {
-      "cycle": "1.13",
-      "latest": "1.13.4",
-      "latestReleaseDate": "2026-11-13",
-      "lts": false,
-      "releaseDate": "2026-11-13"
     },
     {
       "cycle": "1.12",
@@ -107,10 +107,10 @@
       "releaseDate": "2019-05-15"
     }
   ],
-  "fetched_at": "2026-12-07T04:14:51Z",
+  "fetched_at": "2026-12-11T04:26:05Z",
   "slug": "julia",
   "source": "release-data",
-  "source_commit": "291590289db963c27f3465d2640b5927bd085fca",
+  "source_commit": "a9ab60ac10b4b0ac30d50e911d7009111d262c1b",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/julia.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

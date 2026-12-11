@@ -9,6 +9,27 @@
   },
   "cycles": [
     {
+      "cycle": "162.0",
+      "latest": "162.0",
+      "latestReleaseDate": "2026-12-08",
+      "lts": false,
+      "releaseDate": "2026-12-08"
+    },
+    {
+      "cycle": "153.9",
+      "latest": "153.9.0",
+      "latestReleaseDate": "2026-12-08",
+      "lts": false,
+      "releaseDate": "2026-12-08"
+    },
+    {
+      "cycle": "115.47",
+      "latest": "115.47.0",
+      "latestReleaseDate": "2026-12-08",
+      "lts": false,
+      "releaseDate": "2026-12-08"
+    },
+    {
       "cycle": "161.0",
       "latest": "161.0.1",
       "latestReleaseDate": "2026-12-02",
@@ -2522,10 +2543,10 @@
       "releaseDate": "2006-04-13"
     }
   ],
-  "fetched_at": "2026-12-07T04:14:51Z",
+  "fetched_at": "2026-12-11T04:26:05Z",
   "slug": "firefox",
   "source": "release-data",
-  "source_commit": "291590289db963c27f3465d2640b5927bd085fca",
+  "source_commit": "a9ab60ac10b4b0ac30d50e911d7009111d262c1b",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/firefox.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

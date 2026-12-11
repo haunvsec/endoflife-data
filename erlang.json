@@ -9,22 +9,29 @@
   },
   "cycles": [
     {
-      "cycle": "29.1",
-      "latest": "29.1.3",
-      "latestReleaseDate": "2026-11-23",
+      "cycle": "29.2",
+      "latest": "29.2",
+      "latestReleaseDate": "2026-12-09",
       "lts": false,
-      "releaseDate": "2026-11-23"
+      "releaseDate": "2026-12-09"
     },
     {
       "cycle": "28.5",
-      "latest": "28.5.0.9",
-      "latestReleaseDate": "2026-11-23",
+      "latest": "28.5.0.10",
+      "latestReleaseDate": "2026-12-08",
       "lts": false,
-      "releaseDate": "2026-11-23"
+      "releaseDate": "2026-12-08"
     },
     {
       "cycle": "27.3",
-      "latest": "27.3.4.20",
+      "latest": "27.3.4.21",
+      "latestReleaseDate": "2026-12-08",
+      "lts": false,
+      "releaseDate": "2026-12-08"
+    },
+    {
+      "cycle": "29.1",
+      "latest": "29.1.3",
       "latestReleaseDate": "2026-11-23",
       "lts": false,
       "releaseDate": "2026-11-23"
@@ -380,10 +387,10 @@
       "releaseDate": "2014-05-27"
     }
   ],
-  "fetched_at": "2026-12-07T04:14:51Z",
+  "fetched_at": "2026-12-11T04:26:05Z",
   "slug": "erlang",
   "source": "release-data",
-  "source_commit": "291590289db963c27f3465d2640b5927bd085fca",
+  "source_commit": "a9ab60ac10b4b0ac30d50e911d7009111d262c1b",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/erlang.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

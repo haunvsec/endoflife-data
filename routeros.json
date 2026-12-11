@@ -10,17 +10,17 @@
   "cycles": [
     {
       "cycle": "7.25",
-      "latest": "7.25.2",
-      "latestReleaseDate": "2026-11-23",
+      "latest": "7.25.3",
+      "latestReleaseDate": "2026-12-09",
       "lts": false,
-      "releaseDate": "2026-11-23"
+      "releaseDate": "2026-12-09"
     },
     {
       "cycle": "7.24",
-      "latest": "7.24.7",
-      "latestReleaseDate": "2026-11-23",
+      "latest": "7.24.8",
+      "latestReleaseDate": "2026-12-09",
       "lts": false,
-      "releaseDate": "2026-11-23"
+      "releaseDate": "2026-12-09"
     },
     {
       "cycle": "7.23",
@@ -28,13 +28,6 @@
       "latestReleaseDate": "2026-10-09",
       "lts": false,
       "releaseDate": "2026-10-09"
-    },
-    {
-      "cycle": "6.49",
-      "latest": "6.49.22",
-      "latestReleaseDate": "2026-09-21",
-      "lts": false,
-      "releaseDate": "2026-09-21"
     },
     {
       "cycle": "7.21",
@@ -84,6 +77,13 @@
       "latestReleaseDate": "2024-11-27",
       "lts": false,
       "releaseDate": "2024-11-27"
+    },
+    {
+      "cycle": "6.49",
+      "latest": "6.49.17",
+      "latestReleaseDate": "2024-08-08",
+      "lts": false,
+      "releaseDate": "2024-08-08"
     },
     {
       "cycle": "7.15",
@@ -667,10 +667,10 @@
       "releaseDate": "2009-09-11"
     }
   ],
-  "fetched_at": "2026-12-07T04:14:51Z",
+  "fetched_at": "2026-12-11T04:26:05Z",
   "slug": "routeros",
   "source": "release-data",
-  "source_commit": "291590289db963c27f3465d2640b5927bd085fca",
+  "source_commit": "a9ab60ac10b4b0ac30d50e911d7009111d262c1b",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/routeros.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

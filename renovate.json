@@ -9,8 +9,92 @@
   },
   "cycles": [
     {
+      "cycle": "45.28",
+      "latest": "45.28.4",
+      "latestReleaseDate": "2026-12-10",
+      "lts": false,
+      "releaseDate": "2026-12-10"
+    },
+    {
+      "cycle": "45.27",
+      "latest": "45.27.0",
+      "latestReleaseDate": "2026-12-10",
+      "lts": false,
+      "releaseDate": "2026-12-10"
+    },
+    {
+      "cycle": "45.26",
+      "latest": "45.26.1",
+      "latestReleaseDate": "2026-12-10",
+      "lts": false,
+      "releaseDate": "2026-12-10"
+    },
+    {
+      "cycle": "45.25",
+      "latest": "45.25.3",
+      "latestReleaseDate": "2026-12-09",
+      "lts": false,
+      "releaseDate": "2026-12-09"
+    },
+    {
+      "cycle": "45.24",
+      "latest": "45.24.7",
+      "latestReleaseDate": "2026-12-09",
+      "lts": false,
+      "releaseDate": "2026-12-09"
+    },
+    {
+      "cycle": "45.23",
+      "latest": "45.23.2",
+      "latestReleaseDate": "2026-12-08",
+      "lts": false,
+      "releaseDate": "2026-12-08"
+    },
+    {
+      "cycle": "45.22",
+      "latest": "45.22.0",
+      "latestReleaseDate": "2026-12-08",
+      "lts": false,
+      "releaseDate": "2026-12-08"
+    },
+    {
+      "cycle": "45.21",
+      "latest": "45.21.0",
+      "latestReleaseDate": "2026-12-08",
+      "lts": false,
+      "releaseDate": "2026-12-08"
+    },
+    {
+      "cycle": "45.20",
+      "latest": "45.20.7",
+      "latestReleaseDate": "2026-12-08",
+      "lts": false,
+      "releaseDate": "2026-12-08"
+    },
+    {
+      "cycle": "45.19",
+      "latest": "45.19.2",
+      "latestReleaseDate": "2026-12-07",
+      "lts": false,
+      "releaseDate": "2026-12-07"
+    },
+    {
+      "cycle": "45.18",
+      "latest": "45.18.2",
+      "latestReleaseDate": "2026-12-07",
+      "lts": false,
+      "releaseDate": "2026-12-07"
+    },
+    {
+      "cycle": "45.17",
+      "latest": "45.17.1",
+      "latestReleaseDate": "2026-12-07",
+      "lts": false,
+      "releaseDate": "2026-12-07"
+    },
+    {
       "cycle": "45.16",
-      "latest": "45.16.2",
+      "latest": "45.16.3",
       "latestReleaseDate": "2026-12-06",
       "lts": false,
       "releaseDate": "2026-12-06"
@@ -27764,10 +27848,10 @@
       "releaseDate": "2015-10-21"
     }
   ],
-  "fetched_at": "2026-12-07T04:14:51Z",
+  "fetched_at": "2026-12-11T04:26:05Z",
   "slug": "renovate",
   "source": "release-data",
-  "source_commit": "291590289db963c27f3465d2640b5927bd085fca",
+  "source_commit": "a9ab60ac10b4b0ac30d50e911d7009111d262c1b",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/renovate.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

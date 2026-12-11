@@ -9,18 +9,10 @@
   },
   "cycles": [
     {
-      "codename": "Stonking Stingray",
-      "cycle": "26.10",
-      "latest": "26.10",
-      "latestReleaseDate": "2026-10-15",
-      "lts": false,
-      "releaseDate": "2026-10-15"
-    },
-    {
       "codename": "Resolute Raccoon",
       "cycle": "26.04",
       "latest": "26.04.1",
-      "latestReleaseDate": "2026-08-27",
+      "latestReleaseDate": "2026-08-31",
       "lts": false,
       "releaseDate": "2026-04-23"
     },
@@ -52,7 +44,7 @@
       "codename": "Noble Numbat",
       "cycle": "24.04",
       "latest": "24.04.5",
-      "latestReleaseDate": "2026-09-10",
+      "latestReleaseDate": "2026-09-30",
       "lts": false,
       "releaseDate": "2024-04-25"
     },
@@ -369,10 +361,10 @@
       "releaseDate": "2004-10-26"
     }
   ],
-  "fetched_at": "2026-12-07T04:14:51Z",
+  "fetched_at": "2026-12-11T04:26:05Z",
   "slug": "ubuntu",
   "source": "release-data",
-  "source_commit": "291590289db963c27f3465d2640b5927bd085fca",
+  "source_commit": "a9ab60ac10b4b0ac30d50e911d7009111d262c1b",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/ubuntu.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

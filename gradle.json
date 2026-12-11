@@ -10,17 +10,17 @@
   "cycles": [
     {
       "cycle": "9.9",
-      "latest": "9.9.3",
-      "latestReleaseDate": "2026-11-27",
+      "latest": "9.9.4",
+      "latestReleaseDate": "2026-12-10",
       "lts": false,
-      "releaseDate": "2026-11-27"
+      "releaseDate": "2026-12-10"
     },
     {
       "cycle": "8.14",
-      "latest": "8.14.8",
-      "latestReleaseDate": "2026-11-19",
+      "latest": "8.14.9",
+      "latestReleaseDate": "2026-12-10",
       "lts": false,
-      "releaseDate": "2026-11-19"
+      "releaseDate": "2026-12-10"
     },
     {
       "cycle": "9.8",
@@ -471,10 +471,10 @@
       "releaseDate": "2016-08-15"
     }
   ],
-  "fetched_at": "2026-12-07T04:14:51Z",
+  "fetched_at": "2026-12-11T04:26:05Z",
   "slug": "gradle",
   "source": "release-data",
-  "source_commit": "291590289db963c27f3465d2640b5927bd085fca",
+  "source_commit": "a9ab60ac10b4b0ac30d50e911d7009111d262c1b",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/gradle.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }
