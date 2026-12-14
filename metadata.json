@@ -1,11 +1,11 @@
 {
   "advisory_dir": "/Volumes/DATA/security_advisory/advisory-data",
   "cache_dir": "/Volumes/DATA/security_advisory/cache/endoflife-release-data",
-  "cycles_total": 19036,
-  "duration_seconds": 29.9,
+  "cycles_total": 19192,
+  "duration_seconds": 30.52,
   "errors": [],
   "errors_count": 0,
-  "last_crawl_time": "2026-12-11T04:26:05Z",
+  "last_crawl_time": "2026-12-14T01:01:41Z",
   "mapping_review_file": "/Volumes/DATA/security_advisory/endoflife-data/mapping-review.json",
   "mapping_sources": {
     "advisory-data": 2,
@@ -21,7 +21,7 @@
   "products_needing_mapping_review": 113,
   "products_needing_mapping_review_percent": 26.22,
   "source": "endoflife-date/release-data",
-  "source_commit": "a9ab60ac10b4b0ac30d50e911d7009111d262c1b",
+  "source_commit": "dc00446db44408fec0954048aa68af4c1950b7d2",
   "source_url": "https://github.com/endoflife-date/release-data.git",
   "warnings": [
     {
@@ -115,10 +115,6 @@
     {
       "product": "github-actions-runner-images",
       "warning": "github-actions-runner-images[14]: no lifecycle date fields"
-    },
-    {
-      "product": "kiali",
-      "warning": "kiali[0]: missing cycle"
     },
     {
       "product": "openai-api-models",
@@ -258,7 +254,7 @@
     },
     {
       "product": "openai-api-models",
-      "warning": "openai-api-models[61]: no lifecycle date fields"
+      "warning": "openai-api-models[60]: no lifecycle date fields"
     },
     {
       "product": "openai-api-models",
@@ -266,15 +262,19 @@
     },
     {
       "product": "openai-api-models",
-      "warning": "openai-api-models[65]: no lifecycle date fields"
+      "warning": "openai-api-models[63]: no lifecycle date fields"
     },
     {
       "product": "openai-api-models",
-      "warning": "openai-api-models[68]: no lifecycle date fields"
+      "warning": "openai-api-models[66]: no lifecycle date fields"
     },
     {
       "product": "openai-api-models",
-      "warning": "openai-api-models[96]: no lifecycle date fields"
+      "warning": "openai-api-models[69]: no lifecycle date fields"
+    },
+    {
+      "product": "openai-api-models",
+      "warning": "openai-api-models[97]: no lifecycle date fields"
     },
     {
       "product": "proxmox-datacenter-manager",

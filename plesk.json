@@ -10,16 +10,16 @@
   "cycles": [
     {
       "cycle": "18.0",
-      "latest": "18.0.82.5",
-      "latestReleaseDate": "2026-11-26",
+      "latest": "18.0.83",
+      "latestReleaseDate": "2026-12-08",
       "lts": false,
-      "releaseDate": "2026-11-26"
+      "releaseDate": "2026-12-08"
     }
   ],
-  "fetched_at": "2026-12-11T04:26:05Z",
+  "fetched_at": "2026-12-14T01:01:41Z",
   "slug": "plesk",
   "source": "release-data",
-  "source_commit": "a9ab60ac10b4b0ac30d50e911d7009111d262c1b",
+  "source_commit": "dc00446db44408fec0954048aa68af4c1950b7d2",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/plesk.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

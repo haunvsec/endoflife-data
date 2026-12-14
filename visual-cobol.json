@@ -9,6 +9,18 @@
   },
   "cycles": [
     {
+      "cycle": "12.0",
+      "eol": "2030-10-31",
+      "lts": false,
+      "releaseDate": "2026-10-02"
+    },
+    {
+      "cycle": "11.0",
+      "eol": "2029-09-30",
+      "lts": false,
+      "releaseDate": "2025-09-16"
+    },
+    {
       "cycle": "10.0",
       "eol": "2028-07-31",
       "lts": false,
@@ -16,7 +28,7 @@
     },
     {
       "cycle": "9.0",
-      "eol": "2027-07-31",
+      "eol": "2027-06-30",
       "lts": false,
       "releaseDate": "2023-06-29"
     },
@@ -55,36 +67,12 @@
       "eol": "2021-07-31",
       "lts": false,
       "releaseDate": "2017-07-07"
-    },
-    {
-      "cycle": "2.3",
-      "eol": "2019-09-30",
-      "lts": false,
-      "releaseDate": "2016-10-03"
-    },
-    {
-      "cycle": "2.2",
-      "eol": "2018-07-31",
-      "lts": false,
-      "releaseDate": "2014-11-19"
-    },
-    {
-      "cycle": "2.1",
-      "eol": "2017-05-31",
-      "lts": false,
-      "releaseDate": "2013-04-05"
-    },
-    {
-      "cycle": "2.0",
-      "eol": "2014-12-31",
-      "lts": false,
-      "releaseDate": "2012-04-27"
     }
   ],
-  "fetched_at": "2026-12-11T04:26:05Z",
+  "fetched_at": "2026-12-14T01:01:41Z",
   "slug": "visual-cobol",
   "source": "release-data",
-  "source_commit": "a9ab60ac10b4b0ac30d50e911d7009111d262c1b",
+  "source_commit": "dc00446db44408fec0954048aa68af4c1950b7d2",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/visual-cobol.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

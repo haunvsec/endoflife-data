@@ -64,7 +64,7 @@
     "canonical_vendor": "",
     "cycles_total": 21,
     "display_name": "Api Platform",
-    "latest_release_date": "2026-12-08",
+    "latest_release_date": "2026-12-11",
     "mapping_source": "unmapped",
     "record_file": "/Volumes/DATA/security_advisory/endoflife-data/api-platform.json",
     "slug": "api-platform"
@@ -264,7 +264,7 @@
     "canonical_vendor": "",
     "cycles_total": 10,
     "display_name": "Eslint",
-    "latest_release_date": "2026-11-27",
+    "latest_release_date": "2026-12-11",
     "mapping_source": "unmapped",
     "record_file": "/Volumes/DATA/security_advisory/endoflife-data/eslint.json",
     "slug": "eslint"
@@ -512,9 +512,9 @@
   {
     "canonical_product": "kiali",
     "canonical_vendor": "",
-    "cycles_total": 1,
+    "cycles_total": 145,
     "display_name": "Kiali",
-    "latest_release_date": "2025-04-28",
+    "latest_release_date": "2026-12-06",
     "mapping_source": "unmapped",
     "record_file": "/Volumes/DATA/security_advisory/endoflife-data/kiali.json",
     "slug": "kiali"
@@ -692,9 +692,9 @@
   {
     "canonical_product": "nvm",
     "canonical_vendor": "",
-    "cycles_total": 42,
+    "cycles_total": 43,
     "display_name": "Nvm",
-    "latest_release_date": "2026-11-04",
+    "latest_release_date": "2026-12-11",
     "mapping_source": "unmapped",
     "record_file": "/Volumes/DATA/security_advisory/endoflife-data/nvm.json",
     "slug": "nvm"
@@ -702,9 +702,9 @@
   {
     "canonical_product": "omnissa_horizon",
     "canonical_vendor": "",
-    "cycles_total": 21,
+    "cycles_total": 22,
     "display_name": "Omnissa Horizon",
-    "latest_release_date": "2026-08-24",
+    "latest_release_date": "2026-10-22",
     "mapping_source": "unmapped",
     "record_file": "/Volumes/DATA/security_advisory/endoflife-data/omnissa-horizon.json",
     "slug": "omnissa-horizon"
@@ -712,7 +712,7 @@
   {
     "canonical_product": "openai_api_models",
     "canonical_vendor": "",
-    "cycles_total": 98,
+    "cycles_total": 99,
     "display_name": "Openai Api Models",
     "latest_release_date": "",
     "mapping_source": "unmapped",
@@ -882,9 +882,9 @@
   {
     "canonical_product": "renovate",
     "canonical_vendor": "",
-    "cycles_total": 3977,
+    "cycles_total": 3981,
     "display_name": "Renovate",
-    "latest_release_date": "2026-12-10",
+    "latest_release_date": "2026-12-13",
     "mapping_source": "unmapped",
     "record_file": "/Volumes/DATA/security_advisory/endoflife-data/renovate.json",
     "slug": "renovate"
@@ -914,7 +914,7 @@
     "canonical_vendor": "",
     "cycles_total": 6,
     "display_name": "Rtpengine",
-    "latest_release_date": "2026-11-26",
+    "latest_release_date": "2026-12-11",
     "mapping_source": "unmapped",
     "record_file": "/Volumes/DATA/security_advisory/endoflife-data/rtpengine.json",
     "slug": "rtpengine"

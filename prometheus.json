@@ -49,10 +49,10 @@
       "releaseDate": "2022-07-14"
     }
   ],
-  "fetched_at": "2026-12-11T04:26:05Z",
+  "fetched_at": "2026-12-14T01:01:41Z",
   "slug": "prometheus",
   "source": "release-data",
-  "source_commit": "a9ab60ac10b4b0ac30d50e911d7009111d262c1b",
+  "source_commit": "dc00446db44408fec0954048aa68af4c1950b7d2",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/prometheus.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

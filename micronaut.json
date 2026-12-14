@@ -9,6 +9,20 @@
   },
   "cycles": [
     {
+      "cycle": "5.3",
+      "latest": "5.3.1",
+      "latestReleaseDate": "2026-12-11",
+      "lts": false,
+      "releaseDate": "2026-12-11"
+    },
+    {
+      "cycle": "3.11",
+      "latest": "3.11.0",
+      "latestReleaseDate": "2026-12-11",
+      "lts": false,
+      "releaseDate": "2026-12-11"
+    },
+    {
       "cycle": "5.2",
       "latest": "5.2.30",
       "latestReleaseDate": "2026-12-09",
@@ -21,13 +35,6 @@
       "latestReleaseDate": "2026-12-09",
       "lts": false,
       "releaseDate": "2026-12-09"
-    },
-    {
-      "cycle": "5.3",
-      "latest": "5.3.0",
-      "latestReleaseDate": "2026-12-03",
-      "lts": false,
-      "releaseDate": "2026-12-03"
     },
     {
       "cycle": "3.10",
@@ -261,10 +268,10 @@
       "releaseDate": "2019-03-27"
     }
   ],
-  "fetched_at": "2026-12-11T04:26:05Z",
+  "fetched_at": "2026-12-14T01:01:41Z",
   "slug": "micronaut",
   "source": "release-data",
-  "source_commit": "a9ab60ac10b4b0ac30d50e911d7009111d262c1b",
+  "source_commit": "dc00446db44408fec0954048aa68af4c1950b7d2",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/micronaut.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }
