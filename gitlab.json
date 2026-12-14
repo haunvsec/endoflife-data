@@ -10,24 +10,24 @@
   "cycles": [
     {
       "cycle": "19.6",
-      "latest": "19.6.3",
-      "latestReleaseDate": "2026-12-08",
+      "latest": "19.6.4",
+      "latestReleaseDate": "2026-12-14",
       "lts": false,
-      "releaseDate": "2026-12-08"
+      "releaseDate": "2026-12-14"
     },
     {
       "cycle": "19.5",
-      "latest": "19.5.10",
-      "latestReleaseDate": "2026-12-08",
+      "latest": "19.5.11",
+      "latestReleaseDate": "2026-12-14",
       "lts": false,
-      "releaseDate": "2026-12-08"
+      "releaseDate": "2026-12-14"
     },
     {
       "cycle": "19.4",
-      "latest": "19.4.12",
-      "latestReleaseDate": "2026-12-08",
+      "latest": "19.4.13",
+      "latestReleaseDate": "2026-12-14",
       "lts": false,
-      "releaseDate": "2026-12-08"
+      "releaseDate": "2026-12-14"
     },
     {
       "cycle": "19.3",
@@ -1129,10 +1129,10 @@
       "releaseDate": "2013-08-26"
     }
   ],
-  "fetched_at": "2026-12-14T01:01:41Z",
+  "fetched_at": "2026-12-14T17:26:06Z",
   "slug": "gitlab",
   "source": "release-data",
-  "source_commit": "dc00446db44408fec0954048aa68af4c1950b7d2",
+  "source_commit": "15f53b402546586451a0113e94616f28c3e7cbcd",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/gitlab.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }
