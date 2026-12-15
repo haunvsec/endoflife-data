@@ -11,8 +11,8 @@
     {
       "cycle": "26.3",
       "eol": "2027-02-28",
-      "latest": "26.3.1.6",
-      "latestReleaseDate": "2026-12-11",
+      "latest": "26.3.1.7",
+      "latestReleaseDate": "2026-12-15",
       "lts": false,
       "releaseDate": "2026-10-31"
     },
@@ -35,7 +35,7 @@
     {
       "cycle": "26.0",
       "eol": "2029-05-01",
-      "latest": "26.0.1.31",
+      "latest": "26.0.1.32",
       "latestReleaseDate": "2026-12-14",
       "lts": false,
       "releaseDate": "2026-05-01"
@@ -57,10 +57,10 @@
       "releaseDate": "2024-09-20"
     }
   ],
-  "fetched_at": "2026-12-15T08:50:28Z",
+  "fetched_at": "2026-12-15T14:11:10Z",
   "slug": "rtpengine",
   "source": "release-data",
-  "source_commit": "15f53b402546586451a0113e94616f28c3e7cbcd",
+  "source_commit": "eaffd3b956a8cc08cca0f3a8ff9e8457cd76f61c",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/rtpengine.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

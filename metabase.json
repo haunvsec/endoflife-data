@@ -17,64 +17,64 @@
     {
       "cycle": "0.65",
       "eol": "2027-01-01",
-      "latest": "0.65.9.4",
-      "latestReleaseDate": "2026-12-11",
+      "latest": "0.65.10",
+      "latestReleaseDate": "2026-12-14",
       "lts": false,
       "releaseDate": "2026-10-12"
     },
     {
       "cycle": "0.64",
       "eol": "2027-12-01",
-      "latest": "0.64.11.2",
-      "latestReleaseDate": "2026-12-11",
+      "latest": "0.64.12",
+      "latestReleaseDate": "2026-12-14",
       "lts": true,
       "releaseDate": "2026-09-16"
     },
     {
       "cycle": "0.63",
       "eol": "2026-11-01",
-      "latest": "0.63.22.5",
-      "latestReleaseDate": "2026-11-24",
+      "latest": "0.63.23",
+      "latestReleaseDate": "2026-12-14",
       "lts": false,
       "releaseDate": "2026-07-07"
     },
     {
       "cycle": "0.62",
       "eol": "2026-09-01",
-      "latest": "0.62.19.6",
-      "latestReleaseDate": "2026-11-18",
+      "latest": "0.62.20",
+      "latestReleaseDate": "2026-12-14",
       "lts": false,
       "releaseDate": "2026-06-01"
     },
     {
       "cycle": "0.61",
       "eol": "2026-09-01",
-      "latest": "0.61.21.2",
-      "latestReleaseDate": "2026-11-18",
+      "latest": "0.61.22",
+      "latestReleaseDate": "2026-12-14",
       "lts": false,
       "releaseDate": "2026-04-30"
     },
     {
       "cycle": "0.60",
       "eol": "2026-09-01",
-      "latest": "0.60.27",
-      "latestReleaseDate": "2026-09-01",
+      "latest": "0.60.28",
+      "latestReleaseDate": "2026-12-14",
       "lts": false,
       "releaseDate": "2026-03-26"
     },
     {
       "cycle": "0.59",
       "eol": "2026-09-01",
-      "latest": "0.59.31.1",
-      "latestReleaseDate": "2026-10-06",
+      "latest": "0.59.32",
+      "latestReleaseDate": "2026-12-14",
       "lts": false,
       "releaseDate": "2026-02-12"
     },
     {
       "cycle": "0.58",
       "eol": "2027-02-17",
-      "latest": "0.58.45",
-      "latestReleaseDate": "2026-12-04",
+      "latest": "0.58.46",
+      "latestReleaseDate": "2026-12-14",
       "lts": true,
       "releaseDate": "2025-12-17"
     },
@@ -111,10 +111,10 @@
       "releaseDate": "2025-03-25"
     }
   ],
-  "fetched_at": "2026-12-15T08:50:28Z",
+  "fetched_at": "2026-12-15T14:11:10Z",
   "slug": "metabase",
   "source": "release-data",
-  "source_commit": "15f53b402546586451a0113e94616f28c3e7cbcd",
+  "source_commit": "eaffd3b956a8cc08cca0f3a8ff9e8457cd76f61c",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/metabase.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

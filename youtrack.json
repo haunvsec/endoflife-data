@@ -9,6 +9,13 @@
   },
   "cycles": [
     {
+      "cycle": "2026.3",
+      "latest": "2026.3.22141",
+      "latestReleaseDate": "2026-12-14",
+      "lts": false,
+      "releaseDate": "2026-12-14"
+    },
+    {
       "cycle": "2026.2",
       "latest": "2026.2.19912",
       "latestReleaseDate": "2026-12-09",
@@ -21,13 +28,6 @@
       "latestReleaseDate": "2026-12-09",
       "lts": false,
       "releaseDate": "2026-12-09"
-    },
-    {
-      "cycle": "2026.3",
-      "latest": "2026.3.21549",
-      "latestReleaseDate": "2026-12-08",
-      "lts": false,
-      "releaseDate": "2026-12-08"
     },
     {
       "cycle": "2025.3",
@@ -233,10 +233,10 @@
       "releaseDate": "2018-05-17"
     }
   ],
-  "fetched_at": "2026-12-15T08:50:28Z",
+  "fetched_at": "2026-12-15T14:11:10Z",
   "slug": "youtrack",
   "source": "release-data",
-  "source_commit": "15f53b402546586451a0113e94616f28c3e7cbcd",
+  "source_commit": "eaffd3b956a8cc08cca0f3a8ff9e8457cd76f61c",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/youtrack.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

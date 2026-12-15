@@ -9,18 +9,18 @@
   },
   "cycles": [
     {
+      "cycle": "5.14",
+      "latest": "5.14.4",
+      "latestReleaseDate": "2026-12-15",
+      "lts": false,
+      "releaseDate": "2026-12-15"
+    },
+    {
       "cycle": "6.0",
       "latest": "6.0.0",
       "latestReleaseDate": "2026-11-23",
       "lts": false,
       "releaseDate": "2026-11-23"
-    },
-    {
-      "cycle": "5.14",
-      "latest": "5.14.3",
-      "latestReleaseDate": "2026-11-17",
-      "lts": false,
-      "releaseDate": "2026-11-17"
     },
     {
       "cycle": "5.13",
@@ -569,10 +569,10 @@
       "releaseDate": "2010-08-28"
     }
   ],
-  "fetched_at": "2026-12-15T08:50:28Z",
+  "fetched_at": "2026-12-15T14:11:10Z",
   "slug": "matomo",
   "source": "release-data",
-  "source_commit": "15f53b402546586451a0113e94616f28c3e7cbcd",
+  "source_commit": "eaffd3b956a8cc08cca0f3a8ff9e8457cd76f61c",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/matomo.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

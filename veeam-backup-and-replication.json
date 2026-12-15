@@ -9,6 +9,13 @@
   },
   "cycles": [
     {
+      "cycle": "12.3",
+      "latest": "12.3.2.5029",
+      "latestReleaseDate": "2026-12-15",
+      "lts": false,
+      "releaseDate": "2026-12-15"
+    },
+    {
       "cycle": "13.2",
       "latest": "13.2.0.193",
       "latestReleaseDate": "2026-12-01",
@@ -21,13 +28,6 @@
       "latestReleaseDate": "2026-10-27",
       "lts": false,
       "releaseDate": "2026-10-27"
-    },
-    {
-      "cycle": "12.3",
-      "latest": "12.3.2.4934",
-      "latestReleaseDate": "2026-09-29",
-      "lts": false,
-      "releaseDate": "2026-09-29"
     },
     {
       "cycle": "13.0",
@@ -163,10 +163,10 @@
       "releaseDate": "2008-03-21"
     }
   ],
-  "fetched_at": "2026-12-15T08:50:28Z",
+  "fetched_at": "2026-12-15T14:11:10Z",
   "slug": "veeam-backup-and-replication",
   "source": "release-data",
-  "source_commit": "15f53b402546586451a0113e94616f28c3e7cbcd",
+  "source_commit": "eaffd3b956a8cc08cca0f3a8ff9e8457cd76f61c",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/veeam-backup-and-replication.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

@@ -9,25 +9,25 @@
   },
   "cycles": [
     {
+      "cycle": "3.40",
+      "latest": "3.40.2.1",
+      "latestReleaseDate": "2026-12-15",
+      "lts": false,
+      "releaseDate": "2026-12-15"
+    },
+    {
+      "cycle": "3.33",
+      "latest": "3.33.5.1",
+      "latestReleaseDate": "2026-12-15",
+      "lts": false,
+      "releaseDate": "2026-12-15"
+    },
+    {
       "cycle": "4.0",
       "latest": "4.0.2",
       "latestReleaseDate": "2026-12-09",
       "lts": false,
       "releaseDate": "2026-12-09"
-    },
-    {
-      "cycle": "3.40",
-      "latest": "3.40.2",
-      "latestReleaseDate": "2026-12-02",
-      "lts": false,
-      "releaseDate": "2026-12-02"
-    },
-    {
-      "cycle": "3.33",
-      "latest": "3.33.5",
-      "latestReleaseDate": "2026-12-02",
-      "lts": false,
-      "releaseDate": "2026-12-02"
     },
     {
       "cycle": "3.27",
@@ -520,10 +520,10 @@
       "releaseDate": "2019-11-28"
     }
   ],
-  "fetched_at": "2026-12-15T08:50:28Z",
+  "fetched_at": "2026-12-15T14:11:10Z",
   "slug": "quarkus-framework",
   "source": "release-data",
-  "source_commit": "15f53b402546586451a0113e94616f28c3e7cbcd",
+  "source_commit": "eaffd3b956a8cc08cca0f3a8ff9e8457cd76f61c",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/quarkus-framework.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

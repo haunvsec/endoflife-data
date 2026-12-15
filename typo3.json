@@ -12,8 +12,8 @@
       "cycle": "14",
       "eol": "2029-06-30",
       "extendedSupport": "2032-06-30",
-      "latest": "14.3.13",
-      "latestReleaseDate": "2026-12-08",
+      "latest": "14.3.14",
+      "latestReleaseDate": "2026-12-15",
       "lts": false,
       "releaseDate": "2025-11-25"
     },
@@ -21,8 +21,8 @@
       "cycle": "13",
       "eol": "2027-12-31",
       "extendedSupport": "2030-12-31",
-      "latest": "13.4.41",
-      "latestReleaseDate": "2026-12-08",
+      "latest": "13.4.42",
+      "latestReleaseDate": "2026-12-15",
       "lts": false,
       "releaseDate": "2024-01-30"
     },
@@ -30,8 +30,8 @@
       "cycle": "12",
       "eol": "2026-04-30",
       "extendedSupport": "2030-04-30",
-      "latest": "12.4.52",
-      "latestReleaseDate": "2026-11-17",
+      "latest": "12.4.53",
+      "latestReleaseDate": "2026-12-15",
       "lts": false,
       "releaseDate": "2022-10-04"
     },
@@ -39,8 +39,8 @@
       "cycle": "11",
       "eol": "2024-10-31",
       "extendedSupport": "2028-10-31",
-      "latest": "11.5.57",
-      "latestReleaseDate": "2026-11-17",
+      "latest": "11.5.58",
+      "latestReleaseDate": "2026-12-15",
       "lts": false,
       "releaseDate": "2020-12-22"
     },
@@ -48,8 +48,8 @@
       "cycle": "10",
       "eol": "2023-04-30",
       "extendedSupport": "2027-04-30",
-      "latest": "10.4.63",
-      "latestReleaseDate": "2026-11-17",
+      "latest": "10.4.64",
+      "latestReleaseDate": "2026-12-15",
       "lts": false,
       "releaseDate": "2019-07-23"
     },
@@ -98,10 +98,10 @@
       "lts": false
     }
   ],
-  "fetched_at": "2026-12-15T08:50:28Z",
+  "fetched_at": "2026-12-15T14:11:10Z",
   "slug": "typo3",
   "source": "release-data",
-  "source_commit": "15f53b402546586451a0113e94616f28c3e7cbcd",
+  "source_commit": "eaffd3b956a8cc08cca0f3a8ff9e8457cd76f61c",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/typo3.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

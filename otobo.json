@@ -10,17 +10,17 @@
   "cycles": [
     {
       "cycle": "11.1",
-      "latest": "11.1.2",
-      "latestReleaseDate": "2026-12-10",
+      "latest": "11.1.3",
+      "latestReleaseDate": "2026-12-15",
       "lts": false,
-      "releaseDate": "2026-12-10"
+      "releaseDate": "2026-12-15"
     },
     {
       "cycle": "11.0",
-      "latest": "11.0.19",
-      "latestReleaseDate": "2026-12-10",
+      "latest": "11.0.20",
+      "latestReleaseDate": "2026-12-15",
       "lts": false,
-      "releaseDate": "2026-12-10"
+      "releaseDate": "2026-12-15"
     },
     {
       "cycle": "10.1",
@@ -37,10 +37,10 @@
       "releaseDate": "2025-10-23"
     }
   ],
-  "fetched_at": "2026-12-15T08:50:28Z",
+  "fetched_at": "2026-12-15T14:11:10Z",
   "slug": "otobo",
   "source": "release-data",
-  "source_commit": "15f53b402546586451a0113e94616f28c3e7cbcd",
+  "source_commit": "eaffd3b956a8cc08cca0f3a8ff9e8457cd76f61c",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/otobo.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

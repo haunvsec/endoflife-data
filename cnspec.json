@@ -9,6 +9,20 @@
   },
   "cycles": [
     {
+      "cycle": "14.22",
+      "latest": "14.22.0",
+      "latestReleaseDate": "2026-12-15",
+      "lts": false,
+      "releaseDate": "2026-12-15"
+    },
+    {
+      "cycle": "14.21",
+      "latest": "14.21.0",
+      "latestReleaseDate": "2026-12-14",
+      "lts": false,
+      "releaseDate": "2026-12-14"
+    },
+    {
       "cycle": "14.20",
       "latest": "14.20.1",
       "latestReleaseDate": "2026-12-10",
@@ -1584,10 +1598,10 @@
       "releaseDate": "2022-10-11"
     }
   ],
-  "fetched_at": "2026-12-15T08:50:28Z",
+  "fetched_at": "2026-12-15T14:11:10Z",
   "slug": "cnspec",
   "source": "release-data",
-  "source_commit": "15f53b402546586451a0113e94616f28c3e7cbcd",
+  "source_commit": "eaffd3b956a8cc08cca0f3a8ff9e8457cd76f61c",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/cnspec.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

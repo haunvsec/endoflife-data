@@ -11,15 +11,15 @@
     {
       "cycle": "6.7",
       "eol": "2031-06-01",
-      "latest": "6.7.17.0",
-      "latestReleaseDate": "2026-12-03",
+      "latest": "6.7.17.1",
+      "latestReleaseDate": "2026-12-11",
       "lts": false
     },
     {
       "cycle": "6.6",
       "eol": "2029-06-01",
-      "latest": "6.6.10.33",
-      "latestReleaseDate": "2026-12-07",
+      "latest": "6.6.10.34",
+      "latestReleaseDate": "2026-12-15",
       "lts": false
     },
     {
@@ -30,10 +30,10 @@
       "lts": false
     }
   ],
-  "fetched_at": "2026-12-15T08:50:28Z",
+  "fetched_at": "2026-12-15T14:11:10Z",
   "slug": "shopware",
   "source": "release-data",
-  "source_commit": "15f53b402546586451a0113e94616f28c3e7cbcd",
+  "source_commit": "eaffd3b956a8cc08cca0f3a8ff9e8457cd76f61c",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/shopware.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }
