@@ -84,7 +84,7 @@
       "supportedPhpVersions": "5.2.0+"
     }
   ],
-  "fetched_at": "2026-12-16T12:57:33Z",
+  "fetched_at": "2026-12-16T14:37:11Z",
   "slug": "drush",
   "source": "release-data",
   "source_commit": "884eac2afd750baec4be9b89222cf608e9375533",
