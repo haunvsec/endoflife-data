@@ -9,6 +9,14 @@
   },
   "cycles": [
     {
+      "cycle": "12.2",
+      "eol": "2027-03-15",
+      "latest": "12.2.0",
+      "latestReleaseDate": "2026-12-09",
+      "lts": false,
+      "releaseDate": "2026-12-16"
+    },
+    {
       "cycle": "12.1",
       "eol": "2027-02-15",
       "latest": "12.1.1",
@@ -225,10 +233,10 @@
       "releaseDate": "2024-09-16"
     }
   ],
-  "fetched_at": "2026-12-16T07:01:44Z",
+  "fetched_at": "2026-12-16T12:57:33Z",
   "slug": "mattermost",
   "source": "release-data",
-  "source_commit": "eaffd3b956a8cc08cca0f3a8ff9e8457cd76f61c",
+  "source_commit": "884eac2afd750baec4be9b89222cf608e9375533",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/mattermost.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

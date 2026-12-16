@@ -10,17 +10,17 @@
   "cycles": [
     {
       "cycle": "2.28",
-      "latest": "2.28.2",
-      "latestReleaseDate": "2026-12-02",
+      "latest": "2.28.3",
+      "latestReleaseDate": "2026-12-15",
       "lts": false,
-      "releaseDate": "2026-12-02"
+      "releaseDate": "2026-12-15"
     },
     {
       "cycle": "1.38",
-      "latest": "1.38.7",
-      "latestReleaseDate": "2026-12-02",
+      "latest": "1.38.8",
+      "latestReleaseDate": "2026-12-15",
       "lts": false,
-      "releaseDate": "2026-12-02"
+      "releaseDate": "2026-12-15"
     },
     {
       "cycle": "2.27",
@@ -450,10 +450,10 @@
       "releaseDate": "2016-04-27"
     }
   ],
-  "fetched_at": "2026-12-16T07:01:44Z",
+  "fetched_at": "2026-12-16T12:57:33Z",
   "slug": "cloud-sql-auth-proxy",
   "source": "release-data",
-  "source_commit": "eaffd3b956a8cc08cca0f3a8ff9e8457cd76f61c",
+  "source_commit": "884eac2afd750baec4be9b89222cf608e9375533",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/cloud-sql-auth-proxy.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

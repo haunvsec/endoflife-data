@@ -9,18 +9,25 @@
   },
   "cycles": [
     {
-      "cycle": "19.6",
-      "latest": "19.6.2",
-      "latestReleaseDate": "2026-12-02",
+      "cycle": "19.7",
+      "latest": "19.7.0",
+      "latestReleaseDate": "2026-12-16",
       "lts": false,
-      "releaseDate": "2026-12-02"
+      "releaseDate": "2026-12-16"
+    },
+    {
+      "cycle": "19.6",
+      "latest": "19.6.3",
+      "latestReleaseDate": "2026-12-16",
+      "lts": false,
+      "releaseDate": "2026-12-16"
     },
     {
       "cycle": "19.5",
-      "latest": "19.5.5",
-      "latestReleaseDate": "2026-12-02",
+      "latest": "19.5.6",
+      "latestReleaseDate": "2026-12-16",
       "lts": false,
-      "releaseDate": "2026-12-02"
+      "releaseDate": "2026-12-16"
     },
     {
       "cycle": "19.4",
@@ -912,10 +919,10 @@
       "releaseDate": "2016-02-10"
     }
   ],
-  "fetched_at": "2026-12-16T07:01:44Z",
+  "fetched_at": "2026-12-16T12:57:33Z",
   "slug": "gitlab-runner",
   "source": "release-data",
-  "source_commit": "eaffd3b956a8cc08cca0f3a8ff9e8457cd76f61c",
+  "source_commit": "884eac2afd750baec4be9b89222cf608e9375533",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/gitlab-runner.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

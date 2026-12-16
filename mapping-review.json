@@ -74,7 +74,7 @@
     "canonical_vendor": "",
     "cycles_total": 65,
     "display_name": "Beats",
-    "latest_release_date": "2026-12-07",
+    "latest_release_date": "2026-12-15",
     "mapping_source": "unmapped",
     "record_file": "/Volumes/DATA/security_advisory/endoflife-data/beats.json",
     "slug": "beats"
@@ -104,7 +104,7 @@
     "canonical_vendor": "",
     "cycles_total": 22,
     "display_name": "Bind 9",
-    "latest_release_date": "2026-11-06",
+    "latest_release_date": "2026-12-02",
     "mapping_source": "unmapped",
     "record_file": "/Volumes/DATA/security_advisory/endoflife-data/bind-9.json",
     "slug": "bind-9"
@@ -154,7 +154,7 @@
     "canonical_vendor": "",
     "cycles_total": 63,
     "display_name": "Cloud Sql Auth Proxy",
-    "latest_release_date": "2026-12-02",
+    "latest_release_date": "2026-12-15",
     "mapping_source": "unmapped",
     "record_file": "/Volumes/DATA/security_advisory/endoflife-data/cloud-sql-auth-proxy.json",
     "slug": "cloud-sql-auth-proxy"
@@ -304,7 +304,7 @@
     "canonical_vendor": "",
     "cycles_total": 9,
     "display_name": "Freedesktop Sdk",
-    "latest_release_date": "2026-12-02",
+    "latest_release_date": "2026-12-15",
     "mapping_source": "unmapped",
     "record_file": "/Volumes/DATA/security_advisory/endoflife-data/freedesktop-sdk.json",
     "slug": "freedesktop-sdk"
@@ -314,7 +314,7 @@
     "canonical_vendor": "",
     "cycles_total": 29,
     "display_name": "Geoserver",
-    "latest_release_date": "2026-10-18",
+    "latest_release_date": "2026-12-15",
     "mapping_source": "unmapped",
     "record_file": "/Volumes/DATA/security_advisory/endoflife-data/geoserver.json",
     "slug": "geoserver"
@@ -362,9 +362,9 @@
   {
     "canonical_product": "gitlab_runner",
     "canonical_vendor": "",
-    "cycles_total": 129,
+    "cycles_total": 130,
     "display_name": "Gitlab Runner",
-    "latest_release_date": "2026-12-02",
+    "latest_release_date": "2026-12-16",
     "mapping_source": "unmapped",
     "record_file": "/Volumes/DATA/security_advisory/endoflife-data/gitlab-runner.json",
     "slug": "gitlab-runner"
@@ -504,7 +504,7 @@
     "canonical_vendor": "",
     "cycles_total": 26,
     "display_name": "Keycloak",
-    "latest_release_date": "2026-11-05",
+    "latest_release_date": "2026-12-15",
     "mapping_source": "unmapped",
     "record_file": "/Volumes/DATA/security_advisory/endoflife-data/keycloak.json",
     "slug": "keycloak"
@@ -604,7 +604,7 @@
     "canonical_vendor": "",
     "cycles_total": 13,
     "display_name": "Metabase",
-    "latest_release_date": "2026-12-01",
+    "latest_release_date": "2026-12-15",
     "mapping_source": "unmapped",
     "record_file": "/Volumes/DATA/security_advisory/endoflife-data/metabase.json",
     "slug": "metabase"
@@ -654,7 +654,7 @@
     "canonical_vendor": "",
     "cycles_total": 65,
     "display_name": "Nestjs",
-    "latest_release_date": "2026-12-15",
+    "latest_release_date": "2026-12-16",
     "mapping_source": "unmapped",
     "record_file": "/Volumes/DATA/security_advisory/endoflife-data/nestjs.json",
     "slug": "nestjs"
@@ -1064,7 +1064,7 @@
     "canonical_vendor": "",
     "cycles_total": 6,
     "display_name": "Truenas",
-    "latest_release_date": "2026-11-05",
+    "latest_release_date": "2026-12-15",
     "mapping_source": "unmapped",
     "record_file": "/Volumes/DATA/security_advisory/endoflife-data/truenas.json",
     "slug": "truenas"

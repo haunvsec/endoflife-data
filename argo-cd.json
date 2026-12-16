@@ -10,24 +10,24 @@
   "cycles": [
     {
       "cycle": "3.6",
-      "latest": "3.6.6",
-      "latestReleaseDate": "2026-12-10",
+      "latest": "3.6.7",
+      "latestReleaseDate": "2026-12-15",
       "lts": false,
-      "releaseDate": "2026-12-10"
+      "releaseDate": "2026-12-15"
     },
     {
       "cycle": "3.5",
-      "latest": "3.5.12",
-      "latestReleaseDate": "2026-12-09",
+      "latest": "3.5.13",
+      "latestReleaseDate": "2026-12-15",
       "lts": false,
-      "releaseDate": "2026-12-09"
+      "releaseDate": "2026-12-15"
     },
     {
       "cycle": "3.4",
-      "latest": "3.4.18",
-      "latestReleaseDate": "2026-12-09",
+      "latest": "3.4.19",
+      "latestReleaseDate": "2026-12-15",
       "lts": false,
-      "releaseDate": "2026-12-09"
+      "releaseDate": "2026-12-15"
     },
     {
       "cycle": "3.3",
@@ -226,10 +226,10 @@
       "releaseDate": "2019-06-14"
     }
   ],
-  "fetched_at": "2026-12-16T07:01:44Z",
+  "fetched_at": "2026-12-16T12:57:33Z",
   "slug": "argo-cd",
   "source": "release-data",
-  "source_commit": "eaffd3b956a8cc08cca0f3a8ff9e8457cd76f61c",
+  "source_commit": "884eac2afd750baec4be9b89222cf608e9375533",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/argo-cd.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

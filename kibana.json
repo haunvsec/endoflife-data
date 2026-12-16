@@ -9,18 +9,18 @@
   },
   "cycles": [
     {
+      "cycle": "9.5",
+      "latest": "9.5.8",
+      "latestReleaseDate": "2026-12-15",
+      "lts": false,
+      "releaseDate": "2026-12-15"
+    },
+    {
       "cycle": "9.6",
       "latest": "9.6.0",
       "latestReleaseDate": "2026-12-07",
       "lts": false,
       "releaseDate": "2026-12-07"
-    },
-    {
-      "cycle": "9.5",
-      "latest": "9.5.7",
-      "latestReleaseDate": "2026-11-23",
-      "lts": false,
-      "releaseDate": "2026-11-23"
     },
     {
       "cycle": "9.4",
@@ -317,10 +317,10 @@
       "releaseDate": "2019-07-30"
     }
   ],
-  "fetched_at": "2026-12-16T07:01:44Z",
+  "fetched_at": "2026-12-16T12:57:33Z",
   "slug": "kibana",
   "source": "release-data",
-  "source_commit": "eaffd3b956a8cc08cca0f3a8ff9e8457cd76f61c",
+  "source_commit": "884eac2afd750baec4be9b89222cf608e9375533",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/kibana.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

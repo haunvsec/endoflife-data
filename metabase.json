@@ -11,14 +11,16 @@
     {
       "cycle": "0.66",
       "eol": "2027-02-01",
+      "latest": "0.66.1.1",
+      "latestReleaseDate": "2026-12-15",
       "lts": false,
       "releaseDate": "2026-12-01"
     },
     {
       "cycle": "0.65",
       "eol": "2027-01-01",
-      "latest": "0.65.10",
-      "latestReleaseDate": "2026-12-14",
+      "latest": "0.65.10.1",
+      "latestReleaseDate": "2026-12-15",
       "lts": false,
       "releaseDate": "2026-10-12"
     },
@@ -111,10 +113,10 @@
       "releaseDate": "2025-03-25"
     }
   ],
-  "fetched_at": "2026-12-16T07:01:44Z",
+  "fetched_at": "2026-12-16T12:57:33Z",
   "slug": "metabase",
   "source": "release-data",
-  "source_commit": "eaffd3b956a8cc08cca0f3a8ff9e8457cd76f61c",
+  "source_commit": "884eac2afd750baec4be9b89222cf608e9375533",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/metabase.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

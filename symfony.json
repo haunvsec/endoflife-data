@@ -10,38 +10,38 @@
   "cycles": [
     {
       "cycle": "8.2",
-      "latest": "8.2.1",
-      "latestReleaseDate": "2026-12-10",
+      "latest": "8.2.2",
+      "latestReleaseDate": "2026-12-16",
       "lts": false,
-      "releaseDate": "2026-12-10"
+      "releaseDate": "2026-12-16"
     },
     {
       "cycle": "8.1",
-      "latest": "8.1.14",
-      "latestReleaseDate": "2026-12-10",
+      "latest": "8.1.15",
+      "latestReleaseDate": "2026-12-16",
       "lts": false,
-      "releaseDate": "2026-12-10"
+      "releaseDate": "2026-12-16"
     },
     {
       "cycle": "7.4",
-      "latest": "7.4.26",
-      "latestReleaseDate": "2026-12-10",
+      "latest": "7.4.27",
+      "latestReleaseDate": "2026-12-16",
       "lts": false,
-      "releaseDate": "2026-12-10"
+      "releaseDate": "2026-12-16"
     },
     {
       "cycle": "6.4",
-      "latest": "6.4.52",
-      "latestReleaseDate": "2026-11-27",
+      "latest": "6.4.53",
+      "latestReleaseDate": "2026-12-16",
       "lts": false,
-      "releaseDate": "2026-11-27"
+      "releaseDate": "2026-12-16"
     },
     {
       "cycle": "5.4",
-      "latest": "5.4.58",
-      "latestReleaseDate": "2026-11-27",
+      "latest": "5.4.59",
+      "latestReleaseDate": "2026-12-16",
       "lts": false,
-      "releaseDate": "2026-11-27"
+      "releaseDate": "2026-12-16"
     },
     {
       "cycle": "8.0",
@@ -268,10 +268,10 @@
       "releaseDate": "2013-10-10"
     }
   ],
-  "fetched_at": "2026-12-16T07:01:44Z",
+  "fetched_at": "2026-12-16T12:57:33Z",
   "slug": "symfony",
   "source": "release-data",
-  "source_commit": "eaffd3b956a8cc08cca0f3a8ff9e8457cd76f61c",
+  "source_commit": "884eac2afd750baec4be9b89222cf608e9375533",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/symfony.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }
