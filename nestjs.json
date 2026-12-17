@@ -10,7 +10,7 @@
   "cycles": [
     {
       "cycle": "12.7",
-      "latest": "12.7.1",
+      "latest": "12.7.2",
       "latestReleaseDate": "2026-12-16",
       "lts": false,
       "releaseDate": "2026-12-16"
@@ -464,10 +464,10 @@
       "releaseDate": "2017-05-14"
     }
   ],
-  "fetched_at": "2026-12-16T16:37:01Z",
+  "fetched_at": "2026-12-17T00:44:21Z",
   "slug": "nestjs",
   "source": "release-data",
-  "source_commit": "884eac2afd750baec4be9b89222cf608e9375533",
+  "source_commit": "63ae43dda3fff2aa9a7c8460103ab21457367d62",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/nestjs.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

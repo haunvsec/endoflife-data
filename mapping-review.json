@@ -144,7 +144,7 @@
     "canonical_vendor": "",
     "cycles_total": 12,
     "display_name": "Citrix Vad",
-    "latest_release_date": "2026-08-18",
+    "latest_release_date": "2026-12-16",
     "mapping_source": "unmapped",
     "record_file": "/Volumes/DATA/security_advisory/endoflife-data/citrix-vad.json",
     "slug": "citrix-vad"
@@ -424,7 +424,7 @@
     "canonical_vendor": "",
     "cycles_total": 7,
     "display_name": "Ionic",
-    "latest_release_date": "2026-12-09",
+    "latest_release_date": "2026-12-16",
     "mapping_source": "unmapped",
     "record_file": "/Volumes/DATA/security_advisory/endoflife-data/ionic.json",
     "slug": "ionic"
@@ -494,7 +494,7 @@
     "canonical_vendor": "",
     "cycles_total": 28,
     "display_name": "Keda",
-    "latest_release_date": "2026-11-16",
+    "latest_release_date": "2026-12-16",
     "mapping_source": "unmapped",
     "record_file": "/Volumes/DATA/security_advisory/endoflife-data/keda.json",
     "slug": "keda"
@@ -854,7 +854,7 @@
     "canonical_vendor": "",
     "cycles_total": 73,
     "display_name": "Quarkus Framework",
-    "latest_release_date": "2026-12-15",
+    "latest_release_date": "2026-12-16",
     "mapping_source": "unmapped",
     "record_file": "/Volumes/DATA/security_advisory/endoflife-data/quarkus-framework.json",
     "slug": "quarkus-framework"
@@ -882,9 +882,9 @@
   {
     "canonical_product": "renovate",
     "canonical_vendor": "",
-    "cycles_total": 3987,
+    "cycles_total": 3988,
     "display_name": "Renovate",
-    "latest_release_date": "2026-12-15",
+    "latest_release_date": "2026-12-16",
     "mapping_source": "unmapped",
     "record_file": "/Volumes/DATA/security_advisory/endoflife-data/renovate.json",
     "slug": "renovate"
@@ -1002,9 +1002,9 @@
   {
     "canonical_product": "strapi",
     "canonical_vendor": "",
-    "cycles_total": 108,
+    "cycles_total": 109,
     "display_name": "Strapi",
-    "latest_release_date": "2026-12-09",
+    "latest_release_date": "2026-12-16",
     "mapping_source": "unmapped",
     "record_file": "/Volumes/DATA/security_advisory/endoflife-data/strapi.json",
     "slug": "strapi"

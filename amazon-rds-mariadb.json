@@ -11,29 +11,29 @@
     {
       "cycle": "12.3",
       "eol": "2029-06-30",
-      "latest": "12.3.3",
-      "latestReleaseDate": "2026-09-04",
+      "latest": "12.3.4",
+      "latestReleaseDate": "2026-12-16",
       "lts": false
     },
     {
       "cycle": "11.8",
       "eol": "2028-06-30",
-      "latest": "11.8.9",
-      "latestReleaseDate": "2026-09-04",
+      "latest": "11.8.10",
+      "latestReleaseDate": "2026-12-16",
       "lts": false
     },
     {
       "cycle": "11.4",
       "eol": "2029-05-31",
-      "latest": "11.4.13",
-      "latestReleaseDate": "2026-09-04",
+      "latest": "11.4.14",
+      "latestReleaseDate": "2026-12-16",
       "lts": false
     },
     {
       "cycle": "10.11",
       "eol": "2028-02-29",
-      "latest": "10.11.19",
-      "latestReleaseDate": "2026-09-04",
+      "latest": "10.11.20",
+      "latestReleaseDate": "2026-12-16",
       "lts": false
     },
     {
@@ -51,10 +51,10 @@
       "lts": false
     }
   ],
-  "fetched_at": "2026-12-16T16:37:01Z",
+  "fetched_at": "2026-12-17T00:44:21Z",
   "slug": "amazon-rds-mariadb",
   "source": "release-data",
-  "source_commit": "884eac2afd750baec4be9b89222cf608e9375533",
+  "source_commit": "63ae43dda3fff2aa9a7c8460103ab21457367d62",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/amazon-rds-mariadb.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }
