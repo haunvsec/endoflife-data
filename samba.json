@@ -279,31 +279,31 @@
       "cycle": "4.25",
       "eoas": "2027-09-30",
       "eol": "2028-03-31",
-      "latest": "4.25.3",
-      "latestReleaseDate": "2026-12-10",
+      "latest": "4.25.4",
+      "latestReleaseDate": "2026-12-16",
       "lts": false
     },
     {
       "cycle": "4.24",
       "eoas": "2027-03-31",
       "eol": "2027-09-30",
-      "latest": "4.24.10",
-      "latestReleaseDate": "2026-12-10",
+      "latest": "4.24.11",
+      "latestReleaseDate": "2026-12-16",
       "lts": false
     },
     {
       "cycle": "4.23",
       "eoas": "2026-09-30",
       "eol": "2027-03-31",
-      "latest": "4.23.14",
-      "latestReleaseDate": "2026-12-10",
+      "latest": "4.23.15",
+      "latestReleaseDate": "2026-12-16",
       "lts": false
     }
   ],
-  "fetched_at": "2026-12-17T12:40:07Z",
+  "fetched_at": "2026-12-17T13:49:31Z",
   "slug": "samba",
   "source": "release-data",
-  "source_commit": "5f604ca205c3df34e366efe2c7f0a794c66120fc",
+  "source_commit": "f54bf14e9bb426dea0868de55fdd5c623d54d9eb",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/samba.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

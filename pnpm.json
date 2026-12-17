@@ -10,10 +10,10 @@
   "cycles": [
     {
       "cycle": "12.30",
-      "latest": "12.30.0",
-      "latestReleaseDate": "2026-12-16",
+      "latest": "12.30.1",
+      "latestReleaseDate": "2026-12-17",
       "lts": false,
-      "releaseDate": "2026-12-16"
+      "releaseDate": "2026-12-17"
     },
     {
       "cycle": "12.29",
@@ -2186,10 +2186,10 @@
       "releaseDate": "2017-06-29"
     }
   ],
-  "fetched_at": "2026-12-17T12:40:07Z",
+  "fetched_at": "2026-12-17T13:49:31Z",
   "slug": "pnpm",
   "source": "release-data",
-  "source_commit": "5f604ca205c3df34e366efe2c7f0a794c66120fc",
+  "source_commit": "f54bf14e9bb426dea0868de55fdd5c623d54d9eb",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/pnpm.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

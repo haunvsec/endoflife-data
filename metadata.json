@@ -1,11 +1,11 @@
 {
   "advisory_dir": "/Volumes/DATA/security_advisory/advisory-data",
   "cache_dir": "/Volumes/DATA/security_advisory/cache/endoflife-release-data",
-  "cycles_total": 19220,
-  "duration_seconds": 29.63,
+  "cycles_total": 19221,
+  "duration_seconds": 29.62,
   "errors": [],
   "errors_count": 0,
-  "last_crawl_time": "2026-12-17T12:40:07Z",
+  "last_crawl_time": "2026-12-17T13:49:31Z",
   "mapping_review_file": "/Volumes/DATA/security_advisory/endoflife-data/mapping-review.json",
   "mapping_sources": {
     "advisory-data": 2,
@@ -21,7 +21,7 @@
   "products_needing_mapping_review": 113,
   "products_needing_mapping_review_percent": 26.22,
   "source": "endoflife-date/release-data",
-  "source_commit": "5f604ca205c3df34e366efe2c7f0a794c66120fc",
+  "source_commit": "f54bf14e9bb426dea0868de55fdd5c623d54d9eb",
   "source_url": "https://github.com/endoflife-date/release-data.git",
   "warnings": [
     {
@@ -43,6 +43,10 @@
     {
       "product": "amazon-glue",
       "warning": "amazon-glue[4]: no lifecycle date fields"
+    },
+    {
+      "product": "amazon-glue",
+      "warning": "amazon-glue[5]: no lifecycle date fields"
     },
     {
       "product": "drush",
@@ -309,5 +313,5 @@
       "warning": "proxmox-mail-gateway[5]: no lifecycle date fields"
     }
   ],
-  "warnings_count": 71
+  "warnings_count": 72
 }

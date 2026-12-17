@@ -11,8 +11,8 @@
     {
       "cycle": "26.10",
       "extendedSupport": "2029-10-31",
-      "latest": "26.10.2",
-      "latestReleaseDate": "2026-12-02",
+      "latest": "26.10.3",
+      "latestReleaseDate": "2026-12-17",
       "lts": false
     },
     {
@@ -114,10 +114,10 @@
       "lts": false
     }
   ],
-  "fetched_at": "2026-12-17T12:40:07Z",
+  "fetched_at": "2026-12-17T13:49:31Z",
   "slug": "centreon",
   "source": "release-data",
-  "source_commit": "5f604ca205c3df34e366efe2c7f0a794c66120fc",
+  "source_commit": "f54bf14e9bb426dea0868de55fdd5c623d54d9eb",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/centreon.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }
