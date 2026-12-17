@@ -10,10 +10,10 @@
   "cycles": [
     {
       "cycle": "16.5",
-      "latest": "16.5.2",
-      "latestReleaseDate": "2026-12-15",
+      "latest": "16.5.3",
+      "latestReleaseDate": "2026-12-17",
       "lts": false,
-      "releaseDate": "2026-12-15"
+      "releaseDate": "2026-12-17"
     },
     {
       "cycle": "15.5",
@@ -408,10 +408,10 @@
       "releaseDate": "2016-10-29"
     }
   ],
-  "fetched_at": "2026-12-17T05:40:21Z",
+  "fetched_at": "2026-12-17T07:19:13Z",
   "slug": "nextjs",
   "source": "release-data",
-  "source_commit": "63ae43dda3fff2aa9a7c8460103ab21457367d62",
+  "source_commit": "5f604ca205c3df34e366efe2c7f0a794c66120fc",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/nextjs.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

@@ -121,10 +121,10 @@
       "releaseDate": "2017-03-15"
     }
   ],
-  "fetched_at": "2026-12-17T05:40:21Z",
+  "fetched_at": "2026-12-17T07:19:13Z",
   "slug": "kotlin",
   "source": "release-data",
-  "source_commit": "63ae43dda3fff2aa9a7c8460103ab21457367d62",
+  "source_commit": "5f604ca205c3df34e366efe2c7f0a794c66120fc",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/kotlin.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

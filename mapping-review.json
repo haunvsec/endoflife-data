@@ -124,7 +124,7 @@
     "canonical_vendor": "",
     "cycles_total": 13,
     "display_name": "Ceph",
-    "latest_release_date": "2026-10-26",
+    "latest_release_date": "2026-12-14",
     "mapping_source": "unmapped",
     "record_file": "/Volumes/DATA/security_advisory/endoflife-data/ceph.json",
     "slug": "ceph"

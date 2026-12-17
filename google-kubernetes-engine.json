@@ -10,45 +10,45 @@
   "cycles": [
     {
       "cycle": "1.37",
-      "latest": "1.37.3-gke.1303000",
-      "latestReleaseDate": "2026-12-10",
+      "latest": "1.37.4-gke.1117000",
+      "latestReleaseDate": "2026-12-16",
       "lts": false,
-      "releaseDate": "2026-12-10"
+      "releaseDate": "2026-12-16"
     },
     {
       "cycle": "1.36",
-      "latest": "1.36.6-gke.1558000",
-      "latestReleaseDate": "2026-12-10",
+      "latest": "1.36.8-gke.1088000",
+      "latestReleaseDate": "2026-12-16",
       "lts": false,
-      "releaseDate": "2026-12-10"
+      "releaseDate": "2026-12-16"
     },
     {
       "cycle": "1.35",
-      "latest": "1.35.11-gke.1143000",
-      "latestReleaseDate": "2026-12-10",
+      "latest": "1.35.12-gke.1052000",
+      "latestReleaseDate": "2026-12-16",
       "lts": false,
-      "releaseDate": "2026-12-10"
+      "releaseDate": "2026-12-16"
     },
     {
       "cycle": "1.34",
-      "latest": "1.34.13-gke.1334000",
-      "latestReleaseDate": "2026-12-10",
+      "latest": "1.34.13-gke.1419000",
+      "latestReleaseDate": "2026-12-16",
       "lts": false,
-      "releaseDate": "2026-12-10"
+      "releaseDate": "2026-12-16"
     },
     {
       "cycle": "1.33",
-      "latest": "1.33.13-gke.2735000",
-      "latestReleaseDate": "2026-12-10",
+      "latest": "1.33.13-gke.2792000",
+      "latestReleaseDate": "2026-12-16",
       "lts": false,
-      "releaseDate": "2026-12-10"
+      "releaseDate": "2026-12-16"
     },
     {
       "cycle": "1.32",
-      "latest": "1.32.13-gke.3447000",
-      "latestReleaseDate": "2026-12-10",
+      "latest": "1.32.13-gke.3519000",
+      "latestReleaseDate": "2026-12-16",
       "lts": false,
-      "releaseDate": "2026-12-10"
+      "releaseDate": "2026-12-16"
     },
     {
       "cycle": "1.31",
@@ -163,10 +163,10 @@
       "releaseDate": "2021-04-06"
     }
   ],
-  "fetched_at": "2026-12-17T05:40:21Z",
+  "fetched_at": "2026-12-17T07:19:13Z",
   "slug": "google-kubernetes-engine",
   "source": "release-data",
-  "source_commit": "63ae43dda3fff2aa9a7c8460103ab21457367d62",
+  "source_commit": "5f604ca205c3df34e366efe2c7f0a794c66120fc",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/google-kubernetes-engine.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

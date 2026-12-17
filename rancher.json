@@ -12,8 +12,8 @@
       "cycle": "2.15",
       "eoas": "2027-02-27",
       "eol": "2028-02-27",
-      "latest": "2.15.4",
-      "latestReleaseDate": "2026-11-25",
+      "latest": "2.15.5",
+      "latestReleaseDate": "2026-12-16",
       "lts": false,
       "releaseDate": "2026-08-27"
     },
@@ -21,8 +21,8 @@
       "cycle": "2.14",
       "eoas": "2026-10-30",
       "eol": "2027-10-10",
-      "latest": "2.14.8",
-      "latestReleaseDate": "2026-11-25",
+      "latest": "2.14.9",
+      "latestReleaseDate": "2026-12-16",
       "lts": false,
       "releaseDate": "2026-04-30"
     },
@@ -30,8 +30,8 @@
       "cycle": "2.13",
       "eoas": "2026-06-17",
       "eol": "2027-06-17",
-      "latest": "2.13.12",
-      "latestReleaseDate": "2026-11-25",
+      "latest": "2.13.13",
+      "latestReleaseDate": "2026-12-16",
       "lts": false,
       "releaseDate": "2025-12-17"
     },
@@ -39,8 +39,8 @@
       "cycle": "2.12",
       "eoas": "2026-02-28",
       "eol": "2027-02-28",
-      "latest": "2.12.16",
-      "latestReleaseDate": "2026-11-25",
+      "latest": "2.12.17",
+      "latestReleaseDate": "2026-12-16",
       "lts": false,
       "releaseDate": "2025-08-29"
     },
@@ -72,10 +72,10 @@
       "releaseDate": "2024-08-26"
     }
   ],
-  "fetched_at": "2026-12-17T05:40:21Z",
+  "fetched_at": "2026-12-17T07:19:13Z",
   "slug": "rancher",
   "source": "release-data",
-  "source_commit": "63ae43dda3fff2aa9a7c8460103ab21457367d62",
+  "source_commit": "5f604ca205c3df34e366efe2c7f0a794c66120fc",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/rancher.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }
