@@ -10,10 +10,10 @@
   "cycles": [
     {
       "cycle": "3.5",
-      "latest": "3.5.47",
-      "latestReleaseDate": "2026-12-03",
+      "latest": "3.5.48",
+      "latestReleaseDate": "2026-12-18",
       "lts": false,
-      "releaseDate": "2026-12-03"
+      "releaseDate": "2026-12-18"
     },
     {
       "cycle": "3.4",
@@ -114,10 +114,10 @@
       "releaseDate": "2016-09-27"
     }
   ],
-  "fetched_at": "2026-12-18T07:43:54Z",
+  "fetched_at": "2026-12-18T13:18:30Z",
   "slug": "vue",
   "source": "release-data",
-  "source_commit": "b2b0511c7bd02fc4fd30c821fd5aec7061f82ad0",
+  "source_commit": "c065704bb084197315c3e306df4e064511da36ed",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/vue.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }
