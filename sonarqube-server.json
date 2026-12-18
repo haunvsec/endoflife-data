@@ -9,6 +9,13 @@
   },
   "cycles": [
     {
+      "cycle": "2026.1",
+      "latest": "2026.1.10",
+      "latestReleaseDate": "2026-12-17",
+      "lts": false,
+      "releaseDate": "2026-12-17"
+    },
+    {
       "cycle": "2026.6",
       "latest": "2026.6",
       "latestReleaseDate": "2026-12-15",
@@ -21,13 +28,6 @@
       "latestReleaseDate": "2026-12-15",
       "lts": false,
       "releaseDate": "2026-12-15"
-    },
-    {
-      "cycle": "2026.1",
-      "latest": "2026.1.9",
-      "latestReleaseDate": "2026-11-25",
-      "lts": false,
-      "releaseDate": "2026-11-25"
     },
     {
       "cycle": "2025.4",
@@ -44,10 +44,10 @@
       "releaseDate": "2026-08-07"
     }
   ],
-  "fetched_at": "2026-12-17T16:15:21Z",
+  "fetched_at": "2026-12-18T00:30:51Z",
   "slug": "sonarqube-server",
   "source": "release-data",
-  "source_commit": "f54bf14e9bb426dea0868de55fdd5c623d54d9eb",
+  "source_commit": "e8049fc284115bc5c7f84176200fe6bf8ef64329",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/sonarqube-server.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

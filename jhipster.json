@@ -814,10 +814,10 @@
       "releaseDate": "2014-09-01"
     }
   ],
-  "fetched_at": "2026-12-17T16:15:21Z",
+  "fetched_at": "2026-12-18T00:30:51Z",
   "slug": "jhipster",
   "source": "release-data",
-  "source_commit": "f54bf14e9bb426dea0868de55fdd5c623d54d9eb",
+  "source_commit": "e8049fc284115bc5c7f84176200fe6bf8ef64329",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/jhipster.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

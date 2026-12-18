@@ -12,16 +12,16 @@
       "cycle": "2026.0",
       "eol": "2027-12-31",
       "extendedSupport": "2028-12-31",
-      "latest": "2026.0.0",
-      "latestReleaseDate": "2026-11-19",
+      "latest": "2026.0.1",
+      "latestReleaseDate": "2026-12-17",
       "lts": false
     },
     {
       "cycle": "2025.1",
       "eol": "2027-07-31",
       "extendedSupport": "2028-07-31",
-      "latest": "2025.1.5",
-      "latestReleaseDate": "2026-11-19",
+      "latest": "2025.1.6",
+      "latestReleaseDate": "2026-12-17",
       "lts": false
     },
     {
@@ -57,10 +57,10 @@
       "lts": false
     }
   ],
-  "fetched_at": "2026-12-17T16:15:21Z",
+  "fetched_at": "2026-12-18T00:30:51Z",
   "slug": "spring-cloud",
   "source": "release-data",
-  "source_commit": "f54bf14e9bb426dea0868de55fdd5c623d54d9eb",
+  "source_commit": "e8049fc284115bc5c7f84176200fe6bf8ef64329",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/spring-cloud.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

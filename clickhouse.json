@@ -9,6 +9,13 @@
   },
   "cycles": [
     {
+      "cycle": "26.11",
+      "latest": "26.11.23.9",
+      "latestReleaseDate": "2026-12-17",
+      "lts": false,
+      "releaseDate": "2026-12-17"
+    },
+    {
       "cycle": "26.10",
       "latest": "26.10.34.15",
       "latestReleaseDate": "2026-12-17",
@@ -16,32 +23,25 @@
       "releaseDate": "2026-12-17"
     },
     {
-      "cycle": "26.11",
-      "latest": "26.11.22.26",
-      "latestReleaseDate": "2026-12-16",
-      "lts": false,
-      "releaseDate": "2026-12-16"
-    },
-    {
       "cycle": "26.9",
-      "latest": "26.9.58.18",
-      "latestReleaseDate": "2026-12-16",
+      "latest": "26.9.59.12",
+      "latestReleaseDate": "2026-12-17",
       "lts": false,
-      "releaseDate": "2026-12-16"
+      "releaseDate": "2026-12-17"
     },
     {
       "cycle": "26.8",
-      "latest": "26.8.67.13",
-      "latestReleaseDate": "2026-12-16",
+      "latest": "26.8.68.13",
+      "latestReleaseDate": "2026-12-17",
       "lts": false,
-      "releaseDate": "2026-12-16"
+      "releaseDate": "2026-12-17"
     },
     {
       "cycle": "26.3",
-      "latest": "26.3.77.6",
-      "latestReleaseDate": "2026-12-01",
+      "latest": "26.3.78.119",
+      "latestReleaseDate": "2026-12-17",
       "lts": false,
-      "releaseDate": "2026-12-01"
+      "releaseDate": "2026-12-17"
     },
     {
       "cycle": "26.7",
@@ -562,10 +562,10 @@
       "releaseDate": "2020-10-09"
     }
   ],
-  "fetched_at": "2026-12-17T16:15:21Z",
+  "fetched_at": "2026-12-18T00:30:51Z",
   "slug": "clickhouse",
   "source": "release-data",
-  "source_commit": "f54bf14e9bb426dea0868de55fdd5c623d54d9eb",
+  "source_commit": "e8049fc284115bc5c7f84176200fe6bf8ef64329",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/clickhouse.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

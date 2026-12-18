@@ -11,23 +11,23 @@
     {
       "cycle": "1.32",
       "eol": "2027-06-30",
-      "latest": "1.32.1",
-      "latestReleaseDate": "2026-12-02",
+      "latest": "1.32.2",
+      "latestReleaseDate": "2026-12-17",
       "lts": false,
       "supportedKubernetesVersions": "1.33 - 1.37"
     },
     {
       "cycle": "1.31",
       "eol": "2027-03-31",
-      "latest": "1.31.5",
-      "latestReleaseDate": "2026-12-02",
+      "latest": "1.31.6",
+      "latestReleaseDate": "2026-12-17",
       "lts": false,
       "supportedKubernetesVersions": "1.32 - 1.37"
     },
     {
       "cycle": "1.30",
-      "latest": "1.30.9",
-      "latestReleaseDate": "2026-12-02",
+      "latest": "1.30.10",
+      "latestReleaseDate": "2026-12-17",
       "lts": false,
       "supportedKubernetesVersions": "1.32 - 1.36"
     },
@@ -168,10 +168,10 @@
       "supportedKubernetesVersions": "1.20 - 1.23"
     }
   ],
-  "fetched_at": "2026-12-17T16:15:21Z",
+  "fetched_at": "2026-12-18T00:30:51Z",
   "slug": "istio",
   "source": "release-data",
-  "source_commit": "f54bf14e9bb426dea0868de55fdd5c623d54d9eb",
+  "source_commit": "e8049fc284115bc5c7f84176200fe6bf8ef64329",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/istio.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

@@ -12,8 +12,8 @@
       "cycle": "7.1",
       "eol": "2027-12-31",
       "extendedSupport": "2028-12-31",
-      "latest": "7.1.0",
-      "latestReleaseDate": "2026-11-19",
+      "latest": "7.1.1",
+      "latestReleaseDate": "2026-12-17",
       "lts": false,
       "releaseDate": "2026-11-30"
     },
@@ -21,8 +21,8 @@
       "cycle": "7.0",
       "eol": "2027-07-31",
       "extendedSupport": "2028-07-31",
-      "latest": "7.0.11",
-      "latestReleaseDate": "2026-11-19",
+      "latest": "7.0.12",
+      "latestReleaseDate": "2026-12-17",
       "lts": false,
       "releaseDate": "2025-11-30"
     },
@@ -81,10 +81,10 @@
       "releaseDate": "2018-09-30"
     }
   ],
-  "fetched_at": "2026-12-17T16:15:21Z",
+  "fetched_at": "2026-12-18T00:30:51Z",
   "slug": "spring-framework",
   "source": "release-data",
-  "source_commit": "f54bf14e9bb426dea0868de55fdd5c623d54d9eb",
+  "source_commit": "e8049fc284115bc5c7f84176200fe6bf8ef64329",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/spring-framework.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

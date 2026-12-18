@@ -10,38 +10,38 @@
   "cycles": [
     {
       "cycle": "5.0",
-      "latest": "5.0.2",
-      "latestReleaseDate": "2026-12-14",
+      "latest": "5.0.3",
+      "latestReleaseDate": "2026-12-17",
       "lts": false,
-      "releaseDate": "2026-12-14"
+      "releaseDate": "2026-12-17"
     },
     {
       "cycle": "4.7",
-      "latest": "4.7.9",
-      "latestReleaseDate": "2026-12-14",
+      "latest": "4.7.10",
+      "latestReleaseDate": "2026-12-17",
       "lts": false,
-      "releaseDate": "2026-12-14"
+      "releaseDate": "2026-12-17"
     },
     {
       "cycle": "4.6",
-      "latest": "4.6.15",
-      "latestReleaseDate": "2026-12-14",
+      "latest": "4.6.16",
+      "latestReleaseDate": "2026-12-17",
       "lts": false,
-      "releaseDate": "2026-12-14"
+      "releaseDate": "2026-12-17"
     },
     {
       "cycle": "4.5",
-      "latest": "4.5.25",
-      "latestReleaseDate": "2026-12-14",
+      "latest": "4.5.26",
+      "latestReleaseDate": "2026-12-17",
       "lts": false,
-      "releaseDate": "2026-12-14"
+      "releaseDate": "2026-12-17"
     },
     {
       "cycle": "4.4",
-      "latest": "4.4.32",
-      "latestReleaseDate": "2026-12-14",
+      "latest": "4.4.33",
+      "latestReleaseDate": "2026-12-17",
       "lts": false,
-      "releaseDate": "2026-12-14"
+      "releaseDate": "2026-12-17"
     },
     {
       "cycle": "4.3",
@@ -233,10 +233,10 @@
       "releaseDate": "2017-02-05"
     }
   ],
-  "fetched_at": "2026-12-17T16:15:21Z",
+  "fetched_at": "2026-12-18T00:30:51Z",
   "slug": "mastodon",
   "source": "release-data",
-  "source_commit": "f54bf14e9bb426dea0868de55fdd5c623d54d9eb",
+  "source_commit": "e8049fc284115bc5c7f84176200fe6bf8ef64329",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/mastodon.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

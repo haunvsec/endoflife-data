@@ -9,25 +9,25 @@
   },
   "cycles": [
     {
+      "cycle": "3.12",
+      "latest": "3.12.4",
+      "latestReleaseDate": "2026-12-17",
+      "lts": false,
+      "releaseDate": "2026-12-17"
+    },
+    {
+      "cycle": "3.11",
+      "latest": "3.11.11",
+      "latestReleaseDate": "2026-12-17",
+      "lts": false,
+      "releaseDate": "2026-12-17"
+    },
+    {
       "cycle": "2.10",
       "latest": "2.10.3",
       "latestReleaseDate": "2026-12-07",
       "lts": false,
       "releaseDate": "2026-12-07"
-    },
-    {
-      "cycle": "3.12",
-      "latest": "3.12.3",
-      "latestReleaseDate": "2026-11-20",
-      "lts": false,
-      "releaseDate": "2026-11-20"
-    },
-    {
-      "cycle": "3.11",
-      "latest": "3.11.10",
-      "latestReleaseDate": "2026-11-20",
-      "lts": false,
-      "releaseDate": "2026-11-20"
     },
     {
       "cycle": "1.12",
@@ -275,10 +275,10 @@
       "releaseDate": "2016-10-05"
     }
   ],
-  "fetched_at": "2026-12-17T16:15:21Z",
+  "fetched_at": "2026-12-18T00:30:51Z",
   "slug": "influxdb",
   "source": "release-data",
-  "source_commit": "f54bf14e9bb426dea0868de55fdd5c623d54d9eb",
+  "source_commit": "e8049fc284115bc5c7f84176200fe6bf8ef64329",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/influxdb.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

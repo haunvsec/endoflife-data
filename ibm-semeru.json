@@ -11,50 +11,50 @@
     {
       "cycle": "27",
       "eol": "2027-03-31",
-      "latest": "27.0.1.0",
-      "latestReleaseDate": "2026-10-29",
+      "latest": "27.0.1.10",
+      "latestReleaseDate": "2026-12-17",
       "lts": false
     },
     {
       "cycle": "25",
       "eol": "2033-09-30",
-      "latest": "25.0.5.0",
-      "latestReleaseDate": "2026-10-28",
+      "latest": "25.0.5.10",
+      "latestReleaseDate": "2026-12-17",
       "lts": false
     },
     {
       "cycle": "21",
       "eol": "2031-09-30",
-      "latest": "21.0.13.0",
-      "latestReleaseDate": "2026-10-28",
+      "latest": "21.0.13.10",
+      "latestReleaseDate": "2026-12-17",
       "lts": false
     },
     {
       "cycle": "17",
       "eol": "2029-01-31",
-      "latest": "17.0.21.0",
-      "latestReleaseDate": "2026-10-28",
+      "latest": "17.0.21.10",
+      "latestReleaseDate": "2026-12-17",
       "lts": false
     },
     {
       "cycle": "11",
       "eol": "2027-10-31",
-      "latest": "11.0.33.0",
-      "latestReleaseDate": "2026-11-04",
+      "latest": "11.0.33.10",
+      "latestReleaseDate": "2026-12-17",
       "lts": false
     },
     {
       "cycle": "8",
       "eol": "2032-12-31",
-      "latest": "8.0.512.0",
-      "latestReleaseDate": "2026-11-04",
+      "latest": "8.0.514.0",
+      "latestReleaseDate": "2026-12-17",
       "lts": false
     }
   ],
-  "fetched_at": "2026-12-17T16:15:21Z",
+  "fetched_at": "2026-12-18T00:30:51Z",
   "slug": "ibm-semeru",
   "source": "release-data",
-  "source_commit": "f54bf14e9bb426dea0868de55fdd5c623d54d9eb",
+  "source_commit": "e8049fc284115bc5c7f84176200fe6bf8ef64329",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/ibm-semeru.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

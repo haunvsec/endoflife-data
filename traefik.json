@@ -10,16 +10,16 @@
   "cycles": [
     {
       "cycle": "3.8",
-      "latest": "3.8.2",
-      "latestReleaseDate": "2026-12-10",
+      "latest": "3.8.3",
+      "latestReleaseDate": "2026-12-17",
       "lts": false,
       "releaseDate": "2026-11-23"
     },
     {
       "cycle": "3.7",
       "eoas": "2026-11-23",
-      "latest": "3.7.22",
-      "latestReleaseDate": "2026-12-10",
+      "latest": "3.7.23",
+      "latestReleaseDate": "2026-12-17",
       "lts": false,
       "releaseDate": "2026-05-05"
     },
@@ -84,16 +84,16 @@
       "cycle": "2.11",
       "eoas": "2025-04-29",
       "eol": "2026-09-07",
-      "latest": "2.11.66",
-      "latestReleaseDate": "2026-12-10",
+      "latest": "2.11.67",
+      "latestReleaseDate": "2026-12-17",
       "lts": false,
       "releaseDate": "2024-02-12"
     }
   ],
-  "fetched_at": "2026-12-17T16:15:21Z",
+  "fetched_at": "2026-12-18T00:30:51Z",
   "slug": "traefik",
   "source": "release-data",
-  "source_commit": "f54bf14e9bb426dea0868de55fdd5c623d54d9eb",
+  "source_commit": "e8049fc284115bc5c7f84176200fe6bf8ef64329",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/traefik.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }
