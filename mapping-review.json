@@ -112,9 +112,9 @@
   {
     "canonical_product": "bun",
     "canonical_vendor": "",
-    "cycles_total": 14,
+    "cycles_total": 15,
     "display_name": "Bun",
-    "latest_release_date": "2026-11-19",
+    "latest_release_date": "2026-12-18",
     "mapping_source": "unmapped",
     "record_file": "/Volumes/DATA/security_advisory/endoflife-data/bun.json",
     "slug": "bun"
@@ -144,7 +144,7 @@
     "canonical_vendor": "",
     "cycles_total": 12,
     "display_name": "Citrix Vad",
-    "latest_release_date": "2026-08-18",
+    "latest_release_date": "2026-12-16",
     "mapping_source": "unmapped",
     "record_file": "/Volumes/DATA/security_advisory/endoflife-data/citrix-vad.json",
     "slug": "citrix-vad"
@@ -514,7 +514,7 @@
     "canonical_vendor": "",
     "cycles_total": 145,
     "display_name": "Kiali",
-    "latest_release_date": "2026-12-14",
+    "latest_release_date": "2026-12-18",
     "mapping_source": "unmapped",
     "record_file": "/Volumes/DATA/security_advisory/endoflife-data/kiali.json",
     "slug": "kiali"
@@ -604,7 +604,7 @@
     "canonical_vendor": "",
     "cycles_total": 13,
     "display_name": "Metabase",
-    "latest_release_date": "2026-12-17",
+    "latest_release_date": "2026-12-18",
     "mapping_source": "unmapped",
     "record_file": "/Volumes/DATA/security_advisory/endoflife-data/metabase.json",
     "slug": "metabase"
@@ -682,9 +682,9 @@
   {
     "canonical_product": "nura",
     "canonical_vendor": "",
-    "cycles_total": 13,
+    "cycles_total": 14,
     "display_name": "Nura",
-    "latest_release_date": "2026-06-21",
+    "latest_release_date": "2026-12-18",
     "mapping_source": "unmapped",
     "record_file": "/Volumes/DATA/security_advisory/endoflife-data/nura.json",
     "slug": "nura"
@@ -712,7 +712,7 @@
   {
     "canonical_product": "openai_api_models",
     "canonical_vendor": "",
-    "cycles_total": 99,
+    "cycles_total": 100,
     "display_name": "Openai Api Models",
     "latest_release_date": "",
     "mapping_source": "unmapped",
@@ -884,7 +884,7 @@
     "canonical_vendor": "",
     "cycles_total": 3992,
     "display_name": "Renovate",
-    "latest_release_date": "2026-12-18",
+    "latest_release_date": "2026-12-19",
     "mapping_source": "unmapped",
     "record_file": "/Volumes/DATA/security_advisory/endoflife-data/renovate.json",
     "slug": "renovate"
@@ -914,7 +914,7 @@
     "canonical_vendor": "",
     "cycles_total": 6,
     "display_name": "Rtpengine",
-    "latest_release_date": "2026-12-15",
+    "latest_release_date": "2026-12-18",
     "mapping_source": "unmapped",
     "record_file": "/Volumes/DATA/security_advisory/endoflife-data/rtpengine.json",
     "slug": "rtpengine"
@@ -1102,9 +1102,9 @@
   {
     "canonical_product": "xcp_ng",
     "canonical_vendor": "",
-    "cycles_total": 7,
+    "cycles_total": 8,
     "display_name": "Xcp Ng",
-    "latest_release_date": "2024-08-23",
+    "latest_release_date": "2026-12-18",
     "mapping_source": "unmapped",
     "record_file": "/Volumes/DATA/security_advisory/endoflife-data/xcp-ng.json",
     "slug": "xcp-ng"

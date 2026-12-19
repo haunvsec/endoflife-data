@@ -9,6 +9,13 @@
   },
   "cycles": [
     {
+      "cycle": "1.5",
+      "latest": "1.5.0",
+      "latestReleaseDate": "2026-12-18",
+      "lts": false,
+      "releaseDate": "2026-12-18"
+    },
+    {
       "cycle": "1.4",
       "latest": "1.4.5",
       "latestReleaseDate": "2026-11-19",
@@ -107,10 +114,10 @@
       "releaseDate": "2022-05-16"
     }
   ],
-  "fetched_at": "2026-12-18T15:48:29Z",
+  "fetched_at": "2026-12-19T05:59:57Z",
   "slug": "bun",
   "source": "release-data",
-  "source_commit": "c065704bb084197315c3e306df4e064511da36ed",
+  "source_commit": "c657596f3865a2dd0f523e6ac196bb7113e3de7e",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/bun.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

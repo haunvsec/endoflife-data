@@ -10,17 +10,17 @@
   "cycles": [
     {
       "cycle": "4.1",
-      "latest": "4.1.7",
-      "latestReleaseDate": "2026-11-25",
+      "latest": "4.1.8",
+      "latestReleaseDate": "2026-12-18",
       "lts": false,
-      "releaseDate": "2026-11-25"
+      "releaseDate": "2026-12-18"
     },
     {
       "cycle": "4.0",
-      "latest": "4.0.16",
-      "latestReleaseDate": "2026-11-25",
+      "latest": "4.0.17",
+      "latestReleaseDate": "2026-12-18",
       "lts": false,
-      "releaseDate": "2026-11-25"
+      "releaseDate": "2026-12-18"
     },
     {
       "cycle": "3.7",
@@ -170,10 +170,10 @@
       "releaseDate": "2018-02-06"
     }
   ],
-  "fetched_at": "2026-12-18T15:48:29Z",
+  "fetched_at": "2026-12-19T05:59:57Z",
   "slug": "argo-workflows",
   "source": "release-data",
-  "source_commit": "c065704bb084197315c3e306df4e064511da36ed",
+  "source_commit": "c657596f3865a2dd0f523e6ac196bb7113e3de7e",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/argo-workflows.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }
