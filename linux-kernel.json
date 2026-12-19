@@ -10,38 +10,38 @@
   "cycles": [
     {
       "cycle": "7.3",
-      "latest": "7.3.9",
-      "latestReleaseDate": "2026-12-14",
+      "latest": "7.3.10",
+      "latestReleaseDate": "2026-12-19",
       "lts": false,
-      "releaseDate": "2026-12-14"
+      "releaseDate": "2026-12-19"
     },
     {
       "cycle": "6.18",
-      "latest": "6.18.68",
-      "latestReleaseDate": "2026-12-14",
+      "latest": "6.18.69",
+      "latestReleaseDate": "2026-12-19",
       "lts": false,
-      "releaseDate": "2026-12-14"
+      "releaseDate": "2026-12-19"
     },
     {
       "cycle": "6.12",
-      "latest": "6.12.122",
-      "latestReleaseDate": "2026-12-14",
+      "latest": "6.12.123",
+      "latestReleaseDate": "2026-12-19",
       "lts": false,
-      "releaseDate": "2026-12-14"
+      "releaseDate": "2026-12-19"
     },
     {
       "cycle": "6.6",
-      "latest": "6.6.165",
-      "latestReleaseDate": "2026-12-14",
+      "latest": "6.6.166",
+      "latestReleaseDate": "2026-12-19",
       "lts": false,
-      "releaseDate": "2026-12-14"
+      "releaseDate": "2026-12-19"
     },
     {
       "cycle": "6.1",
-      "latest": "6.1.195",
-      "latestReleaseDate": "2026-12-14",
+      "latest": "6.1.196",
+      "latestReleaseDate": "2026-12-19",
       "lts": false,
-      "releaseDate": "2026-12-14"
+      "releaseDate": "2026-12-19"
     },
     {
       "cycle": "5.15",
@@ -611,10 +611,10 @@
       "releaseDate": "2011-08-03"
     }
   ],
-  "fetched_at": "2026-12-19T11:57:49Z",
+  "fetched_at": "2026-12-19T13:16:44Z",
   "slug": "linux-kernel",
   "source": "release-data",
-  "source_commit": "c657596f3865a2dd0f523e6ac196bb7113e3de7e",
+  "source_commit": "dd201e99807a24f947815639f1264d581072544f",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/linux-kernel.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

@@ -62,9 +62,9 @@
   {
     "canonical_product": "api_platform",
     "canonical_vendor": "",
-    "cycles_total": 21,
+    "cycles_total": 22,
     "display_name": "Api Platform",
-    "latest_release_date": "2026-12-18",
+    "latest_release_date": "2026-12-19",
     "mapping_source": "unmapped",
     "record_file": "/Volumes/DATA/security_advisory/endoflife-data/api-platform.json",
     "slug": "api-platform"

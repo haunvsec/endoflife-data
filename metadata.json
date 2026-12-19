@@ -1,11 +1,11 @@
 {
   "advisory_dir": "/Volumes/DATA/security_advisory/advisory-data",
   "cache_dir": "/Volumes/DATA/security_advisory/cache/endoflife-release-data",
-  "cycles_total": 19230,
-  "duration_seconds": 30.03,
+  "cycles_total": 19232,
+  "duration_seconds": 29.8,
   "errors": [],
   "errors_count": 0,
-  "last_crawl_time": "2026-12-19T11:57:49Z",
+  "last_crawl_time": "2026-12-19T13:16:44Z",
   "mapping_review_file": "/Volumes/DATA/security_advisory/endoflife-data/mapping-review.json",
   "mapping_sources": {
     "advisory-data": 2,
@@ -21,7 +21,7 @@
   "products_needing_mapping_review": 113,
   "products_needing_mapping_review_percent": 26.22,
   "source": "endoflife-date/release-data",
-  "source_commit": "c657596f3865a2dd0f523e6ac196bb7113e3de7e",
+  "source_commit": "dd201e99807a24f947815639f1264d581072544f",
   "source_url": "https://github.com/endoflife-date/release-data.git",
   "warnings": [
     {
