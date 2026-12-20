@@ -9,14 +9,14 @@
   },
   "cycles": [
     {
-      "androidVersions": "11 > 12 > 13",
+      "androidVersions": "11 → 12 → 13",
       "cycle": "pro-i",
       "eol": "2023-11-01",
       "lts": false,
       "releaseLabel": "Xperia PRO-I"
     },
     {
-      "androidVersions": "10 > 11 > 12",
+      "androidVersions": "10 → 11 → 12",
       "cycle": "pro",
       "eol": "2023-02-01",
       "lts": false,
@@ -37,150 +37,150 @@
       "releaseLabel": "Xperia L3"
     },
     {
-      "androidVersions": "15 > 16",
+      "androidVersions": "15 → 16",
       "cycle": "10-vii",
       "eol": "2031-08-01",
       "lts": false,
       "releaseLabel": "Xperia 10 VII"
     },
     {
-      "androidVersions": "14 > 15 > 16",
+      "androidVersions": "14 → 15 → 16",
       "cycle": "10-vi",
       "eol": "2028-05-01",
       "lts": false,
       "releaseLabel": "Xperia 10 VI"
     },
     {
-      "androidVersions": "13 > 14 > 15",
+      "androidVersions": "13 → 14 → 15",
       "cycle": "10-v",
       "eol": "2026-06-01",
       "lts": false,
       "releaseLabel": "Xperia 10 V"
     },
     {
-      "androidVersions": "9 > 10",
+      "androidVersions": "9 → 10",
       "cycle": "10-plus",
       "eol": "2021-10-01",
       "lts": false,
       "releaseLabel": "Xperia 10 Plus"
     },
     {
-      "androidVersions": "12 > 13 > 14",
+      "androidVersions": "12 → 13 → 14",
       "cycle": "10-iv",
       "eol": "2025-05-01",
       "lts": false,
       "releaseLabel": "Xperia 10 IV"
     },
     {
-      "androidVersions": "11 > 12 > 13",
+      "androidVersions": "11 → 12 → 13",
       "cycle": "10-iii",
       "eol": "2023-07-01",
       "lts": false,
       "releaseLabel": "Xperia 10 III"
     },
     {
-      "androidVersions": "10 > 11 > 12",
+      "androidVersions": "10 → 11 → 12",
       "cycle": "10-ii",
       "eol": "2022-03-01",
       "lts": false,
       "releaseLabel": "Xperia 10 II"
     },
     {
-      "androidVersions": "9 > 10",
+      "androidVersions": "9 → 10",
       "cycle": "10",
       "eol": "2021-10-01",
       "lts": false,
       "releaseLabel": "Xperia 10"
     },
     {
-      "androidVersions": "13 > 14 > 15",
+      "androidVersions": "13 → 14 → 15",
       "cycle": "5-v",
       "eol": "2026-08-01",
       "lts": false,
       "releaseLabel": "Xperia 5 V"
     },
     {
-      "androidVersions": "12 > 13 > 14",
+      "androidVersions": "12 → 13 → 14",
       "cycle": "5-iv",
       "eol": "2025-09-01",
       "lts": false,
       "releaseLabel": "Xperia 5 IV"
     },
     {
-      "androidVersions": "11 > 12 > 13",
+      "androidVersions": "11 → 12 → 13",
       "cycle": "5-iii",
       "eol": "2023-07-01",
       "lts": false,
       "releaseLabel": "Xperia 5 III"
     },
     {
-      "androidVersions": "10 > 11 > 12",
+      "androidVersions": "10 → 11 → 12",
       "cycle": "5-ii",
       "eol": "2022-10-01",
       "lts": false,
       "releaseLabel": "Xperia 5 II"
     },
     {
-      "androidVersions": "9 > 10 > 11",
+      "androidVersions": "9 → 10 → 11",
       "cycle": "5",
       "eol": "2021-10-01",
       "lts": false,
       "releaseLabel": "Xperia 5"
     },
     {
-      "androidVersions": "15 > 16",
+      "androidVersions": "15 → 16",
       "cycle": "1-vii",
       "eol": "2031-04-01",
       "lts": false,
       "releaseLabel": "Xperia 1 VII"
     },
     {
-      "androidVersions": "14 > 15 > 16",
+      "androidVersions": "14 → 15 → 16",
       "cycle": "1-vi",
       "eol": "2028-04-01",
       "lts": false,
       "releaseLabel": "Xperia 1 VI"
     },
     {
-      "androidVersions": "13 > 14 > 15",
+      "androidVersions": "13 → 14 → 15",
       "cycle": "1-v",
       "eol": "2026-05-01",
       "lts": false,
       "releaseLabel": "Xperia 1 V"
     },
     {
-      "androidVersions": "12 > 13 > 14",
+      "androidVersions": "12 → 13 → 14",
       "cycle": "1-iv",
       "eol": "2025-05-01",
       "lts": false,
       "releaseLabel": "Xperia 1 IV"
     },
     {
-      "androidVersions": "11 > 12 > 13",
+      "androidVersions": "11 → 12 → 13",
       "cycle": "1-iii",
       "eol": "2023-07-01",
       "lts": false,
       "releaseLabel": "Xperia 1 III"
     },
     {
-      "androidVersions": "10 > 11 > 12",
+      "androidVersions": "10 → 11 → 12",
       "cycle": "1-ii",
       "eol": "2022-06-01",
       "lts": false,
       "releaseLabel": "Xperia 1 II"
     },
     {
-      "androidVersions": "9 > 10 > 11",
+      "androidVersions": "9 → 10 → 11",
       "cycle": "1",
       "eol": "2021-10-01",
       "lts": false,
       "releaseLabel": "Xperia 1"
     }
   ],
-  "fetched_at": "2026-12-19T14:27:42Z",
+  "fetched_at": "2026-12-20T00:33:55Z",
   "slug": "sony-xperia",
   "source": "release-data",
-  "source_commit": "dd201e99807a24f947815639f1264d581072544f",
+  "source_commit": "6d5af1a90e17fc4e17e6357910df2ca28095136e",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/sony-xperia.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

@@ -9,41 +9,40 @@
   },
   "cycles": [
     {
-      "cycle": "11.46",
-      "latest": "11.46.40",
-      "latestReleaseDate": "2026-10-15",
+      "cycle": "11.45",
+      "eol": "2027-12-15",
       "lts": false,
-      "releaseDate": "2026-07-15"
+      "releaseDate": "2026-12-15"
     },
     {
       "cycle": "11.44",
       "eol": "2028-12-15",
-      "latest": "11.44.30",
-      "latestReleaseDate": "2026-11-03",
+      "latest": "11.44.37",
+      "latestReleaseDate": "2026-12-01",
       "lts": false,
       "releaseDate": "2026-06-15"
     },
     {
       "cycle": "11.40",
       "eol": "2027-12-15",
-      "latest": "11.40.83",
-      "latestReleaseDate": "2026-11-03",
+      "latest": "11.40.88",
+      "latestReleaseDate": "2026-12-01",
       "lts": false,
       "releaseDate": "2025-06-15"
     },
     {
       "cycle": "11.36",
       "eol": "2027-06-15",
-      "latest": "11.36.130",
-      "latestReleaseDate": "2026-11-03",
+      "latest": "11.36.134",
+      "latestReleaseDate": "2026-12-01",
       "lts": false,
       "releaseDate": "2024-08-15"
     }
   ],
-  "fetched_at": "2026-12-19T14:27:42Z",
+  "fetched_at": "2026-12-20T00:33:55Z",
   "slug": "commvault",
   "source": "release-data",
-  "source_commit": "dd201e99807a24f947815639f1264d581072544f",
+  "source_commit": "6d5af1a90e17fc4e17e6357910df2ca28095136e",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/commvault.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

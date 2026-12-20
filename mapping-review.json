@@ -22,9 +22,9 @@
   {
     "canonical_product": "alibaba_ack",
     "canonical_vendor": "",
-    "cycles_total": 14,
+    "cycles_total": 16,
     "display_name": "Alibaba Ack",
-    "latest_release_date": "2025-09-30",
+    "latest_release_date": "2026-05-31",
     "mapping_source": "unmapped",
     "record_file": "/Volumes/DATA/security_advisory/endoflife-data/alibaba-ack.json",
     "slug": "alibaba-ack"
@@ -438,16 +438,6 @@
     "mapping_source": "unmapped",
     "record_file": "/Volumes/DATA/security_advisory/endoflife-data/jekyll.json",
     "slug": "jekyll"
-  },
-  {
-    "canonical_product": "jfrog_xray",
-    "canonical_vendor": "",
-    "cycles_total": 9,
-    "display_name": "Jfrog Xray",
-    "latest_release_date": "2026-07-29",
-    "mapping_source": "unmapped",
-    "record_file": "/Volumes/DATA/security_advisory/endoflife-data/jfrog-xray.json",
-    "slug": "jfrog-xray"
   },
   {
     "canonical_product": "jquery",
@@ -882,7 +872,7 @@
   {
     "canonical_product": "renovate",
     "canonical_vendor": "",
-    "cycles_total": 3992,
+    "cycles_total": 3993,
     "display_name": "Renovate",
     "latest_release_date": "2026-12-19",
     "mapping_source": "unmapped",

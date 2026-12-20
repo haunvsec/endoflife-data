@@ -10,24 +10,24 @@
   "cycles": [
     {
       "cycle": "2025.0",
-      "latest": "2025.0.04.331512",
-      "latestReleaseDate": "2025-09-09",
+      "latest": "2025.0.15.332116",
+      "latestReleaseDate": "2026-12-08",
       "lts": false,
-      "releaseDate": "2025-09-09"
+      "releaseDate": "2026-12-08"
     },
     {
       "cycle": "2023.0",
-      "latest": "2023.0.16.330828",
-      "latestReleaseDate": "2025-09-09",
+      "latest": "2023.0.27.331060",
+      "latestReleaseDate": "2026-12-08",
       "lts": false,
-      "releaseDate": "2025-09-09"
+      "releaseDate": "2026-12-08"
     },
     {
       "cycle": "2021.0",
-      "latest": "2021.0.22.330451",
-      "latestReleaseDate": "2025-09-09",
+      "latest": "2021.0.23.330864",
+      "latestReleaseDate": "2025-12-09",
       "lts": false,
-      "releaseDate": "2025-09-09"
+      "releaseDate": "2025-12-09"
     },
     {
       "cycle": "2018.0",
@@ -38,30 +38,30 @@
     },
     {
       "cycle": "2016.0",
-      "latest": "2016.0.17.325979",
-      "latestReleaseDate": "2021-03-22",
+      "latest": "2016.0.0",
+      "latestReleaseDate": "2016-02-16",
       "lts": false,
-      "releaseDate": "2021-03-22"
+      "releaseDate": "2016-02-16"
     },
     {
       "cycle": "11.0",
-      "latest": "11.0.19.314546",
-      "latestReleaseDate": "2019-06-11",
+      "latest": "11.0.0",
+      "latestReleaseDate": "2014-04-29",
       "lts": false,
-      "releaseDate": "2019-06-11"
+      "releaseDate": "2014-04-29"
     },
     {
       "cycle": "10.0",
-      "latest": "10.0.23.302580",
-      "latestReleaseDate": "2017-04-25",
+      "latest": "10.0.0",
+      "latestReleaseDate": "2012-05-15",
       "lts": false,
-      "releaseDate": "2017-04-25"
+      "releaseDate": "2012-05-15"
     }
   ],
-  "fetched_at": "2026-12-19T14:27:42Z",
+  "fetched_at": "2026-12-20T00:33:55Z",
   "slug": "coldfusion",
   "source": "release-data",
-  "source_commit": "dd201e99807a24f947815639f1264d581072544f",
+  "source_commit": "6d5af1a90e17fc4e17e6357910df2ca28095136e",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/coldfusion.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

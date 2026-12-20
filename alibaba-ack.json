@@ -9,6 +9,18 @@
   },
   "cycles": [
     {
+      "cycle": "1.36",
+      "eol": "2027-05-30",
+      "lts": false,
+      "releaseDate": "2026-05-31"
+    },
+    {
+      "cycle": "1.35",
+      "eol": "2027-02-28",
+      "lts": false,
+      "releaseDate": "2026-02-28"
+    },
+    {
       "cycle": "1.34",
       "eol": "2026-09-30",
       "lts": false,
@@ -28,6 +40,7 @@
     },
     {
       "cycle": "1.31",
+      "eol": "2025-09-30",
       "lts": false,
       "releaseDate": "2024-09-30"
     },
@@ -92,10 +105,10 @@
       "releaseDate": "2019-03-31"
     }
   ],
-  "fetched_at": "2026-12-19T14:27:42Z",
+  "fetched_at": "2026-12-20T00:33:55Z",
   "slug": "alibaba-ack",
   "source": "release-data",
-  "source_commit": "dd201e99807a24f947815639f1264d581072544f",
+  "source_commit": "6d5af1a90e17fc4e17e6357910df2ca28095136e",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/alibaba-ack.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

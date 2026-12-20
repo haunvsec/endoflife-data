@@ -9,32 +9,67 @@
   },
   "cycles": [
     {
-      "cycle": "9.3",
-      "latest": "9.3.6",
-      "latestReleaseDate": "2025-07-31",
+      "cycle": "10.9",
+      "latest": "10.9.0",
+      "latestReleaseDate": "2026-12-18",
       "lts": false,
-      "releaseDate": "2025-07-31"
+      "releaseDate": "2026-12-18"
     },
     {
-      "cycle": "9.2",
-      "latest": "9.2.8",
-      "latestReleaseDate": "2025-07-31",
+      "cycle": "10.2",
+      "latest": "10.2.11",
+      "latestReleaseDate": "2026-11-30",
       "lts": false,
-      "releaseDate": "2025-07-31"
+      "releaseDate": "2026-11-30"
+    },
+    {
+      "cycle": "10.4",
+      "latest": "10.4.6",
+      "latestReleaseDate": "2026-11-24",
+      "lts": false,
+      "releaseDate": "2026-11-24"
+    },
+    {
+      "cycle": "10.0",
+      "latest": "10.0.13",
+      "latestReleaseDate": "2026-11-24",
+      "lts": false,
+      "releaseDate": "2026-11-24"
     },
     {
       "cycle": "9.4",
-      "latest": "9.4.2",
-      "latestReleaseDate": "2025-04-28",
+      "latest": "9.4.18",
+      "latestReleaseDate": "2026-11-24",
       "lts": false,
-      "releaseDate": "2025-04-28"
+      "releaseDate": "2026-11-24"
+    },
+    {
+      "cycle": "10.6",
+      "latest": "10.6.2",
+      "latestReleaseDate": "2026-11-19",
+      "lts": false,
+      "releaseDate": "2026-11-19"
+    },
+    {
+      "cycle": "9.3",
+      "latest": "9.3.14",
+      "latestReleaseDate": "2026-06-30",
+      "lts": false,
+      "releaseDate": "2026-06-30"
+    },
+    {
+      "cycle": "9.2",
+      "latest": "9.2.12",
+      "latestReleaseDate": "2026-01-28",
+      "lts": false,
+      "releaseDate": "2026-01-28"
     },
     {
       "cycle": "9.1",
-      "latest": "9.1.9",
-      "latestReleaseDate": "2025-04-28",
+      "latest": "9.1.10",
+      "latestReleaseDate": "2025-06-05",
       "lts": false,
-      "releaseDate": "2025-04-28"
+      "releaseDate": "2025-06-05"
     },
     {
       "cycle": "9.0",
@@ -42,47 +77,12 @@
       "latestReleaseDate": "2024-07-01",
       "lts": false,
       "releaseDate": "2024-07-01"
-    },
-    {
-      "cycle": "8.2",
-      "latest": "8.2.12",
-      "latestReleaseDate": "2023-08-30",
-      "lts": false,
-      "releaseDate": "2023-08-30"
-    },
-    {
-      "cycle": "8.1",
-      "latest": "8.1.14",
-      "latestReleaseDate": "2023-06-01",
-      "lts": false,
-      "releaseDate": "2023-06-01"
-    },
-    {
-      "cycle": "8.0",
-      "latest": "8.0.10",
-      "latestReleaseDate": "2021-08-03",
-      "lts": false,
-      "releaseDate": "2021-08-03"
-    },
-    {
-      "cycle": "7.3",
-      "latest": "7.3.9",
-      "latestReleaseDate": "2021-02-24",
-      "lts": false,
-      "releaseDate": "2021-02-24"
-    },
-    {
-      "cycle": "7.2",
-      "latest": "7.2.10.1",
-      "latestReleaseDate": "2020-04-27",
-      "lts": false,
-      "releaseDate": "2020-04-27"
     }
   ],
-  "fetched_at": "2026-12-19T14:27:42Z",
+  "fetched_at": "2026-12-20T00:33:55Z",
   "slug": "splunk",
   "source": "release-data",
-  "source_commit": "dd201e99807a24f947815639f1264d581072544f",
+  "source_commit": "6d5af1a90e17fc4e17e6357910df2ca28095136e",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/splunk.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }
