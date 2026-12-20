@@ -478,10 +478,10 @@
       "releaseDate": "2006-01-27"
     }
   ],
-  "fetched_at": "2026-12-20T04:20:04Z",
+  "fetched_at": "2026-12-20T05:31:01Z",
   "slug": "git",
   "source": "release-data",
-  "source_commit": "6d5af1a90e17fc4e17e6357910df2ca28095136e",
+  "source_commit": "5b807bcaf65758ac161ab8fec49e9b68d113eeab",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/git.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

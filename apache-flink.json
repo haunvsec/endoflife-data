@@ -9,6 +9,13 @@
   },
   "cycles": [
     {
+      "cycle": "2.4",
+      "latest": "2.4.0",
+      "latestReleaseDate": "2026-12-20",
+      "lts": false,
+      "releaseDate": "2026-12-20"
+    },
+    {
       "cycle": "2.2",
       "latest": "2.2.2",
       "latestReleaseDate": "2026-12-09",
@@ -233,10 +240,10 @@
       "releaseDate": "2014-01-10"
     }
   ],
-  "fetched_at": "2026-12-20T04:20:04Z",
+  "fetched_at": "2026-12-20T05:31:01Z",
   "slug": "apache-flink",
   "source": "release-data",
-  "source_commit": "6d5af1a90e17fc4e17e6357910df2ca28095136e",
+  "source_commit": "5b807bcaf65758ac161ab8fec49e9b68d113eeab",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/apache-flink.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

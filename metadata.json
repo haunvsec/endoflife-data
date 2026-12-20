@@ -1,9 +1,13 @@
 {
   "advisory_dir": "/Volumes/DATA/security_advisory/advisory-data",
   "cache_dir": "/Volumes/DATA/security_advisory/cache/endoflife-release-data",
-  "cycles_total": 19113,
-  "duration_seconds": 31.44,
+  "cycles_total": 19094,
+  "duration_seconds": 31.49,
   "errors": [
+    {
+      "error": "no cycles generated",
+      "product": "alibaba-ack"
+    },
     {
       "error": "no cycles generated",
       "product": "artifactory"
@@ -13,24 +17,24 @@
       "product": "jfrog-xray"
     }
   ],
-  "errors_count": 2,
-  "last_crawl_time": "2026-12-20T04:20:04Z",
+  "errors_count": 3,
+  "last_crawl_time": "2026-12-20T05:31:01Z",
   "mapping_review_file": "/Volumes/DATA/security_advisory/endoflife-data/mapping-review.json",
   "mapping_sources": {
     "advisory-data": 2,
     "eol_product_mapping": 242,
     "product_rule": 3,
     "slug_prefix": 70,
-    "unmapped": 112
+    "unmapped": 111
   },
   "output_dir": "/Volumes/DATA/security_advisory/endoflife-data",
-  "products_crawled": 429,
+  "products_crawled": 428,
   "products_mapped": 317,
-  "products_mapped_percent": 73.89,
-  "products_needing_mapping_review": 112,
-  "products_needing_mapping_review_percent": 26.11,
+  "products_mapped_percent": 74.07,
+  "products_needing_mapping_review": 111,
+  "products_needing_mapping_review_percent": 25.93,
   "source": "endoflife-date/release-data",
-  "source_commit": "6d5af1a90e17fc4e17e6357910df2ca28095136e",
+  "source_commit": "5b807bcaf65758ac161ab8fec49e9b68d113eeab",
   "source_url": "https://github.com/endoflife-date/release-data.git",
   "warnings": [
     {

@@ -20,16 +20,6 @@
     "slug": "akeneo-pim"
   },
   {
-    "canonical_product": "alibaba_ack",
-    "canonical_vendor": "",
-    "cycles_total": 16,
-    "display_name": "Alibaba Ack",
-    "latest_release_date": "2026-05-31",
-    "mapping_source": "unmapped",
-    "record_file": "/Volumes/DATA/security_advisory/endoflife-data/alibaba-ack.json",
-    "slug": "alibaba-ack"
-  },
-  {
     "canonical_product": "alibaba_dragonwell",
     "canonical_vendor": "",
     "cycles_total": 4,
@@ -874,7 +864,7 @@
     "canonical_vendor": "",
     "cycles_total": 3993,
     "display_name": "Renovate",
-    "latest_release_date": "2026-12-19",
+    "latest_release_date": "2026-12-20",
     "mapping_source": "unmapped",
     "record_file": "/Volumes/DATA/security_advisory/endoflife-data/renovate.json",
     "slug": "renovate"
