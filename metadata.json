@@ -2,7 +2,7 @@
   "advisory_dir": "/Volumes/DATA/security_advisory/advisory-data",
   "cache_dir": "/Volumes/DATA/security_advisory/cache/endoflife-release-data",
   "cycles_total": 19113,
-  "duration_seconds": 29.39,
+  "duration_seconds": 29.62,
   "errors": [
     {
       "error": "no cycles generated",
@@ -14,7 +14,7 @@
     }
   ],
   "errors_count": 2,
-  "last_crawl_time": "2026-12-20T00:33:55Z",
+  "last_crawl_time": "2026-12-20T01:44:13Z",
   "mapping_review_file": "/Volumes/DATA/security_advisory/endoflife-data/mapping-review.json",
   "mapping_sources": {
     "advisory-data": 2,
