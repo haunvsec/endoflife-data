@@ -128,10 +128,10 @@
       "releaseDate": "2020-10-26"
     }
   ],
-  "fetched_at": "2026-12-20T10:14:00Z",
+  "fetched_at": "2026-12-20T11:32:42Z",
   "slug": "mandrel",
   "source": "release-data",
-  "source_commit": "5b807bcaf65758ac161ab8fec49e9b68d113eeab",
+  "source_commit": "d74dd782c97860326956f69d1e415dc3b7f76e05",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/mandrel.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }
