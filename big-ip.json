@@ -164,10 +164,10 @@
       "lts": false
     }
   ],
-  "fetched_at": "2026-12-21T15:01:19Z",
+  "fetched_at": "2026-12-21T16:19:43Z",
   "slug": "big-ip",
   "source": "release-data",
-  "source_commit": "acacea56101575d1af62b1e76a11903737d5f3f9",
+  "source_commit": "61e2a1ba6f9d949cbcac7757f794c4b3bcbc080b",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/big-ip.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

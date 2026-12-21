@@ -134,7 +134,7 @@
     "canonical_vendor": "",
     "cycles_total": 12,
     "display_name": "Citrix Vad",
-    "latest_release_date": "2026-08-18",
+    "latest_release_date": "2026-12-16",
     "mapping_source": "unmapped",
     "record_file": "/Volumes/DATA/security_advisory/endoflife-data/citrix-vad.json",
     "slug": "citrix-vad"
@@ -152,9 +152,9 @@
   {
     "canonical_product": "cnspec",
     "canonical_vendor": "",
-    "cycles_total": 227,
+    "cycles_total": 228,
     "display_name": "Cnspec",
-    "latest_release_date": "2026-12-15",
+    "latest_release_date": "2026-12-21",
     "mapping_source": "unmapped",
     "record_file": "/Volumes/DATA/security_advisory/endoflife-data/cnspec.json",
     "slug": "cnspec"
@@ -484,7 +484,7 @@
     "canonical_vendor": "",
     "cycles_total": 26,
     "display_name": "Keycloak",
-    "latest_release_date": "2026-12-15",
+    "latest_release_date": "2026-12-21",
     "mapping_source": "unmapped",
     "record_file": "/Volumes/DATA/security_advisory/endoflife-data/keycloak.json",
     "slug": "keycloak"
@@ -634,7 +634,7 @@
     "canonical_vendor": "",
     "cycles_total": 65,
     "display_name": "Nestjs",
-    "latest_release_date": "2026-12-18",
+    "latest_release_date": "2026-12-21",
     "mapping_source": "unmapped",
     "record_file": "/Volumes/DATA/security_advisory/endoflife-data/nestjs.json",
     "slug": "nestjs"
@@ -862,9 +862,9 @@
   {
     "canonical_product": "renovate",
     "canonical_vendor": "",
-    "cycles_total": 3993,
+    "cycles_total": 3996,
     "display_name": "Renovate",
-    "latest_release_date": "2026-12-20",
+    "latest_release_date": "2026-12-21",
     "mapping_source": "unmapped",
     "record_file": "/Volumes/DATA/security_advisory/endoflife-data/renovate.json",
     "slug": "renovate"
@@ -1004,7 +1004,7 @@
     "canonical_vendor": "",
     "cycles_total": 3,
     "display_name": "Sylius",
-    "latest_release_date": "2026-12-17",
+    "latest_release_date": "2026-12-21",
     "mapping_source": "unmapped",
     "record_file": "/Volumes/DATA/security_advisory/endoflife-data/sylius.json",
     "slug": "sylius"

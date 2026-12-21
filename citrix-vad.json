@@ -9,6 +9,13 @@
   },
   "cycles": [
     {
+      "cycle": "2607 CU1",
+      "latest": "2607 CU1",
+      "latestReleaseDate": "2026-12-16",
+      "lts": false,
+      "releaseDate": "2026-12-16"
+    },
+    {
       "cycle": "2607",
       "latest": "2607",
       "latestReleaseDate": "2026-08-18",
@@ -84,19 +91,12 @@
       "latestReleaseDate": "2025-08-27",
       "lts": false,
       "releaseDate": "2025-08-27"
-    },
-    {
-      "cycle": "2507",
-      "latest": "2507",
-      "latestReleaseDate": "2025-08-19",
-      "lts": false,
-      "releaseDate": "2025-08-19"
     }
   ],
-  "fetched_at": "2026-12-21T15:01:19Z",
+  "fetched_at": "2026-12-21T16:19:43Z",
   "slug": "citrix-vad",
   "source": "release-data",
-  "source_commit": "acacea56101575d1af62b1e76a11903737d5f3f9",
+  "source_commit": "61e2a1ba6f9d949cbcac7757f794c4b3bcbc080b",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/citrix-vad.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }
