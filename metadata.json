@@ -1,8 +1,8 @@
 {
   "advisory_dir": "/Volumes/DATA/security_advisory/advisory-data",
   "cache_dir": "/Volumes/DATA/security_advisory/cache/endoflife-release-data",
-  "cycles_total": 19094,
-  "duration_seconds": 29.65,
+  "cycles_total": 19085,
+  "duration_seconds": 29.72,
   "errors": [
     {
       "error": "no cycles generated",
@@ -18,23 +18,23 @@
     }
   ],
   "errors_count": 3,
-  "last_crawl_time": "2026-12-20T15:21:19Z",
+  "last_crawl_time": "2026-12-21T01:49:20Z",
   "mapping_review_file": "/Volumes/DATA/security_advisory/endoflife-data/mapping-review.json",
   "mapping_sources": {
     "advisory-data": 2,
     "eol_product_mapping": 242,
     "product_rule": 3,
-    "slug_prefix": 70,
+    "slug_prefix": 71,
     "unmapped": 111
   },
   "output_dir": "/Volumes/DATA/security_advisory/endoflife-data",
-  "products_crawled": 428,
-  "products_mapped": 317,
-  "products_mapped_percent": 74.07,
+  "products_crawled": 429,
+  "products_mapped": 318,
+  "products_mapped_percent": 74.13,
   "products_needing_mapping_review": 111,
-  "products_needing_mapping_review_percent": 25.93,
+  "products_needing_mapping_review_percent": 25.87,
   "source": "endoflife-date/release-data",
-  "source_commit": "71b05112be6a1c281ddcef05cee262822c5740f1",
+  "source_commit": "8cd730ad6e60d8a4cf2f8f99eef8bdd80123b340",
   "source_url": "https://github.com/endoflife-date/release-data.git",
   "warnings": [
     {

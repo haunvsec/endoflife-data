@@ -1,0 +1,38 @@
+{
+  "canonical": {
+    "cpe": "cpe:2.3:a:amazon:mq_activemq:*:*:*:*:*:*:*:*",
+    "display_name": "Amazon Mq Activemq",
+    "mapping_source": "slug_prefix",
+    "product": "mq_activemq",
+    "purl": "",
+    "vendor": "amazon"
+  },
+  "cycles": [
+    {
+      "cycle": "5.18",
+      "eol": "2027-03-15",
+      "lts": false
+    },
+    {
+      "cycle": "5.17",
+      "eol": "2025-06-16",
+      "lts": false
+    },
+    {
+      "cycle": "5.16",
+      "eol": "2024-11-15",
+      "lts": false
+    },
+    {
+      "cycle": "5.15",
+      "eol": "2024-09-16",
+      "lts": false
+    }
+  ],
+  "fetched_at": "2026-12-21T01:49:20Z",
+  "slug": "amazon-mq-activemq",
+  "source": "release-data",
+  "source_commit": "8cd730ad6e60d8a4cf2f8f99eef8bdd80123b340",
+  "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/amazon-mq-activemq.json",
+  "source_url": "https://github.com/endoflife-date/release-data.git"
+}

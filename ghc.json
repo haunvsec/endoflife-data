@@ -20,8 +20,8 @@
       "cycle": "9.12",
       "eoas": false,
       "eol": false,
-      "latest": "9.12.4",
-      "latestReleaseDate": "2026-03-27",
+      "latest": "9.12.5",
+      "latestReleaseDate": "2026-12-13",
       "lts": false
     },
     {
@@ -65,10 +65,10 @@
       "lts": false
     }
   ],
-  "fetched_at": "2026-12-20T15:21:19Z",
+  "fetched_at": "2026-12-21T01:49:20Z",
   "slug": "ghc",
   "source": "release-data",
-  "source_commit": "71b05112be6a1c281ddcef05cee262822c5740f1",
+  "source_commit": "8cd730ad6e60d8a4cf2f8f99eef8bdd80123b340",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/ghc.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }
