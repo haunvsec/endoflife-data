@@ -10,28 +10,35 @@
   "cycles": [
     {
       "cycle": "27.3",
-      "latest": "27.3",
-      "latestReleaseDate": "2026-12-14",
+      "latest": "27.3.1",
+      "latestReleaseDate": "2026-12-21",
       "lts": false,
-      "releaseDate": "2026-12-14"
+      "releaseDate": "2026-12-21"
     },
     {
       "cycle": "26.7",
-      "latest": "26.7.4",
-      "latestReleaseDate": "2026-12-14",
+      "latest": "26.7.5",
+      "latestReleaseDate": "2026-12-21",
       "lts": false,
-      "releaseDate": "2026-12-14"
+      "releaseDate": "2026-12-21"
+    },
+    {
+      "cycle": "18.7",
+      "latest": "18.7.13",
+      "latestReleaseDate": "2026-12-21",
+      "lts": false,
+      "releaseDate": "2026-12-21"
+    },
+    {
+      "cycle": "17.7",
+      "latest": "17.7.12",
+      "latestReleaseDate": "2026-12-21",
+      "lts": false,
+      "releaseDate": "2026-12-21"
     },
     {
       "cycle": "27.2",
       "latest": "27.2.1",
-      "latestReleaseDate": "2026-11-09",
-      "lts": false,
-      "releaseDate": "2026-11-09"
-    },
-    {
-      "cycle": "18.7",
-      "latest": "18.7.12",
       "latestReleaseDate": "2026-11-09",
       "lts": false,
       "releaseDate": "2026-11-09"
@@ -63,13 +70,6 @@
       "latestReleaseDate": "2026-06-29",
       "lts": false,
       "releaseDate": "2026-06-29"
-    },
-    {
-      "cycle": "17.7",
-      "latest": "17.7.11",
-      "latestReleaseDate": "2026-05-11",
-      "lts": false,
-      "releaseDate": "2026-05-11"
     },
     {
       "cycle": "16.7",
@@ -485,10 +485,10 @@
       "releaseDate": "2019-09-24"
     }
   ],
-  "fetched_at": "2026-12-21T23:55:36Z",
+  "fetched_at": "2026-12-22T01:19:47Z",
   "slug": "ipados",
   "source": "release-data",
-  "source_commit": "61e2a1ba6f9d949cbcac7757f794c4b3bcbc080b",
+  "source_commit": "026d04280ee8e5bf86704dbc35fbd259c3991c89",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/ipados.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

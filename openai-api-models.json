@@ -510,6 +510,13 @@
     },
     {
       "aliases": [],
+      "cycle": "gpt-6.2-cyber",
+      "link": "https://developers.openai.com/api/docs/models/gpt-6.2-cyber",
+      "lts": false,
+      "releaseLabel": "GPT-6.2 Cyber"
+    },
+    {
+      "aliases": [],
       "cycle": "gpt-6.2-astra",
       "link": "https://developers.openai.com/api/docs/models/gpt-6.2-astra",
       "lts": false,
@@ -1081,10 +1088,10 @@
       "releaseLabel": "babbage-002"
     }
   ],
-  "fetched_at": "2026-12-21T23:55:36Z",
+  "fetched_at": "2026-12-22T01:19:47Z",
   "slug": "openai-api-models",
   "source": "release-data",
-  "source_commit": "61e2a1ba6f9d949cbcac7757f794c4b3bcbc080b",
+  "source_commit": "026d04280ee8e5bf86704dbc35fbd259c3991c89",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/openai-api-models.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }
