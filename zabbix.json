@@ -9,6 +9,13 @@
   },
   "cycles": [
     {
+      "cycle": "8.0",
+      "latest": "8.0.1",
+      "latestReleaseDate": "2026-12-22",
+      "lts": false,
+      "releaseDate": "2026-12-22"
+    },
+    {
       "cycle": "7.4",
       "latest": "7.4.17",
       "latestReleaseDate": "2026-12-21",
@@ -23,13 +30,6 @@
       "releaseDate": "2026-12-21"
     },
     {
-      "cycle": "8.0",
-      "latest": "8.0.0",
-      "latestReleaseDate": "2026-11-05",
-      "lts": false,
-      "releaseDate": "2026-11-05"
-    },
-    {
       "cycle": "6.0",
       "latest": "6.0.49",
       "latestReleaseDate": "2026-10-20",
@@ -37,10 +37,10 @@
       "releaseDate": "2026-10-20"
     }
   ],
-  "fetched_at": "2026-12-22T01:19:47Z",
+  "fetched_at": "2026-12-23T08:12:31Z",
   "slug": "zabbix",
   "source": "release-data",
-  "source_commit": "026d04280ee8e5bf86704dbc35fbd259c3991c89",
+  "source_commit": "4dfdd5b6ae1789c199fbed9e15200ba44f4dcbf9",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/zabbix.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

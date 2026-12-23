@@ -12,8 +12,8 @@
       "cycle": "1.37",
       "eol": "2027-12-22",
       "extendedSupport": "2028-10-22",
-      "latest": "1.37.4-gke.1117000",
-      "latestReleaseDate": "2026-12-16",
+      "latest": "1.37.4-gke.1264002",
+      "latestReleaseDate": "2026-12-22",
       "lts": false,
       "releaseDate": "2026-10-22"
     },
@@ -21,8 +21,8 @@
       "cycle": "1.36",
       "eol": "2027-08-09",
       "extendedSupport": "2028-06-09",
-      "latest": "1.36.8-gke.1088000",
-      "latestReleaseDate": "2026-12-16",
+      "latest": "1.36.8-gke.1215000",
+      "latestReleaseDate": "2026-12-22",
       "lts": false,
       "releaseDate": "2026-06-09"
     },
@@ -30,8 +30,8 @@
       "cycle": "1.35",
       "eol": "2027-04-11",
       "extendedSupport": "2028-02-11",
-      "latest": "1.35.12-gke.1052000",
-      "latestReleaseDate": "2026-12-16",
+      "latest": "1.35.12-gke.1158000",
+      "latestReleaseDate": "2026-12-22",
       "lts": false,
       "releaseDate": "2026-02-11"
     },
@@ -39,8 +39,8 @@
       "cycle": "1.34",
       "eol": "2027-01-25",
       "extendedSupport": "2027-11-25",
-      "latest": "1.34.13-gke.1419000",
-      "latestReleaseDate": "2026-12-16",
+      "latest": "1.34.13-gke.1527000",
+      "latestReleaseDate": "2026-12-22",
       "lts": false,
       "releaseDate": "2025-11-26"
     },
@@ -48,8 +48,8 @@
       "cycle": "1.33",
       "eol": "2026-08-12",
       "extendedSupport": "2027-06-12",
-      "latest": "1.33.13-gke.2792000",
-      "latestReleaseDate": "2026-12-16",
+      "latest": "1.33.13-gke.2873000",
+      "latestReleaseDate": "2026-12-22",
       "lts": false,
       "releaseDate": "2025-06-04"
     },
@@ -57,8 +57,8 @@
       "cycle": "1.32",
       "eol": "2026-04-27",
       "extendedSupport": "2027-02-11",
-      "latest": "1.32.13-gke.3519000",
-      "latestReleaseDate": "2026-12-16",
+      "latest": "1.32.13-gke.3589000",
+      "latestReleaseDate": "2026-12-22",
       "lts": false,
       "releaseDate": "2025-02-11"
     },
@@ -72,10 +72,10 @@
       "releaseDate": "2024-10-22"
     }
   ],
-  "fetched_at": "2026-12-22T01:19:47Z",
+  "fetched_at": "2026-12-23T08:12:31Z",
   "slug": "google-kubernetes-engine",
   "source": "release-data",
-  "source_commit": "026d04280ee8e5bf86704dbc35fbd259c3991c89",
+  "source_commit": "4dfdd5b6ae1789c199fbed9e15200ba44f4dcbf9",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/google-kubernetes-engine.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }
