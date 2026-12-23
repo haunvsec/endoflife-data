@@ -9,6 +9,13 @@
   },
   "cycles": [
     {
+      "cycle": "5.68",
+      "latest": "5.68.0",
+      "latestReleaseDate": "2026-12-23",
+      "lts": false,
+      "releaseDate": "2026-12-23"
+    },
+    {
       "cycle": "5.67",
       "latest": "5.67.0",
       "latestReleaseDate": "2026-12-16",
@@ -772,10 +779,10 @@
       "releaseDate": "2015-10-05"
     }
   ],
-  "fetched_at": "2026-12-23T10:35:34Z",
+  "fetched_at": "2026-12-23T15:24:26Z",
   "slug": "strapi",
   "source": "release-data",
-  "source_commit": "4dfdd5b6ae1789c199fbed9e15200ba44f4dcbf9",
+  "source_commit": "94b7feb2378cd369a7bb9ea51e867738f8f95b8c",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/strapi.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

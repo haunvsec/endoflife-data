@@ -9,6 +9,13 @@
   },
   "cycles": [
     {
+      "cycle": "6.0",
+      "latest": "6.0.10",
+      "latestReleaseDate": "2026-12-23",
+      "lts": false,
+      "releaseDate": "2026-12-23"
+    },
+    {
       "cycle": "5.7",
       "latest": "5.7.20",
       "latestReleaseDate": "2026-12-22",
@@ -21,13 +28,6 @@
       "latestReleaseDate": "2026-12-22",
       "lts": false,
       "releaseDate": "2026-12-22"
-    },
-    {
-      "cycle": "6.0",
-      "latest": "6.0.9",
-      "latestReleaseDate": "2026-12-15",
-      "lts": false,
-      "releaseDate": "2026-12-15"
     },
     {
       "cycle": "5.6",
@@ -170,10 +170,10 @@
       "releaseDate": "2015-10-16"
     }
   ],
-  "fetched_at": "2026-12-23T10:35:34Z",
+  "fetched_at": "2026-12-23T15:24:26Z",
   "slug": "contao",
   "source": "release-data",
-  "source_commit": "4dfdd5b6ae1789c199fbed9e15200ba44f4dcbf9",
+  "source_commit": "94b7feb2378cd369a7bb9ea51e867738f8f95b8c",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/contao.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

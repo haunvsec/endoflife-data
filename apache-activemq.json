@@ -198,10 +198,10 @@
       "releaseDate": "2007-02-01"
     }
   ],
-  "fetched_at": "2026-12-23T10:35:34Z",
+  "fetched_at": "2026-12-23T15:24:26Z",
   "slug": "apache-activemq",
   "source": "release-data",
-  "source_commit": "4dfdd5b6ae1789c199fbed9e15200ba44f4dcbf9",
+  "source_commit": "94b7feb2378cd369a7bb9ea51e867738f8f95b8c",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/apache-activemq.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }
