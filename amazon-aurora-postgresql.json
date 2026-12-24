@@ -12,40 +12,40 @@
       "cycle": "18",
       "eol": "2031-02-28",
       "extendedSupport": "2034-02-28",
-      "latest": "18.6",
-      "latestReleaseDate": "2026-09-29",
+      "latest": "18.7",
+      "latestReleaseDate": "2026-12-23",
       "lts": false
     },
     {
       "cycle": "17",
       "eol": "2030-02-28",
       "extendedSupport": "2033-02-28",
-      "latest": "17.11",
-      "latestReleaseDate": "2026-09-29",
+      "latest": "17.12",
+      "latestReleaseDate": "2026-12-23",
       "lts": false
     },
     {
       "cycle": "16",
       "eol": "2029-02-28",
       "extendedSupport": "2032-02-28",
-      "latest": "16.15",
-      "latestReleaseDate": "2026-09-29",
+      "latest": "16.16",
+      "latestReleaseDate": "2026-12-23",
       "lts": false
     },
     {
       "cycle": "15",
       "eol": "2028-02-29",
       "extendedSupport": "2031-02-28",
-      "latest": "15.19",
-      "latestReleaseDate": "2026-09-29",
+      "latest": "15.20",
+      "latestReleaseDate": "2026-12-23",
       "lts": false
     },
     {
       "cycle": "14",
       "eol": "2027-02-28",
       "extendedSupport": "2030-02-28",
-      "latest": "14.24",
-      "latestReleaseDate": "2026-09-29",
+      "latest": "14.25",
+      "latestReleaseDate": "2026-12-23",
       "lts": false
     },
     {
@@ -73,10 +73,10 @@
       "lts": false
     }
   ],
-  "fetched_at": "2026-12-23T15:24:26Z",
+  "fetched_at": "2026-12-24T02:03:12Z",
   "slug": "amazon-aurora-postgresql",
   "source": "release-data",
-  "source_commit": "94b7feb2378cd369a7bb9ea51e867738f8f95b8c",
+  "source_commit": "320c3fd983a561288a216e330c6c171e52da5994",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/amazon-aurora-postgresql.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

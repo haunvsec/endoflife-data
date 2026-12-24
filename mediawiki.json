@@ -11,24 +11,24 @@
     {
       "cycle": "1.47",
       "eol": "2029-11-30",
-      "latest": "1.47.1",
-      "latestReleaseDate": "2026-12-15",
+      "latest": "1.47.2",
+      "latestReleaseDate": "2026-12-23",
       "lts": false,
       "releaseDate": "2026-11-30"
     },
     {
       "cycle": "1.46",
       "eol": "2027-07-31",
-      "latest": "1.46.5",
-      "latestReleaseDate": "2026-12-15",
+      "latest": "1.46.6",
+      "latestReleaseDate": "2026-12-23",
       "lts": false,
       "releaseDate": "2026-06-30"
     },
     {
       "cycle": "1.45",
       "eol": "2026-12-31",
-      "latest": "1.45.9",
-      "latestReleaseDate": "2026-12-15",
+      "latest": "1.45.10",
+      "latestReleaseDate": "2026-12-23",
       "lts": false,
       "releaseDate": "2025-12-04"
     },
@@ -43,8 +43,8 @@
     {
       "cycle": "1.43",
       "eol": "2027-12-31",
-      "latest": "1.43.14",
-      "latestReleaseDate": "2026-12-15",
+      "latest": "1.43.15",
+      "latestReleaseDate": "2026-12-23",
       "lts": false,
       "releaseDate": "2024-12-21"
     },
@@ -57,10 +57,10 @@
       "releaseDate": "2024-06-27"
     }
   ],
-  "fetched_at": "2026-12-23T15:24:26Z",
+  "fetched_at": "2026-12-24T02:03:12Z",
   "slug": "mediawiki",
   "source": "release-data",
-  "source_commit": "94b7feb2378cd369a7bb9ea51e867738f8f95b8c",
+  "source_commit": "320c3fd983a561288a216e330c6c171e52da5994",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/mediawiki.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

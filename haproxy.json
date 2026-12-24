@@ -10,52 +10,52 @@
   "cycles": [
     {
       "cycle": "3.5",
-      "latest": "3.5.1",
-      "latestReleaseDate": "2026-12-17",
+      "latest": "3.5.2",
+      "latestReleaseDate": "2026-12-23",
       "lts": false,
-      "releaseDate": "2026-12-17"
+      "releaseDate": "2026-12-23"
     },
     {
       "cycle": "3.4",
-      "latest": "3.4.10",
-      "latestReleaseDate": "2026-12-17",
+      "latest": "3.4.11",
+      "latestReleaseDate": "2026-12-23",
       "lts": false,
-      "releaseDate": "2026-12-17"
+      "releaseDate": "2026-12-23"
     },
     {
       "cycle": "3.3",
-      "latest": "3.3.20",
-      "latestReleaseDate": "2026-12-17",
+      "latest": "3.3.21",
+      "latestReleaseDate": "2026-12-23",
       "lts": false,
-      "releaseDate": "2026-12-17"
+      "releaseDate": "2026-12-23"
     },
     {
       "cycle": "3.2",
-      "latest": "3.2.29",
-      "latestReleaseDate": "2026-12-17",
+      "latest": "3.2.31",
+      "latestReleaseDate": "2026-12-23",
       "lts": false,
-      "releaseDate": "2026-12-17"
+      "releaseDate": "2026-12-23"
     },
     {
       "cycle": "3.0",
-      "latest": "3.0.33",
-      "latestReleaseDate": "2026-12-17",
+      "latest": "3.0.35",
+      "latestReleaseDate": "2026-12-23",
       "lts": false,
-      "releaseDate": "2026-12-17"
+      "releaseDate": "2026-12-23"
     },
     {
       "cycle": "2.8",
-      "latest": "2.8.34",
-      "latestReleaseDate": "2026-12-17",
+      "latest": "2.8.35",
+      "latestReleaseDate": "2026-12-23",
       "lts": false,
-      "releaseDate": "2026-12-17"
+      "releaseDate": "2026-12-23"
     },
     {
       "cycle": "2.6",
-      "latest": "2.6.38",
-      "latestReleaseDate": "2026-12-17",
+      "latest": "2.6.39",
+      "latestReleaseDate": "2026-12-23",
       "lts": false,
-      "releaseDate": "2026-12-17"
+      "releaseDate": "2026-12-23"
     },
     {
       "cycle": "2.4",
@@ -184,10 +184,10 @@
       "releaseDate": "2006-01-29"
     }
   ],
-  "fetched_at": "2026-12-23T15:24:26Z",
+  "fetched_at": "2026-12-24T02:03:12Z",
   "slug": "haproxy",
   "source": "release-data",
-  "source_commit": "94b7feb2378cd369a7bb9ea51e867738f8f95b8c",
+  "source_commit": "320c3fd983a561288a216e330c6c171e52da5994",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/haproxy.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

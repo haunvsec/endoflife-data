@@ -10,8 +10,8 @@
   "cycles": [
     {
       "cycle": "9",
-      "latest": "9.1.1",
-      "latestReleaseDate": "2026-12-16",
+      "latest": "9.1.2",
+      "latestReleaseDate": "2026-12-23",
       "lts": false,
       "maxAngularVersion": "v22.x",
       "minAngularVersion": "v18",
@@ -20,8 +20,8 @@
     },
     {
       "cycle": "8",
-      "latest": "8.8.21",
-      "latestReleaseDate": "2026-11-20",
+      "latest": "8.8.22",
+      "latestReleaseDate": "2026-12-23",
       "lts": false,
       "maxAngularVersion": "v20.x",
       "minAngularVersion": "v16",
@@ -76,10 +76,10 @@
       "minAngularVersion": "v5.2.11"
     }
   ],
-  "fetched_at": "2026-12-23T15:24:26Z",
+  "fetched_at": "2026-12-24T02:03:12Z",
   "slug": "ionic",
   "source": "release-data",
-  "source_commit": "94b7feb2378cd369a7bb9ea51e867738f8f95b8c",
+  "source_commit": "320c3fd983a561288a216e330c6c171e52da5994",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/ionic.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }
