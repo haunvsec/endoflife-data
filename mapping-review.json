@@ -462,9 +462,9 @@
   {
     "canonical_product": "karpenter",
     "canonical_vendor": "",
-    "cycles_total": 16,
+    "cycles_total": 17,
     "display_name": "Karpenter",
-    "latest_release_date": "2026-12-15",
+    "latest_release_date": "2026-12-24",
     "mapping_source": "unmapped",
     "record_file": "/Volumes/DATA/security_advisory/endoflife-data/karpenter.json",
     "slug": "karpenter"
@@ -862,7 +862,7 @@
   {
     "canonical_product": "renovate",
     "canonical_vendor": "",
-    "cycles_total": 3999,
+    "cycles_total": 4000,
     "display_name": "Renovate",
     "latest_release_date": "2026-12-24",
     "mapping_source": "unmapped",

@@ -34,10 +34,10 @@
       "releaseDate": "2025-07-30"
     }
   ],
-  "fetched_at": "2026-12-24T09:28:54Z",
+  "fetched_at": "2026-12-24T15:14:07Z",
   "slug": "nutanix-files",
   "source": "release-data",
-  "source_commit": "19162b8192e9c696695f2d02652ef1b7c2ce5a5c",
+  "source_commit": "f84cba37b26c4152d36e59898d33df00721c8f28",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/nutanix-files.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }
