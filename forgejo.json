@@ -11,8 +11,8 @@
     {
       "cycle": "17.0",
       "eol": "2027-01-28",
-      "latest": "17.0.4",
-      "latestReleaseDate": "2026-12-17",
+      "latest": "17.0.5",
+      "latestReleaseDate": "2026-12-23",
       "lts": false,
       "releaseDate": "2026-10-15"
     },
@@ -27,8 +27,8 @@
     {
       "cycle": "15.0",
       "eol": "2027-07-15",
-      "latest": "15.0.14",
-      "latestReleaseDate": "2026-12-17",
+      "latest": "15.0.15",
+      "latestReleaseDate": "2026-12-23",
       "lts": false,
       "releaseDate": "2026-04-16"
     },
@@ -97,10 +97,10 @@
       "releaseDate": "2024-04-23"
     }
   ],
-  "fetched_at": "2026-12-24T05:56:06Z",
+  "fetched_at": "2026-12-24T07:06:57Z",
   "slug": "forgejo",
   "source": "release-data",
-  "source_commit": "320c3fd983a561288a216e330c6c171e52da5994",
+  "source_commit": "19162b8192e9c696695f2d02652ef1b7c2ce5a5c",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/forgejo.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

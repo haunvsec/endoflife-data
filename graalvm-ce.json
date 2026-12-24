@@ -135,10 +135,10 @@
       "releaseDate": "2023-07-25"
     }
   ],
-  "fetched_at": "2026-12-24T05:56:06Z",
+  "fetched_at": "2026-12-24T07:06:57Z",
   "slug": "graalvm-ce",
   "source": "release-data",
-  "source_commit": "320c3fd983a561288a216e330c6c171e52da5994",
+  "source_commit": "19162b8192e9c696695f2d02652ef1b7c2ce5a5c",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/graalvm-ce.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

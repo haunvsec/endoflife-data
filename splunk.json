@@ -9,6 +9,13 @@
   },
   "cycles": [
     {
+      "cycle": "10.6",
+      "latest": "10.6.3",
+      "latestReleaseDate": "2026-12-23",
+      "lts": false,
+      "releaseDate": "2026-12-23"
+    },
+    {
       "cycle": "10.4",
       "latest": "10.4.7",
       "latestReleaseDate": "2026-12-22",
@@ -44,13 +51,6 @@
       "releaseDate": "2026-12-18"
     },
     {
-      "cycle": "10.6",
-      "latest": "10.6.2",
-      "latestReleaseDate": "2026-11-19",
-      "lts": false,
-      "releaseDate": "2026-11-19"
-    },
-    {
       "cycle": "9.3",
       "latest": "9.3.14",
       "latestReleaseDate": "2026-06-30",
@@ -79,10 +79,10 @@
       "releaseDate": "2024-07-01"
     }
   ],
-  "fetched_at": "2026-12-24T05:56:06Z",
+  "fetched_at": "2026-12-24T07:06:57Z",
   "slug": "splunk",
   "source": "release-data",
-  "source_commit": "320c3fd983a561288a216e330c6c171e52da5994",
+  "source_commit": "19162b8192e9c696695f2d02652ef1b7c2ce5a5c",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/splunk.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

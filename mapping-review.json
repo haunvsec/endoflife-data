@@ -584,7 +584,7 @@
     "canonical_vendor": "",
     "cycles_total": 13,
     "display_name": "Metabase",
-    "latest_release_date": "2026-12-23",
+    "latest_release_date": "2026-12-24",
     "mapping_source": "unmapped",
     "record_file": "/Volumes/DATA/security_advisory/endoflife-data/metabase.json",
     "slug": "metabase"
@@ -622,9 +622,9 @@
   {
     "canonical_product": "mxlinux",
     "canonical_vendor": "",
-    "cycles_total": 33,
+    "cycles_total": 34,
     "display_name": "Mxlinux",
-    "latest_release_date": "2026-09-20",
+    "latest_release_date": "2026-12-24",
     "mapping_source": "unmapped",
     "record_file": "/Volumes/DATA/security_advisory/endoflife-data/mxlinux.json",
     "slug": "mxlinux"
@@ -862,9 +862,9 @@
   {
     "canonical_product": "renovate",
     "canonical_vendor": "",
-    "cycles_total": 3998,
+    "cycles_total": 3999,
     "display_name": "Renovate",
-    "latest_release_date": "2026-12-23",
+    "latest_release_date": "2026-12-24",
     "mapping_source": "unmapped",
     "record_file": "/Volumes/DATA/security_advisory/endoflife-data/renovate.json",
     "slug": "renovate"
