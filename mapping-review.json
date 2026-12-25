@@ -132,7 +132,7 @@
   {
     "canonical_product": "citrix_vad",
     "canonical_vendor": "",
-    "cycles_total": 12,
+    "cycles_total": 11,
     "display_name": "Citrix Vad",
     "latest_release_date": "2026-12-16",
     "mapping_source": "unmapped",
