@@ -113,10 +113,10 @@
       "releaseDate": "2025-03-25"
     }
   ],
-  "fetched_at": "2026-12-25T05:54:17Z",
+  "fetched_at": "2026-12-25T07:06:38Z",
   "slug": "metabase",
   "source": "release-data",
-  "source_commit": "53346b9af832dd42ca4ce0e382b9c75f34db4024",
+  "source_commit": "ee601517c113f4aa20db2d526f05260033d444c1",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/metabase.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }
