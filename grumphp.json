@@ -478,10 +478,10 @@
       "releaseDate": "2015-04-22"
     }
   ],
-  "fetched_at": "2026-12-26T10:25:27Z",
+  "fetched_at": "2026-12-26T14:37:36Z",
   "slug": "grumphp",
   "source": "release-data",
-  "source_commit": "304c22c208d152e9ece00c6df59ead13f8e45819",
+  "source_commit": "526401bcdd82925f3f6edeb07147c9f52547e4fb",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/grumphp.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }
