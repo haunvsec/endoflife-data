@@ -170,7 +170,7 @@
       "releaseDate": "2018-12-27"
     }
   ],
-  "fetched_at": "2026-12-26T09:15:21Z",
+  "fetched_at": "2026-12-26T10:25:27Z",
   "slug": "kubernetes-csi-node-driver-registrar",
   "source": "release-data",
   "source_commit": "304c22c208d152e9ece00c6df59ead13f8e45819",
