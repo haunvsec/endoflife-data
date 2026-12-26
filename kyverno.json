@@ -156,10 +156,10 @@
       "releaseDate": "2019-12-04"
     }
   ],
-  "fetched_at": "2026-12-25T09:46:42Z",
+  "fetched_at": "2026-12-26T09:15:21Z",
   "slug": "kyverno",
   "source": "release-data",
-  "source_commit": "ee601517c113f4aa20db2d526f05260033d444c1",
+  "source_commit": "304c22c208d152e9ece00c6df59ead13f8e45819",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/kyverno.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }
