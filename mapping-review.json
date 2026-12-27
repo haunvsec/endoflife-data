@@ -394,7 +394,7 @@
     "canonical_vendor": "",
     "cycles_total": 13,
     "display_name": "Haproxy Ingress",
-    "latest_release_date": "2026-11-30",
+    "latest_release_date": "2026-12-27",
     "mapping_source": "unmapped",
     "record_file": "/Volumes/DATA/security_advisory/endoflife-data/haproxy-ingress.json",
     "slug": "haproxy-ingress"
@@ -862,7 +862,7 @@
   {
     "canonical_product": "renovate",
     "canonical_vendor": "",
-    "cycles_total": 4004,
+    "cycles_total": 4005,
     "display_name": "Renovate",
     "latest_release_date": "2026-12-27",
     "mapping_source": "unmapped",

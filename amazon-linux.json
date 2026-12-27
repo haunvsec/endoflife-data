@@ -10,24 +10,24 @@
   "cycles": [
     {
       "cycle": "2027.0",
-      "latest": "2027.0.20261217.0",
-      "latestReleaseDate": "2026-12-17",
+      "latest": "2027.0.20261218.3",
+      "latestReleaseDate": "2026-12-27",
       "lts": false,
-      "releaseDate": "2026-12-17"
+      "releaseDate": "2026-12-27"
     },
     {
       "cycle": "2023.12",
-      "latest": "2023.12.20261217.0",
-      "latestReleaseDate": "2026-12-17",
+      "latest": "2023.12.20261219.0",
+      "latestReleaseDate": "2026-12-27",
       "lts": false,
-      "releaseDate": "2026-12-17"
+      "releaseDate": "2026-12-27"
     },
     {
       "cycle": "2.0",
-      "latest": "2.0.20261217.0",
-      "latestReleaseDate": "2026-12-17",
+      "latest": "2.0.20261223.0",
+      "latestReleaseDate": "2026-12-27",
       "lts": false,
-      "releaseDate": "2026-12-17"
+      "releaseDate": "2026-12-27"
     },
     {
       "cycle": "2023.11",
@@ -156,10 +156,10 @@
       "releaseDate": "2017-11-03"
     }
   ],
-  "fetched_at": "2026-12-27T13:13:16Z",
+  "fetched_at": "2026-12-27T14:24:13Z",
   "slug": "amazon-linux",
   "source": "release-data",
-  "source_commit": "9b869065bfd4a749902141768049990d3d159851",
+  "source_commit": "29525e6216acde1403b911246d7c6ac52b65049a",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/amazon-linux.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }
