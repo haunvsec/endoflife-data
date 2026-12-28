@@ -233,10 +233,10 @@
       "releaseDate": "2014-07-20"
     }
   ],
-  "fetched_at": "2026-12-27T14:24:13Z",
+  "fetched_at": "2026-12-28T00:37:29Z",
   "slug": "ffmpeg",
   "source": "release-data",
-  "source_commit": "29525e6216acde1403b911246d7c6ac52b65049a",
+  "source_commit": "3631bbc4d52128327c917ea2937f17a8a6768c80",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/ffmpeg.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }

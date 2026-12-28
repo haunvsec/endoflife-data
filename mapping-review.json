@@ -222,9 +222,9 @@
   {
     "canonical_product": "drush",
     "canonical_vendor": "",
-    "cycles_total": 10,
+    "cycles_total": 9,
     "display_name": "Drush",
-    "latest_release_date": "",
+    "latest_release_date": "2026-11-10",
     "mapping_source": "unmapped",
     "record_file": "/Volumes/DATA/security_advisory/endoflife-data/drush.json",
     "slug": "drush"
