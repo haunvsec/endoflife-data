@@ -233,7 +233,7 @@
       "recommendedReplacement": "claude-haiku-4-5-20251001"
     }
   ],
-  "fetched_at": "2026-12-28T08:03:49Z",
+  "fetched_at": "2026-12-28T09:16:11Z",
   "slug": "anthropic-claude",
   "source": "release-data",
   "source_commit": "9c8cfe638385e9c6da0d82b5251122675ef4840c",
