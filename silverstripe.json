@@ -81,10 +81,10 @@
       "releaseDate": "2023-04-26"
     }
   ],
-  "fetched_at": "2026-12-28T22:06:25Z",
+  "fetched_at": "2026-12-29T00:30:13Z",
   "slug": "silverstripe",
   "source": "release-data",
-  "source_commit": "9c8cfe638385e9c6da0d82b5251122675ef4840c",
+  "source_commit": "9a89b43a3b93a866e29b1c5a38e82802105c52ea",
   "source_file": "/Volumes/DATA/security_advisory/cache/endoflife-release-data/releases/silverstripe.json",
   "source_url": "https://github.com/endoflife-date/release-data.git"
 }
